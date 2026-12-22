@@ -10,13 +10,13 @@ import type { Metadata } from "next";
 import type { JSX } from "react";
 
 const DOCS_DESCRIPTION =
-  "AppBoard documentation: connect the App Store and Google Play, edit listings, publish with diffs and rollback, run ASO research, and secure credentials in the vault.";
+  "Guides for AppBoard: connect App Store Connect and Google Play, edit and publish listings, roll back changes, research keywords and protect credentials.";
 
 export const metadata: Metadata = buildPageMetadata({
   description: DOCS_DESCRIPTION,
   languages: buildAlternates("/docs"),
   path: "/docs",
-  title: "Documentation",
+  title: "Documentation: store setup, listings, ASO",
 });
 
 export default function DocsIndexPage(): JSX.Element {

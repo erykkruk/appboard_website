@@ -78,9 +78,11 @@ export default function SelfHostingPlPage(): JSX.Element {
       </ol>
       <p>
         Do funkcji AI podstawiasz własny klucz OpenRouter, a do maili
-        transakcyjnych własny SMTP. Dane dostępowe do sklepów chroni{" "}
-        <a href="/pl/docs/security">szyfrowany end-to-end sejf</a>, a self-hosting
-        oznacza, że te klucze nigdy nie opuszczają Twoich serwerów.
+        transakcyjnych własny SMTP. Dane dostępowe do sklepów są szyfrowane Twoim{" "}
+        <code>ENCRYPTION_KEY</code>, a opcjonalny{" "}
+        <a href="/pl/docs/security">sejf</a> z passphrase dodaje szyfrowanie
+        end-to-end. Self-hosting oznacza, że te klucze nigdy nie opuszczają Twoich
+        serwerów.
       </p>
 
       <h2>Licencja</h2>

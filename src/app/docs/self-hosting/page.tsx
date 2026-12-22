@@ -76,9 +76,10 @@ export default function SelfHostingPage(): JSX.Element {
       </ol>
       <p>
         Bring your own OpenRouter key for the AI features and your own SMTP for
-        transactional email. Store credentials are protected by an{" "}
-        <a href="/docs/security">end-to-end encrypted vault</a> - self-hosting
-        means those keys never leave your servers.
+        transactional email. Store credentials are encrypted at rest with your{" "}
+        <code>ENCRYPTION_KEY</code>, and an optional{" "}
+        <a href="/docs/security">vault</a> with a passphrase adds end-to-end
+        encryption - self-hosting means those keys never leave your servers.
       </p>
 
       <h2>License</h2>

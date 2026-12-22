@@ -73,7 +73,13 @@ export default function ResearchPage(): JSX.Element {
         <tbody>
           <tr>
             <td>Tracked keywords</td>
-            <td>Up to 15; positions checked within the top 50</td>
+            <td>
+              Up to 80 per market and app; positions checked within the top 50
+            </td>
+          </tr>
+          <tr>
+            <td>Position checks</td>
+            <td>App Store at 00:00 and 12:00, Google Play once a day</td>
           </tr>
           <tr>
             <td>Single-pass review analysis</td>

@@ -26,13 +26,12 @@ export default function WorkspacePlPage(): JSX.Element {
         opisuje kontrolki, które siedzą na poziomie workspace&apos;u.
       </p>
 
-      <h2>Wiele workspace&apos;ów</h2>
+      <h2>Jeden workspace na konto</h2>
       <p>
-        Możesz prowadzić więcej niż jeden workspace, co przydaje się przy
-        rozdzielaniu zespołów, klientów albo marek. Każdy workspace ma własne
-        aplikacje, własny zaszyfrowany{" "}
-        <a href="/pl/docs/security">sejf</a> i własne ustawienia, a dane nigdy nie
-        przechodzą między nimi.
+        Workspace powstaje przy rejestracji i mieści wszystkie aplikacje, które
+        dodasz z obu sklepów. Każde konto ma własny workspace z własnymi
+        ustawieniami i własnym <a href="/pl/docs/security">sejfem</a>, jeśli go
+        włączysz. Dane nigdy nie przechodzą między kontami.
       </p>
 
       <h2>Feature flagi</h2>

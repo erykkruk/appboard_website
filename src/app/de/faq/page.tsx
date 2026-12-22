@@ -9,9 +9,9 @@ import type { FaqEntry } from "@/lib/schema";
 import type { Metadata } from "next";
 import type { JSX } from "react";
 
-const DE_TITLE = "FAQ";
+const DE_TITLE = "FAQ: Einrichtung, Stores, Sicherheit, Preise";
 const DE_DESCRIPTION =
-  "Antworten zu AppBoard: Live-Demo, App Store und Google Play verbinden, verschlüsselter Tresor für Zugangsdaten, Entwürfe und Veröffentlichen, KI-Research und Preise in der Beta.";
+  "Antworten zu AppBoard: ohne Konto testen, App Store und Google Play verbinden, wie Zugangsdaten verschlüsselt werden, Veröffentlichen, KI und Preise.";
 
 export const metadata: Metadata = buildPageMetadata({
   description: DE_DESCRIPTION,

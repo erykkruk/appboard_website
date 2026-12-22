@@ -38,8 +38,7 @@ export default function ConnectGooglePlayPage(): JSX.Element {
         </li>
         <li>
           Start a new Google Play connection in AppBoard and upload the JSON key.
-          It is encrypted in the <a href="/docs/security">vault</a> before it is
-          stored.
+          It is <a href="/docs/security">encrypted</a> before it is stored.
         </li>
       </ol>
 

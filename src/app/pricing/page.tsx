@@ -14,13 +14,13 @@ import type { Metadata } from "next";
 import type { JSX } from "react";
 
 const PRICING_DESCRIPTION =
-  "AppBoard pricing: free early access while in beta. Planned Free, Pro, and Team tiers for App Store and Google Play listing management, AI, and ASO research.";
+  "AppBoard is free during the beta, no credit card. See the planned Free, Pro and Team plans for App Store and Google Play listings, ASO research and AI.";
 
 export const metadata: Metadata = buildPageMetadata({
   description: PRICING_DESCRIPTION,
   languages: buildAlternates("/pricing"),
   path: "/pricing",
-  title: "Pricing",
+  title: "ASO tool pricing: free during the beta",
 });
 
 export default function PricingPage(): JSX.Element {

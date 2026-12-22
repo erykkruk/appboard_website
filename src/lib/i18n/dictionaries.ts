@@ -245,8 +245,8 @@ const DE: ChromeDictionary = {
   footerColumns: [
     {
       links: [
-        { href: "/#tour", label: "Produkt-Tour" },
-        { href: "/pricing", label: "Preise" },
+        { href: "/de#tour", label: "Produkt-Tour" },
+        { href: "/de/pricing", label: "Preise" },
         { external: true, href: `${APP_URL}/demo`, label: "Live-Demo" },
         { external: true, href: APP_URL, label: "Anmelden" },
       ],
@@ -255,11 +255,11 @@ const DE: ChromeDictionary = {
     {
       links: [
         { href: "/de/blog", label: "Blog" },
-        { href: "/docs", label: "Dokumentation" },
-        { href: "/faq", label: "FAQ" },
+        { href: "/de/docs", label: "Dokumentation" },
+        { href: "/de/faq", label: "FAQ" },
         { external: true, href: GITHUB_URL, label: "Quellcode auf GitHub" },
         { external: true, href: DISCORD_URL, label: "Discord-Community" },
-        { href: "/opensource", label: "Open Source" },
+        { href: "/de/opensource", label: "Open Source" },
         {
           external: true,
           href: `${APP_URL}/aso-check`,
@@ -315,9 +315,9 @@ const DE: ChromeDictionary = {
   mobileNavLabel: "Mobile Navigation",
   navLinks: [
     { href: "/de/blog", label: "Blog" },
-    { href: "/opensource", label: "Open Source" },
-    { href: "/pricing", label: "Preise" },
-    { href: "/docs", label: "Docs" },
+    { href: "/de/opensource", label: "Open Source" },
+    { href: "/de/pricing", label: "Preise" },
+    { href: "/de/docs", label: "Docs" },
   ],
   openMenu: "Menü öffnen",
   primaryCta: "Kostenlos starten",
@@ -336,8 +336,8 @@ const ES: ChromeDictionary = {
   footerColumns: [
     {
       links: [
-        { href: "/#tour", label: "Tour del producto" },
-        { href: "/pricing", label: "Precios" },
+        { href: "/es#tour", label: "Tour del producto" },
+        { href: "/es/pricing", label: "Precios" },
         { external: true, href: `${APP_URL}/demo`, label: "Demo en vivo" },
         { external: true, href: APP_URL, label: "Iniciar sesión" },
       ],
@@ -346,11 +346,11 @@ const ES: ChromeDictionary = {
     {
       links: [
         { href: "/es/blog", label: "Blog" },
-        { href: "/docs", label: "Documentación" },
-        { href: "/faq", label: "FAQ" },
+        { href: "/es/docs", label: "Documentación" },
+        { href: "/es/faq", label: "FAQ" },
         { external: true, href: GITHUB_URL, label: "Código en GitHub" },
         { external: true, href: DISCORD_URL, label: "Comunidad en Discord" },
-        { href: "/opensource", label: "Open source" },
+        { href: "/es/opensource", label: "Open source" },
         {
           external: true,
           href: `${APP_URL}/aso-check`,
@@ -406,9 +406,9 @@ const ES: ChromeDictionary = {
   mobileNavLabel: "Navegación móvil",
   navLinks: [
     { href: "/es/blog", label: "Blog" },
-    { href: "/opensource", label: "Open source" },
-    { href: "/pricing", label: "Precios" },
-    { href: "/docs", label: "Docs" },
+    { href: "/es/opensource", label: "Open source" },
+    { href: "/es/pricing", label: "Precios" },
+    { href: "/es/docs", label: "Docs" },
   ],
   openMenu: "Abrir menú",
   primaryCta: "Empieza gratis",

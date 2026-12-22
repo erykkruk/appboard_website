@@ -23,27 +23,52 @@ export default function SecurityPlPage(): JSX.Element {
       <p>
         Dane dostępowe do sklepów, czyli Twój API key do App Store Connect i
         service account Google Play, to najbardziej wrażliwe dane w AppBoard.
-        Leżą w szyfrowanym end-to-end sejfie (vault), który tylko Ty możesz
-        odblokować.
+        Zawsze są szyfrowane, zanim zostaną zapisane. Domyślnie klucz trzyma
+        serwer. Jeśli włączysz opcjonalny sejf (vault), klucz jest chroniony Twoim
+        passphrase.
       </p>
 
-      <h2>Jak działa sejf</h2>
+      <h2>Domyślnie: klucz serwera</h2>
       <p>
-        Klucz szyfrujący sejfu jest wyprowadzany z{" "}
-        <strong>passphrase, które sam ustawiasz</strong>, i przypisany do Twojego
-        workspace&apos;u. Dane dostępowe są szyfrowane, zanim dotrą do bazy, i da
-        się je odszyfrować tylko wtedy, gdy sejf jest odblokowany Twoim
-        passphrase. Danych dostępowych do sklepów nie da się zapisać poza sejfem,
-        nie ma żadnego zapasowego trybu plaintext.
+        AppBoard szyfruje dane dostępowe do sklepów kluczem serwera, który leży
+        poza bazą danych, więc sama kopia bazy ich nie ujawnia. Nie musisz niczego
+        ustawiać ani odblokowywać. W tym trybie serwer może odszyfrować dane
+        dostępowe zawsze, gdy łączy się ze sklepem w Twoim imieniu.
+      </p>
+
+      <h2>Opcjonalny sejf</h2>
+      <p>
+        Jeśli chcesz szyfrowania end-to-end, otwórz ustawienia, znajdź kartę{" "}
+        <strong>Encryption Vault</strong> i wybierz{" "}
+        <strong>Enable encryption</strong>. Przeglądarka tworzy nowy klucz
+        szyfrujący i zamyka go za pomocą{" "}
+        <strong>passphrase, które sam ustawiasz</strong>. Passphrase nigdy nie
+        opuszcza przeglądarki. Dane dostępowe zapisane wcześniej są szyfrowane
+        ponownie nowym kluczem, a sejf obejmuje wszystkie połączenia ze sklepami w
+        Twoim workspace.
       </p>
 
       <h2>Odblokowywanie</h2>
       <p>
         Sejf odblokowujesz, wpisując swoje passphrase. Gdy jest zamknięty,
-        AppBoard nie potrafi odszyfrować Twoich kluczy, więc każda akcja
-        wymagająca kontaktu ze sklepem jest odrzucana, a interfejs prosi o
-        wcześniejsze odblokowanie. Odblokuj raz, a AppBoard może korzystać z
-        danych dostępowych przez całą sesję.
+        AppBoard nie potrafi odszyfrować Twoich kluczy, więc zmiany w podłączonych
+        aplikacjach i każda akcja wymagająca kontaktu ze sklepem są odrzucane, a
+        interfejs prosi o wcześniejsze odblokowanie. Zadania w tle, które
+        potrzebują kluczy, na przykład codzienna synchronizacja opinii, są
+        pomijane. Aplikacje dodane z linku do sklepu nie mają danych dostępowych i
+        działają dalej.
+      </p>
+      <p>
+        Gdy sejf jest odblokowany, serwer trzyma klucz w pamięci i używa go do
+        kontaktu z Twoimi sklepami. Usuwa go, gdy zamkniesz sejf, po 30 minutach
+        bez użycia albo po restarcie serwera.
+      </p>
+
+      <h2>Wyłączenie sejfu</h2>
+      <p>
+        <strong>Disable encryption</strong> szyfruje dane dostępowe z powrotem
+        kluczem serwera i usuwa sejf. Najpierw trzeba go odblokować. Połączenia ze
+        sklepami zostają bez zmian.
       </p>
 
       <h2>Reset sejfu</h2>
@@ -51,8 +76,9 @@ export default function SecurityPlPage(): JSX.Element {
         Jeśli zapomnisz passphrase, jedyne wyjście to reset, a reset{" "}
         <strong>czyści sejf i wszystkie zapisane dane dostępowe</strong>. Nie ma
         kodu odzyskiwania ani żadnej furtki i właśnie to sprawia, że sejf jest
-        szyfrowany end-to-end. Po resecie podłączasz sklepy od nowa i ustawiasz
-        nowe passphrase.
+        szyfrowany end-to-end. Aplikacje, drafty i historia zostają. Po resecie
+        podłączasz sklepy od nowa, a sejf możesz włączyć ponownie z nowym
+        passphrase.
       </p>
 
       <blockquote>
@@ -67,11 +93,11 @@ export default function SecurityPlPage(): JSX.Element {
       <h2>Praktyczne wskazówki</h2>
       <ul>
         <li>
-          Zapisz passphrase w menedżerze haseł, zanim zapiszesz jakikolwiek klucz.
+          Jeśli używasz sejfu, zapisz passphrase w menedżerze haseł, zanim go
+          włączysz.
         </li>
         <li>
-          Licz się z tym, że sejf trzeba odblokować, gdy zaczynasz pracę z danymi
-          ze sklepu w nowej sesji.
+          Licz się z tym, że po dłuższej przerwie sejf trzeba odblokować ponownie.
         </li>
         <li>
           Utrata pliku .p8 albo JSON-a service accounta nie jest katastrofą, bo

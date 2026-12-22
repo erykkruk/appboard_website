@@ -32,7 +32,7 @@ const EN: FaqPageContent = {
         },
         {
           answer:
-            "Yes. The live demo is a real AppBoard workspace pre-filled with example apps, reviews and listing history. It opens in one click - no signup and no store credentials - so you can click through every screen before deciding.",
+            "Yes. The live demo is a real AppBoard workspace pre-filled with example apps, reviews and listing history. It opens in one click - no signup and no store credentials - so you can click through every screen before deciding. The free ASO check-up works on any App Store or Google Play link without an account, and in your own workspace you add an app by pasting its store link.",
           question: "Can I try it without connecting my own apps?",
         },
         {
@@ -77,8 +77,8 @@ const EN: FaqPageContent = {
         },
         {
           answer:
-            "Yes. You can have multiple apps and multiple workspaces, and app groups link the Android and iOS versions of the same app so you edit and compare them together.",
-          question: "Can I manage multiple apps and workspaces?",
+            "Yes. Your workspace holds all your apps from both stores, and app groups link the Android and iOS versions of the same app so you edit and compare them together.",
+          question: "Can I manage multiple apps?",
         },
       ],
       title: "Stores & connections",
@@ -87,23 +87,23 @@ const EN: FaqPageContent = {
       entries: [
         {
           answer:
-            "In an end-to-end encrypted vault. The encryption key is derived from your passphrase, so AppBoard's servers only ever store ciphertext and never see your keys in plaintext.",
+            "Encrypted at rest. By default AppBoard uses a key that stays on the server, separate from the database. If you want end-to-end encryption, turn on the optional vault in Settings: your passphrase then protects the key, and while the vault is locked the servers cannot read your credentials.",
           question: "How are my store credentials stored?",
         },
         {
           answer:
-            "By design there's no backdoor, so a reset wipes the stored credentials and you re-enter your keys afterwards. That's the trade-off for the servers never being able to read them.",
+            "This only concerns the optional vault. There's no recovery code and no backdoor: a reset wipes the stored credentials and disconnects your stores, and you enter your keys again. Your apps, drafts and history stay. Without the vault there is no passphrase to forget.",
           question: "What happens if I forget my passphrase?",
         },
         {
           answer:
-            "Only what you explicitly trigger. AppBoard uses your keys to read and edit listings, but nothing is ever published to a store without an explicit action from you.",
+            "Read your apps, listings, screenshots and reviews, and send your changes and replies when you trigger them. New reviews are also synced once a day in the background. Nothing is ever published to a store without an explicit action from you.",
           question: "What can AppBoard actually do with my keys?",
         },
         {
           answer:
-            "No. Credentials stay encrypted in the vault, and everything in AppBoard is workspace-scoped - teammates work with your listings without ever seeing the raw keys.",
-          question: "Can teammates see my credentials?",
+            "The panel never shows them again after you save them, and every account has its own workspace, so other AppBoard users cannot reach your apps or your keys. AppBoard's server decrypts them when it talks to the store for you. With the optional vault it can do that only while the vault is unlocked.",
+          question: "Who can see my credentials?",
         },
       ],
       title: "Security",
@@ -201,7 +201,7 @@ const PL: FaqPageContent = {
         },
         {
           answer:
-            "Tak. Demo na żywo to prawdziwy workspace AppBoard wypełniony przykładowymi aplikacjami, opiniami i historią listingów. Otwiera się jednym kliknięciem, bez rejestracji i bez danych dostępowych do sklepów, więc obejrzysz każdy ekran, zanim się zdecydujesz.",
+            "Tak. Demo na żywo to prawdziwy workspace AppBoard wypełniony przykładowymi aplikacjami, opiniami i historią listingów. Otwiera się jednym kliknięciem, bez rejestracji i bez danych dostępowych do sklepów, więc obejrzysz każdy ekran, zanim się zdecydujesz. Darmowy ASO check-up działa bez konta na dowolnym linku z App Store albo Google Play, a we własnym workspace dodasz aplikację, wklejając link ze sklepu.",
           question: "Czy mogę to sprawdzić bez podłączania własnych aplikacji?",
         },
         {
@@ -246,8 +246,8 @@ const PL: FaqPageContent = {
         },
         {
           answer:
-            "Tak. Możesz mieć wiele aplikacji i wiele workspace'ów, a grupy aplikacji łączą wersję Android i iOS tej samej aplikacji, żeby edytować je i porównywać razem.",
-          question: "Czy mogę zarządzać wieloma aplikacjami i workspace'ami?",
+            "Tak. Twój workspace mieści wszystkie Twoje aplikacje z obu sklepów, a grupy aplikacji łączą wersję Android i iOS tej samej aplikacji, żeby edytować je i porównywać razem.",
+          question: "Czy mogę zarządzać wieloma aplikacjami?",
         },
       ],
       title: "Sklepy i połączenia",
@@ -256,23 +256,23 @@ const PL: FaqPageContent = {
       entries: [
         {
           answer:
-            "W sejfie szyfrowanym end-to-end. Klucz szyfrujący jest wyprowadzany z Twojego hasła, więc serwery AppBoard trzymają wyłącznie szyfrogram i nigdy nie widzą Twoich kluczy otwartym tekstem.",
+            "W postaci zaszyfrowanej. Domyślnie AppBoard używa klucza, który zostaje na serwerze, poza bazą danych. Jeśli chcesz szyfrowania end-to-end, włącz w ustawieniach opcjonalny sejf: klucz jest wtedy chroniony Twoim hasłem, a dopóki sejf jest zamknięty, serwery nie odczytają Twoich danych dostępowych.",
           question: "Jak przechowywane są moje dane dostępowe do sklepów?",
         },
         {
           answer:
-            "Z założenia nie ma tylnej furtki, więc reset kasuje zapisane dane dostępowe i klucze wpisujesz potem od nowa. To cena za to, że serwery nigdy nie są w stanie ich odczytać.",
+            "Dotyczy to tylko opcjonalnego sejfu. Nie ma kodu odzyskiwania ani tylnej furtki: reset kasuje zapisane dane dostępowe i odłącza sklepy, a klucze wpisujesz od nowa. Aplikacje, drafty i historia zostają. Bez sejfu nie ma hasła, które można zapomnieć.",
           question: "Co się stanie, jeśli zapomnę hasła do sejfu?",
         },
         {
           answer:
-            "Tylko to, co sam uruchomisz. AppBoard używa Twoich kluczy do odczytu i edycji listingów, ale nic nie trafia do sklepu bez Twojej świadomej akcji.",
+            "Odczytać aplikacje, listingi, zrzuty ekranu i opinie oraz wysłać Twoje zmiany i odpowiedzi, kiedy to uruchomisz. Nowe opinie pobiera też sam, raz dziennie. Nic nie trafia do sklepu bez Twojej świadomej akcji.",
           question: "Co AppBoard może właściwie zrobić moimi kluczami?",
         },
         {
           answer:
-            "Nie. Dane dostępowe zostają zaszyfrowane w sejfie, a wszystko w AppBoard działa w obrębie workspace: osoby z zespołu pracują na Twoich listingach, nie widząc surowych kluczy.",
-          question: "Czy osoby z zespołu widzą moje dane dostępowe?",
+            "Panel nie pokazuje ich ponownie po zapisaniu, a każde konto ma własny workspace, więc inni użytkownicy AppBoard nie dostaną się do Twoich aplikacji ani kluczy. Serwer AppBoard odszyfrowuje je, gdy łączy się ze sklepem w Twoim imieniu. Z opcjonalnym sejfem może to zrobić tylko wtedy, gdy sejf jest odblokowany.",
+          question: "Kto widzi moje dane dostępowe?",
         },
       ],
       title: "Bezpieczeństwo",
@@ -371,7 +371,7 @@ const DE: FaqPageContent = {
         },
         {
           answer:
-            "Ja. Die Live-Demo ist ein echter AppBoard-Workspace, gefüllt mit Beispiel-Apps, Rezensionen und Eintragsverlauf. Sie öffnet sich mit einem Klick, ohne Registrierung und ohne Store-Zugangsdaten, sodass Sie jeden Screen ansehen können, bevor Sie sich entscheiden.",
+            "Ja. Die Live-Demo ist ein echter AppBoard-Workspace, gefüllt mit Beispiel-Apps, Rezensionen und Eintragsverlauf. Sie öffnet sich mit einem Klick, ohne Registrierung und ohne Store-Zugangsdaten, sodass Sie jeden Screen ansehen können, bevor Sie sich entscheiden. Der kostenlose ASO-Check funktioniert ohne Konto mit jedem Link aus App Store oder Google Play, und im eigenen Workspace fügen Sie eine App per Store-Link hinzu.",
           question: "Kann ich es testen, ohne eigene Apps zu verbinden?",
         },
         {
@@ -416,8 +416,8 @@ const DE: FaqPageContent = {
         },
         {
           answer:
-            "Ja. Sie können mehrere Apps und mehrere Workspaces führen, und App-Gruppen verbinden die Android- und die iOS-Fassung derselben App, sodass Sie beide gemeinsam bearbeiten und vergleichen.",
-          question: "Kann ich mehrere Apps und Workspaces verwalten?",
+            "Ja. Ihr Workspace enthält alle Ihre Apps aus beiden Stores, und App-Gruppen verbinden die Android- und die iOS-Fassung derselben App, sodass Sie beide gemeinsam bearbeiten und vergleichen.",
+          question: "Kann ich mehrere Apps verwalten?",
         },
       ],
       title: "Stores und Verbindungen",
@@ -426,23 +426,23 @@ const DE: FaqPageContent = {
       entries: [
         {
           answer:
-            "In einem Ende-zu-Ende-verschlüsselten Tresor. Der Schlüssel zur Verschlüsselung wird aus Ihrer Passphrase abgeleitet, die Server von AppBoard speichern also ausschließlich Chiffrat und sehen Ihre Schlüssel nie im Klartext.",
+            "Verschlüsselt. Standardmäßig nutzt AppBoard einen Schlüssel, der auf dem Server bleibt, getrennt von der Datenbank. Wenn Sie Ende-zu-Ende-Verschlüsselung möchten, schalten Sie in den Einstellungen den optionalen Tresor ein: Dann schützt Ihre Passphrase den Schlüssel, und solange der Tresor gesperrt ist, können die Server Ihre Zugangsdaten nicht lesen.",
           question: "Wie werden meine Store-Zugangsdaten gespeichert?",
         },
         {
           answer:
-            "Es gibt bewusst keine Hintertür, ein Zurücksetzen löscht daher die gespeicherten Zugangsdaten und Sie tragen Ihre Schlüssel danach neu ein. Das ist der Preis dafür, dass die Server sie nie lesen können.",
+            "Das betrifft nur den optionalen Tresor. Es gibt weder einen Wiederherstellungscode noch eine Hintertür: Ein Zurücksetzen löscht die gespeicherten Zugangsdaten und trennt Ihre Stores, danach tragen Sie Ihre Schlüssel neu ein. Apps, Entwürfe und Verlauf bleiben erhalten. Ohne Tresor gibt es keine Passphrase, die Sie vergessen könnten.",
           question: "Was passiert, wenn ich meine Passphrase vergesse?",
         },
         {
           answer:
-            "Nur das, was Sie ausdrücklich auslösen. AppBoard nutzt Ihre Schlüssel, um Einträge zu lesen und zu bearbeiten, aber es geht nie etwas ohne Ihre ausdrückliche Aktion in einen Store.",
+            "Ihre Apps, Einträge, Screenshots und Rezensionen lesen und Ihre Änderungen und Antworten senden, wenn Sie es auslösen. Neue Rezensionen holt AppBoard außerdem einmal am Tag im Hintergrund. Ohne Ihre ausdrückliche Aktion geht nie etwas in einen Store.",
           question: "Was kann AppBoard mit meinen Schlüsseln tatsächlich tun?",
         },
         {
           answer:
-            "Nein. Zugangsdaten bleiben verschlüsselt im Tresor, und alles in AppBoard ist an den Workspace gebunden. Kolleginnen und Kollegen arbeiten mit Ihren Einträgen, ohne die rohen Schlüssel je zu sehen.",
-          question: "Können Teammitglieder meine Zugangsdaten sehen?",
+            "Das Panel zeigt sie nach dem Speichern nicht mehr an, und jedes Konto hat seinen eigenen Workspace. Andere AppBoard-Nutzer kommen also weder an Ihre Apps noch an Ihre Schlüssel. Der AppBoard-Server entschlüsselt sie, wenn er in Ihrem Auftrag mit dem Store spricht. Mit dem optionalen Tresor geht das nur, solange er entsperrt ist.",
+          question: "Wer kann meine Zugangsdaten sehen?",
         },
       ],
       title: "Sicherheit",
@@ -540,7 +540,7 @@ const ES: FaqPageContent = {
         },
         {
           answer:
-            "Sí. La demo en vivo es un espacio de trabajo real de AppBoard con apps de ejemplo, reseñas e historial de fichas. Se abre con un clic, sin registro y sin credenciales de tienda, así que puedes recorrer todas las pantallas antes de decidir.",
+            "Sí. La demo en vivo es un espacio de trabajo real de AppBoard con apps de ejemplo, reseñas e historial de fichas. Se abre con un clic, sin registro y sin credenciales de tienda, así que puedes recorrer todas las pantallas antes de decidir. El ASO check-up gratuito funciona sin cuenta con cualquier enlace de App Store o Google Play, y en tu propio espacio de trabajo añades una app pegando su enlace de la tienda.",
           question: "¿Puedo probarlo sin conectar mis propias apps?",
         },
         {
@@ -585,8 +585,8 @@ const ES: FaqPageContent = {
         },
         {
           answer:
-            "Sí. Puedes tener varias apps y varios espacios de trabajo, y los grupos de apps enlazan la versión Android y la iOS de la misma app para editarlas y compararlas juntas.",
-          question: "¿Puedo gestionar varias apps y espacios de trabajo?",
+            "Sí. Tu espacio de trabajo reúne todas tus apps de las dos tiendas, y los grupos de apps enlazan la versión Android y la iOS de la misma app para editarlas y compararlas juntas.",
+          question: "¿Puedo gestionar varias apps?",
         },
       ],
       title: "Tiendas y conexiones",
@@ -595,23 +595,23 @@ const ES: FaqPageContent = {
       entries: [
         {
           answer:
-            "En un baúl cifrado de extremo a extremo. La clave de cifrado se deriva de tu frase de paso, así que los servidores de AppBoard solo guardan texto cifrado y nunca ven tus claves en claro.",
+            "Cifradas. Por defecto AppBoard usa una clave que se queda en el servidor, separada de la base de datos. Si quieres cifrado de extremo a extremo, activa el baúl opcional en los ajustes: tu frase de paso protege entonces la clave y, mientras el baúl está bloqueado, los servidores no pueden leer tus credenciales.",
           question: "¿Cómo se guardan mis credenciales de tienda?",
         },
         {
           answer:
-            "Por diseño no hay puerta trasera, así que restablecerla borra las credenciales guardadas y luego vuelves a introducir tus claves. Ese es el precio de que los servidores nunca puedan leerlas.",
+            "Solo afecta al baúl opcional. No hay código de recuperación ni puerta trasera: al restablecer el baúl se borran las credenciales guardadas y se desconectan las tiendas, y después vuelves a introducir tus claves. Las apps, los borradores y el historial se conservan. Sin el baúl no hay ninguna frase de paso que olvidar.",
           question: "¿Qué pasa si olvido mi frase de paso?",
         },
         {
           answer:
-            "Solo lo que tú lances de forma explícita. AppBoard usa tus claves para leer y editar fichas, pero nunca se publica nada en una tienda sin una acción expresa tuya.",
+            "Leer tus apps, fichas, capturas y reseñas, y enviar tus cambios y respuestas cuando tú lo lanzas. Además, AppBoard trae las reseñas nuevas una vez al día en segundo plano. Nunca se publica nada en una tienda sin una acción expresa tuya.",
           question: "¿Qué puede hacer AppBoard realmente con mis claves?",
         },
         {
           answer:
-            "No. Las credenciales siguen cifradas en el baúl y todo en AppBoard está acotado al espacio de trabajo: tus compañeros trabajan con tus fichas sin ver nunca las claves en bruto.",
-          question: "¿Pueden mis compañeros ver mis credenciales?",
+            "El panel no las vuelve a mostrar después de guardarlas y cada cuenta tiene su propio espacio de trabajo, así que otros usuarios de AppBoard no llegan a tus apps ni a tus claves. El servidor de AppBoard las descifra cuando habla con la tienda en tu nombre. Con el baúl opcional solo puede hacerlo mientras está desbloqueado.",
+          question: "¿Quién puede ver mis credenciales?",
         },
       ],
       title: "Seguridad",

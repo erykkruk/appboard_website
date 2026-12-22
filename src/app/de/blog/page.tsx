@@ -17,7 +17,7 @@ export const metadata: Metadata = buildPageMetadata({
   languages: buildAlternates("/blog"),
   locale: "de_DE",
   path: "/de/blog",
-  title: "Blog auf Deutsch",
+  title: "ASO-Blog: Apps veröffentlichen und optimieren",
 });
 
 function formatDate(date: string): string {

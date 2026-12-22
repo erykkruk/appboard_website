@@ -14,9 +14,9 @@ import { buildPageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import type { JSX } from "react";
 
-const DE_TITLE = "Preise";
+const DE_TITLE = "Preise: ASO-Tool in der Beta kostenlos";
 const DE_DESCRIPTION =
-  "Preise von AppBoard: kostenloser Early Access in der Beta. Geplante Pläne Free, Pro und Team für Einträge im App Store und bei Google Play, KI und ASO-Research.";
+  "AppBoard ist in der Beta kostenlos, ohne Kreditkarte. Geplant sind Free, Pro und Team für Einträge im App Store und bei Google Play, ASO-Research und KI.";
 
 export const metadata: Metadata = buildPageMetadata({
   description: DE_DESCRIPTION,

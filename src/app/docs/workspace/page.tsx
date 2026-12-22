@@ -25,12 +25,12 @@ export default function WorkspacePage(): JSX.Element {
         controls that sit at the workspace level.
       </p>
 
-      <h2>Multiple workspaces</h2>
+      <h2>One workspace per account</h2>
       <p>
-        You can run more than one workspace, which is handy for separating teams,
-        clients, or brands. Each workspace has its own apps, its own encrypted{" "}
-        <a href="/docs/security">vault</a>, and its own settings - data never
-        crosses between them.
+        Your workspace is created when you sign up, and it holds every app you
+        add from both stores. Each account has its own workspace with its own
+        settings and, if you turn it on, its own{" "}
+        <a href="/docs/security">vault</a> - data never crosses between accounts.
       </p>
 
       <h2>Feature flags</h2>

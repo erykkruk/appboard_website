@@ -82,7 +82,7 @@ export default function ConnectAppStorePage(): JSX.Element {
         <li>Open your workspace and start a new App Store connection.</li>
         <li>
           Paste the Issuer ID and Key ID, then upload the .p8 file. AppBoard
-          encrypts all three in the vault before they touch the database.
+          encrypts all three before they touch the database.
         </li>
         <li>
           Save. AppBoard verifies the key and imports the apps it can see on the
@@ -90,9 +90,10 @@ export default function ConnectAppStorePage(): JSX.Element {
         </li>
       </ol>
       <p>
-        If this is your first credential, AppBoard walks you through creating the{" "}
-        <a href="/docs/security">encrypted vault</a>. The vault must be unlocked
-        for AppBoard to use the key - while it is locked, store calls are
+        By default AppBoard uses a server key for this, so there is nothing else
+        to set up. If you turn on the optional{" "}
+        <a href="/docs/security">vault</a> in Settings, it must be unlocked for
+        AppBoard to use your API key - while it is locked, store calls are
         rejected and the UI prompts you to unlock.
       </p>
 

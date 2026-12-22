@@ -82,7 +82,7 @@ export default function ConnectAppStorePlPage(): JSX.Element {
         <li>Otwórz swój workspace i zacznij nowe połączenie z App Store.</li>
         <li>
           Wklej Issuer ID i Key ID, a potem wgraj plik .p8. AppBoard szyfruje
-          wszystkie trzy wartości w sejfie, zanim trafią do bazy danych.
+          wszystkie trzy wartości, zanim trafią do bazy danych.
         </li>
         <li>
           Zapisz. AppBoard weryfikuje klucz i importuje aplikacje, które widzi na
@@ -90,10 +90,11 @@ export default function ConnectAppStorePlPage(): JSX.Element {
         </li>
       </ol>
       <p>
-        Jeśli to Twoje pierwsze dane dostępowe, AppBoard przeprowadzi Cię przez
-        utworzenie <a href="/pl/docs/security">zaszyfrowanego sejfu</a>. Sejf musi
-        być odblokowany, żeby AppBoard mógł użyć klucza. Gdy jest zamknięty,
-        wywołania do sklepu są odrzucane, a interfejs prosi o odblokowanie.
+        Domyślnie AppBoard używa do tego klucza serwera, więc niczego więcej nie
+        konfigurujesz. Jeśli włączysz w ustawieniach opcjonalny{" "}
+        <a href="/pl/docs/security">sejf</a>, musi być odblokowany, żeby AppBoard
+        mógł użyć Twojego API key. Gdy jest zamknięty, wywołania do sklepu są
+        odrzucane, a interfejs prosi o odblokowanie.
       </p>
 
       <h2>Po podłączeniu</h2>

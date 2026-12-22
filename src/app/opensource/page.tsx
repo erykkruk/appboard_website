@@ -24,13 +24,13 @@ import type { Metadata } from "next";
 import type { JSX, ReactNode } from "react";
 
 const OPEN_SOURCE_DESCRIPTION =
-  "AppBoard is open source and self-hostable - backend, admin panel, and website are all public. Free for personal and non-commercial use under the PolyForm Noncommercial License.";
+  "AppBoard's backend, panel and website code is public. Run it on your own server, free for personal and non-commercial use (PolyForm Noncommercial 1.0.0).";
 
 export const metadata: Metadata = buildPageMetadata({
   description: OPEN_SOURCE_DESCRIPTION,
   languages: buildAlternates("/opensource"),
   path: "/opensource",
-  title: "Open source",
+  title: "ASO tool source code and self-hosting",
 });
 
 const ICON_CLASS = "size-5";

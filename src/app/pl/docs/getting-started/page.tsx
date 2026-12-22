@@ -46,9 +46,7 @@ export default function GettingStartedPlPage(): JSX.Element {
       <p>
         Każde konto zaczyna się od workspace&apos;u. Workspace to kontener na
         Twoje aplikacje, połączenia ze sklepami, ustawienia i zaszyfrowane dane
-        dostępowe, a przy okazji granica, na której AppBoard izoluje dane. Później
-        możesz założyć kolejne workspace&apos;y dla osobnych zespołów albo
-        klientów.
+        dostępowe, a przy okazji granica, na której AppBoard izoluje dane.
       </p>
 
       <h2>Dodaj pierwszą aplikację</h2>

@@ -10,14 +10,14 @@ import type { Metadata } from "next";
 import type { JSX } from "react";
 
 const DOCS_DESCRIPTION =
-  "Dokumentacja AppBoard: podłącz App Store i Google Play, edytuj listingi, publikuj z diffami i rollbackiem, prowadź research ASO i zabezpiecz dane dostępowe w sejfie.";
+  "Przewodniki po AppBoard: podłącz App Store Connect i Google Play, edytuj i publikuj listingi, cofaj zmiany, prowadź research ASO i chroń dane dostępowe.";
 
 export const metadata: Metadata = buildPageMetadata({
   description: DOCS_DESCRIPTION,
   languages: buildAlternates("/docs"),
   locale: "pl_PL",
   path: "/pl/docs",
-  title: "Dokumentacja",
+  title: "Dokumentacja: sklepy, listingi i research ASO",
 });
 
 export default function DocsIndexPlPage(): JSX.Element {

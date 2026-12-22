@@ -40,8 +40,8 @@ export default function ConnectGooglePlayPlPage(): JSX.Element {
         </li>
         <li>
           Zacznij nowe połączenie z Google Play w AppBoard i wgraj klucz JSON.
-          Zostanie zaszyfrowany w <a href="/pl/docs/security">sejfie</a>, zanim
-          trafi do bazy.
+          Zostanie <a href="/pl/docs/security">zaszyfrowany</a>, zanim trafi do
+          bazy.
         </li>
       </ol>
 

@@ -25,9 +25,9 @@ import type { OpenSourceRepoId } from "@/lib/i18n/content/opensource";
 import type { Metadata } from "next";
 import type { JSX, ReactNode } from "react";
 
-const PL_TITLE = "Open source";
+const PL_TITLE = "Kod źródłowy narzędzia ASO i self-hosting";
 const PL_DESCRIPTION =
-  "AppBoard jest open source i można go hostować u siebie: backend, panel admina i strona są publiczne. Darmowy do użytku osobistego i niekomercyjnego na licencji PolyForm Noncommercial.";
+  "Kod backendu, panelu i strony AppBoard jest publiczny. Uruchom go na własnym serwerze, za darmo do użytku osobistego i niekomercyjnego.";
 
 export const metadata: Metadata = buildPageMetadata({
   description: PL_DESCRIPTION,

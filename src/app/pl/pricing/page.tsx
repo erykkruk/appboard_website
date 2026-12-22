@@ -14,9 +14,9 @@ import { buildPageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import type { JSX } from "react";
 
-const PL_TITLE = "Cennik";
+const PL_TITLE = "Cennik narzędzia ASO: za darmo w becie";
 const PL_DESCRIPTION =
-  "Cennik AppBoard: darmowy wczesny dostęp w becie. Planowane plany Free, Pro i Team do zarządzania listingami w App Store i Google Play, AI oraz research ASO.";
+  "AppBoard jest darmowy w becie, bez karty. Zobacz planowane pakiety Free, Pro i Team: listingi w App Store i Google Play, research ASO i AI.";
 
 export const metadata: Metadata = buildPageMetadata({
   description: PL_DESCRIPTION,

@@ -78,7 +78,13 @@ export default function ResearchPlPage(): JSX.Element {
         <tbody>
           <tr>
             <td>Śledzone słowa kluczowe</td>
-            <td>Do 15, pozycje sprawdzane w obrębie top 50</td>
+            <td>
+              Do 80 na rynek i aplikację, pozycje sprawdzane w obrębie top 50
+            </td>
+          </tr>
+          <tr>
+            <td>Sprawdzanie pozycji</td>
+            <td>App Store o 00:00 i 12:00, Google Play raz dziennie</td>
           </tr>
           <tr>
             <td>Analiza opinii w jednym przebiegu</td>

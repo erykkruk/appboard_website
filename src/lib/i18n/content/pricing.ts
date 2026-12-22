@@ -54,7 +54,7 @@ const EN: PricingContent = {
       },
       {
         answer:
-          "Store credentials are protected by an end-to-end encrypted vault. Keys are encrypted with a passphrase-derived key, so they are never stored or readable in plaintext on our servers.",
+          "Store credentials are encrypted at rest, by default with a server key. For end-to-end encryption you can turn on the optional vault with your own passphrase: while it is locked, our servers cannot read your keys.",
         question: "How are my store credentials protected?",
       },
       {
@@ -97,7 +97,7 @@ const EN: PricingContent = {
       {
         description: "For developers who treat ASO as a growth channel.",
         features: [
-          "Unlímited connected apps",
+          "Unlimited connected apps",
           "AI assistant via OpenRouter - any model",
           "Keyword, market, and competitor research",
           "Screenshot studio with CLI and CI uploads",
@@ -108,11 +108,10 @@ const EN: PricingContent = {
         regularPrice: "$10",
       },
       {
-        description: "For teams managing portfolios together.",
+        description: "For larger app portfolios.",
         features: [
           "Everything in Pro",
-          "Multiple workspaces with roles",
-          "End-to-end encrypted credentials vault",
+          "Optional end-to-end encrypted credentials vault",
           "Feature flags per workspace",
           "Priority support",
         ],
@@ -137,7 +136,7 @@ const PL: PricingContent = {
       },
       {
         answer:
-          "Dane dostępowe do sklepów chroni sejf szyfrowany end-to-end. Klucze są zaszyfrowane kluczem wyprowadzonym z Twojego hasła, więc na naszych serwerach nigdy nie leżą ani nie dają się odczytać otwartym tekstem.",
+          "Dane dostępowe do sklepów są zapisywane w postaci zaszyfrowanej, domyślnie kluczem serwera. Jeśli chcesz szyfrowania end-to-end, włączasz opcjonalny sejf z własnym hasłem: dopóki jest zamknięty, nasze serwery nie odczytają Twoich kluczy.",
         question: "Jak chronione są moje dane dostępowe do sklepów?",
       },
       {
@@ -191,11 +190,10 @@ const PL: PricingContent = {
         regularPrice: "$10",
       },
       {
-        description: "Dla zespołów, które zarządzają portfolio wspólnie.",
+        description: "Dla większych portfolio aplikacji.",
         features: [
           "Wszystko z planu Pro",
-          "Wiele workspace'ów z rolami",
-          "Sejf na dane dostępowe szyfrowany end-to-end",
+          "Opcjonalny sejf na dane dostępowe szyfrowany end-to-end",
           "Feature flagi per workspace",
           "Priorytetowe wsparcie",
         ],
@@ -221,12 +219,12 @@ const DE: PricingContent = {
       },
       {
         answer:
-          "Store-Zugangsdaten schützt ein Ende-zu-Ende-verschlüsselter Tresor. Die Schlüssel werden mit einem aus Ihrer Passphrase abgeleiteten Schlüssel verschlüsselt und liegen auf unseren Servern nie im Klartext.",
+          "Store-Zugangsdaten werden verschlüsselt gespeichert, standardmäßig mit einem Serverschlüssel. Für Ende-zu-Ende-Verschlüsselung schalten Sie den optionalen Tresor mit eigener Passphrase ein: Solange er gesperrt ist, können unsere Server Ihre Schlüssel nicht lesen.",
         question: "Wie sind meine Store-Zugangsdaten geschützt?",
       },
       {
         answer:
-          "Der KI-Assistent läuft über OpenRouter, Sie wählen also jedes unterstützte Modell für Beschreibungen, Übersetzungen, ASO-Keyword-Vorschlaege und Antworten auf Rezensionen.",
+          "Der KI-Assistent läuft über OpenRouter, Sie wählen also jedes unterstützte Modell für Beschreibungen, Übersetzungen, ASO-Keyword-Vorschläge und Antworten auf Rezensionen.",
         question: "Welche KI-Modelle kann ich nutzen?",
       },
     ],
@@ -275,11 +273,10 @@ const DE: PricingContent = {
         regularPrice: "$10",
       },
       {
-        description: "Für Teams, die ihr Portfolio gemeinsam verwalten.",
+        description: "Für größere App-Portfolios.",
         features: [
           "Alles aus Pro",
-          "Mehrere Workspaces mit Rollen",
-          "Ende-zu-Ende-verschlüsselter Tresor für Zugangsdaten",
+          "Optionaler Ende-zu-Ende-verschlüsselter Tresor für Zugangsdaten",
           "Feature-Flags pro Workspace",
           "Priorisierter Support",
         ],
@@ -304,7 +301,7 @@ const ES: PricingContent = {
       },
       {
         answer:
-          "Las credenciales de las tiendas están protegidas por un baúl cifrado de extremo a extremo. Las claves se cifran con una clave derivada de tu frase de paso, así que nunca se guardan ni se pueden leer en texto plano en nuestros servidores.",
+          "Las credenciales de las tiendas se guardan cifradas, por defecto con una clave del servidor. Si quieres cifrado de extremo a extremo, activa el baúl opcional con tu propia frase de paso: mientras está bloqueado, nuestros servidores no pueden leer tus claves.",
         question: "¿Cómo se protegen mis credenciales de las tiendas?",
       },
       {
@@ -358,11 +355,10 @@ const ES: PricingContent = {
         regularPrice: "$10",
       },
       {
-        description: "Para equipos que gestionan un portfolio juntos.",
+        description: "Para portfolios de apps más grandes.",
         features: [
           "Todo lo de Pro",
-          "Varios espacios de trabajo con roles",
-          "Baúl de credenciales cifrado de extremo a extremo",
+          "Baúl de credenciales opcional, cifrado de extremo a extremo",
           "Feature flags por espacio de trabajo",
           "Soporte prioritario",
         ],

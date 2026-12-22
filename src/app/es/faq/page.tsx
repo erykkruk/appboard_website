@@ -9,9 +9,9 @@ import type { FaqEntry } from "@/lib/schema";
 import type { Metadata } from "next";
 import type { JSX } from "react";
 
-const ES_TITLE = "FAQ";
+const ES_TITLE = "FAQ: configuración, tiendas, seguridad y precios";
 const ES_DESCRIPTION =
-  "Respuestas sobre AppBoard: demo en vivo, conexión con App Store y Google Play, baúl cifrado de credenciales, borradores y publicación, research con IA y precios en beta.";
+  "Respuestas sobre AppBoard: probarlo sin cuenta, conectar App Store y Google Play, cómo se cifran las credenciales, publicación, IA y precios.";
 
 export const metadata: Metadata = buildPageMetadata({
   description: ES_DESCRIPTION,

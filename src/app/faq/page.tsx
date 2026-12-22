@@ -9,13 +9,13 @@ import type { Metadata } from "next";
 import type { JSX } from "react";
 
 const FAQ_DESCRIPTION =
-  "Answers about AppBoard: the live demo, connecting App Store and Google Play, the encrypted credentials vault, drafts and publishing, AI research, and beta pricing.";
+  "Answers about AppBoard: trying it without an account, connecting App Store and Google Play, how store credentials are encrypted, publishing, AI and pricing.";
 
 export const metadata: Metadata = buildPageMetadata({
   description: FAQ_DESCRIPTION,
   languages: buildAlternates("/faq"),
   path: "/faq",
-  title: "FAQ",
+  title: "FAQ: setup, stores, security and pricing",
 });
 
 interface FaqCategory {
@@ -33,7 +33,7 @@ const FAQ_CATEGORIES: FaqCategory[] = [
       },
       {
         answer:
-          "Yes. The live demo is a real AppBoard workspace pre-filled with example apps, reviews and listing history. It opens in one click - no signup and no store credentials - so you can click through every screen before deciding.",
+          "Yes. The live demo is a real AppBoard workspace pre-filled with example apps, reviews and listing history. It opens in one click - no signup and no store credentials - so you can click through every screen before deciding. The free ASO check-up works on any App Store or Google Play link without an account, and in your own workspace you add an app by pasting its store link.",
         question: "Can I try it without connecting my own apps?",
       },
       {
@@ -78,8 +78,8 @@ const FAQ_CATEGORIES: FaqCategory[] = [
       },
       {
         answer:
-          "Yes. You can have multiple apps and multiple workspaces, and app groups link the Android and iOS versions of the same app so you edit and compare them together.",
-        question: "Can I manage multiple apps and workspaces?",
+          "Yes. Your workspace holds all your apps from both stores, and app groups link the Android and iOS versions of the same app so you edit and compare them together.",
+        question: "Can I manage multiple apps?",
       },
     ],
     title: "Stores & connections",
@@ -88,23 +88,23 @@ const FAQ_CATEGORIES: FaqCategory[] = [
     entries: [
       {
         answer:
-          "In an end-to-end encrypted vault. The encryption key is derived from your passphrase, so AppBoard's servers only ever store ciphertext and never see your keys in plaintext.",
+          "Encrypted at rest. By default AppBoard uses a key that stays on the server, separate from the database. If you want end-to-end encryption, turn on the optional vault in Settings: your passphrase then protects the key, and while the vault is locked the servers cannot read your credentials.",
         question: "How are my store credentials stored?",
       },
       {
         answer:
-          "By design there's no backdoor, so a reset wipes the stored credentials and you re-enter your keys afterwards. That's the trade-off for the servers never being able to read them.",
+          "This only concerns the optional vault. There's no recovery code and no backdoor: a reset wipes the stored credentials and disconnects your stores, and you enter your keys again. Your apps, drafts and history stay. Without the vault there is no passphrase to forget.",
         question: "What happens if I forget my passphrase?",
       },
       {
         answer:
-          "Only what you explicitly trigger. AppBoard uses your keys to read and edit listings, but nothing is ever published to a store without an explicit action from you.",
+          "Read your apps, listings, screenshots and reviews, and send your changes and replies when you trigger them. New reviews are also synced once a day in the background. Nothing is ever published to a store without an explicit action from you.",
         question: "What can AppBoard actually do with my keys?",
       },
       {
         answer:
-          "No. Credentials stay encrypted in the vault, and everything in AppBoard is workspace-scoped - teammates work with your listings without ever seeing the raw keys.",
-        question: "Can teammates see my credentials?",
+          "The panel never shows them again after you save them, and every account has its own workspace, so other AppBoard users cannot reach your apps or your keys. AppBoard's server decrypts them when it talks to the store for you. With the optional vault it can do that only while the vault is unlocked.",
+        question: "Who can see my credentials?",
       },
     ],
     title: "Security",

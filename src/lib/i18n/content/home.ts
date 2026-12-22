@@ -205,12 +205,12 @@ const EN: HomeContent = {
     entries: [
       {
         answer:
-          "No. The live demo is a real AppBoard workspace pre-filled with example apps, reviews and listing history. You can click through everything, with no signup and no store credentials needed.",
+          "Yes. The live demo is a real AppBoard workspace with example apps, reviews and listing history, and it opens without signing up. The free ASO check-up reads any App Store or Google Play link, no account needed. And in your own account you add an app by pasting its store link, without API keys.",
         question: "Can I try AppBoard without connecting my own apps?",
       },
       {
         answer:
-          "Your App Store Connect key and Google Play service account live in an end-to-end encrypted vault. They are encrypted with a key derived from your passphrase, so AppBoard's servers never see them in plaintext, and nothing can be published without you unlocking the vault.",
+          "Your App Store Connect key and Google Play service account are encrypted before they are stored, by default with a key that stays on the server. If you want end-to-end encryption, turn on the optional vault in Settings. It is locked with a passphrase only you know, and while it is locked AppBoard's servers cannot read your credentials. You can also work from a store link and hand over no keys at all.",
         question: "Is it safe to hand over my store credentials?",
       },
       {
@@ -264,7 +264,7 @@ const EN: HomeContent = {
       },
       {
         description:
-          "ASO check-up, keyword check and the screenshot editor run in your browser - free, no login, nothing uploaded.",
+          "ASO check-up, keyword check and screenshot editor, free and without a login. The editor keeps your images in the browser.",
         href: "/#free-tools",
         title: "Free tools, no account",
       },
@@ -288,9 +288,9 @@ const EN: HomeContent = {
       },
       {
         description:
-          "Store credentials sit in an end-to-end encrypted vault. AppBoard's servers never see them in plaintext.",
+          "Store credentials are encrypted at rest with a server key. Turn on the optional vault and only your passphrase unlocks them.",
         href: "/docs/security",
-        title: "Encrypted credentials vault",
+        title: "Encrypted store credentials",
       },
       {
         description:
@@ -312,14 +312,14 @@ const EN: HomeContent = {
     ctaLabel: "Open the editor",
     ctaNote: "Free forever · no login",
     description:
-      "Check any listing, score your keywords and design store screenshots - all in your browser, nothing uploaded, no sign-up. The same engine AppBoard uses inside the panel.",
+      "Check any listing, score your keywords and design store screenshots, with no sign-up. The check-up saves its report under a link you can share, the editor uploads nothing. Scores come from the same engine AppBoard uses inside the panel.",
     editorTitle: "Free ASO Screenshot Editor",
     eyebrow: "Free tools",
     tools: [
       {
         ctaLabel: "Check a listing",
         description:
-          "Paste an App Store link: listing score, the keywords you rank for (top 200), the competition and three concrete next steps.",
+          "Paste an App Store or Google Play link: listing score, the keywords you rank for, the competition and up to three next steps. One storefront or all 30, with a report link to share.",
         href: `${APP_URL}/aso-check`,
         title: "ASO check-up",
       },
@@ -388,7 +388,7 @@ const EN: HomeContent = {
       "Every one of these took under a minute - pick a template, your screenshot stays, the scene changes:",
     points: [
       "Real 3D device models - rotate an iPhone or Galaxy in true WebGL, plus drawn and clay styles",
-      "20+ scene templates: hero shots, panoramas, social proof, award laurels, dark mode",
+      "20 scene templates: hero shots, social proof, award laurels, dark mode",
       "Gradients, mesh, patterns, decorative text, shapes - and language variants per locale",
       "Panorama layouts that export as several consecutive store screenshots",
       "100% in your browser - no sign-up, nothing uploaded to a server",
@@ -431,7 +431,7 @@ const EN: HomeContent = {
       },
       {
         description:
-          "Nightly keyword positions with every release and text change marked on the chart, reviews from every storefront in one inbox, and a nudge when a draft sits unpublished.",
+          "Keyword positions with every release and text change marked on the chart: App Store checked at 00:00 and 12:00, Google Play once a day. Plus reviews from every storefront in one inbox, and a nudge when a draft sits unpublished.",
         title: "Track what moved",
       },
     ],
@@ -509,7 +509,7 @@ const EN: HomeContent = {
         points: [
           "Filter the log by field and by language",
           "One-click rollback into your draft, never straight to the store",
-          "A full audit trail of who changed what, and when",
+          "A full record of what changed, when and in which language",
         ],
         title: "An undo button for your store listing",
         visualAlt:
@@ -522,7 +522,7 @@ const EN: HomeContent = {
         lead: "Screenshots, icons and feature graphics live in one grid, per device and per language. Design them in the built-in editor, tilt a real 3D device, and export at the exact size each store demands. This is the actual editor, recorded in the browser.",
         points: [
           "Per language and per device, from iPhone to 10 inch tablets",
-          "Real WebGL device models you can rotate, plus 40 scene templates",
+          "Real WebGL device models you can rotate, plus 20 scene templates",
           "Free to use without an account, and nothing is uploaded to a server",
         ],
         title: "A graphics editor that knows every store size",
@@ -604,12 +604,12 @@ const PL: HomeContent = {
     entries: [
       {
         answer:
-          "Nie trzeba niczego podłączać. Demo na żywo to prawdziwy workspace AppBoard wypełniony przykładowymi aplikacjami, opiniami i historią listingów. Wyklikasz w nim wszystko, bez rejestracji i bez danych dostępowych do sklepów.",
+          "Tak. Demo na żywo to prawdziwy workspace AppBoard z przykładowymi aplikacjami, opiniami i historią listingów, który otworzysz bez rejestracji. Darmowy ASO check-up sprawdzi aplikację po linku z App Store albo Google Play, bez konta. A na własnym koncie dodasz aplikację, wklejając link ze sklepu, bez kluczy API.",
         question: "Czy mogę wypróbować AppBoard bez podłączania własnych aplikacji?",
       },
       {
         answer:
-          "Twój klucz do App Store Connect i konto serwisowe Google Play leżą w sejfie szyfrowanym end-to-end. Są zaszyfrowane kluczem wyprowadzonym z Twojego hasła, więc serwery AppBoard nigdy nie widzą ich otwartym tekstem, a nic nie zostanie opublikowane, dopóki nie odblokujesz sejfu.",
+          "Twój klucz do App Store Connect i konto serwisowe Google Play są szyfrowane, zanim zostaną zapisane, domyślnie kluczem trzymanym na serwerze. Jeśli chcesz szyfrowania end-to-end, włącz w ustawieniach opcjonalny sejf. Zamyka go hasło, które znasz tylko Ty, a dopóki jest zamknięty, serwery AppBoard nie odczytają Twoich danych dostępowych. Możesz też pracować z samego linku do sklepu i nie podawać żadnych kluczy.",
         question: "Czy powierzenie danych dostępowych do sklepów jest bezpieczne?",
       },
       {
@@ -665,7 +665,7 @@ const PL: HomeContent = {
       },
       {
         description:
-          "ASO check-up, keyword check i edytor zrzutów działają w przeglądarce - za darmo, bez logowania, nic nie trafia na serwer.",
+          "ASO check-up, keyword check i edytor zrzutów, za darmo i bez logowania. Edytor zostawia Twoje grafiki w przeglądarce.",
         href: "/pl#free-tools",
         linkLabel: "Dowiedz się więcej",
         title: "Darmowe narzędzia bez konta",
@@ -693,10 +693,10 @@ const PL: HomeContent = {
       },
       {
         description:
-          "Dane dostępowe do sklepów leżą w sejfie szyfrowanym end-to-end. Serwery AppBoard nigdy nie widzą ich otwartym tekstem.",
+          "Dane dostępowe do sklepów szyfruje klucz serwera, zanim zostaną zapisane. Włącz opcjonalny sejf, a odblokuje je tylko Twoje hasło.",
         href: "/pl/docs/security",
         linkLabel: "Dowiedz się więcej",
-        title: "Szyfrowany sejf na dane dostępowe",
+        title: "Zaszyfrowane dane dostępowe",
       },
       {
         description:
@@ -719,14 +719,14 @@ const PL: HomeContent = {
     ctaLabel: "Otwórz edytor",
     ctaNote: "Za darmo na zawsze · bez logowania",
     description:
-      "Sprawdź dowolny listing, oceń swoje słowa kluczowe i zaprojektuj zrzuty do sklepu - wszystko w przeglądarce, nic nie trafia na serwer, bez rejestracji. Ten sam silnik, którego AppBoard używa w panelu.",
+      "Sprawdź dowolny listing, oceń swoje słowa kluczowe i zaprojektuj zrzuty do sklepu, bez rejestracji. Check-up zapisuje raport pod linkiem, który możesz wysłać dalej, a edytor nic nie wysyła na serwer. Oceny liczy ten sam silnik, którego AppBoard używa w panelu.",
     editorTitle: "Darmowy edytor zrzutów ekranu ASO",
     eyebrow: "Darmowe narzędzia",
     tools: [
       {
         ctaLabel: "Sprawdź listing",
         description:
-          "Wklej link z App Store: ocena listingu, słowa kluczowe, na które rankujesz (top 200), konkurencja i trzy konkretne kolejne kroki.",
+          "Wklej link z App Store albo Google Play: ocena listingu, słowa kluczowe, na które rankujesz, konkurencja i do trzech kolejnych kroków. Jeden rynek albo wszystkie 30, z linkiem do raportu, który możesz wysłać dalej.",
         href: `${APP_URL}/aso-check`,
         title: "ASO check-up",
       },
@@ -795,7 +795,7 @@ const PL: HomeContent = {
       "Każdy z nich powstał w mniej niż minutę: wybierasz szablon, Twój zrzut zostaje, zmienia się scena:",
     points: [
       "Prawdziwe modele urządzeń 3D: obracaj iPhone'a albo Galaxy w prawdziwym WebGL, plus style rysowany i clay",
-      "20+ szablonów scen: hero shoty, panoramy, social proof, laury nagród, tryb ciemny",
+      "20 szablonów scen: hero shoty, social proof, laury nagród, tryb ciemny",
       "Gradienty, mesh, wzory, teksty ozdobne, kształty oraz warianty językowe dla każdej lokalizacji",
       "Układy panoramiczne, które eksportują się jako kilka kolejnych zrzutów w sklepie",
       "100% w Twojej przeglądarce: bez rejestracji, nic nie trafia na serwer",
@@ -838,7 +838,7 @@ const PL: HomeContent = {
       },
       {
         description:
-          "Nocne pozycje słów kluczowych z każdym wydaniem i zmianą tekstu zaznaczoną na wykresie, opinie z każdego sklepu w jednej skrzynce i przypomnienie, gdy draft leży nieopublikowany.",
+          "Pozycje słów kluczowych z każdym wydaniem i zmianą tekstu zaznaczoną na wykresie: App Store sprawdzany o 00:00 i 12:00, Google Play raz dziennie. Do tego opinie z każdego sklepu w jednej skrzynce i przypomnienie, gdy draft leży nieopublikowany.",
         title: "Śledź, co się ruszyło",
       },
     ],
@@ -916,7 +916,7 @@ const PL: HomeContent = {
         points: [
           "Filtruj log po polu i po języku",
           "Rollback jednym kliknięciem do wersji roboczej, nigdy prosto do sklepu",
-          "Pełny audit trail: kto co zmienił i kiedy",
+          "Pełny zapis tego, co się zmieniło, kiedy i w którym języku",
         ],
         title: "Cofnij zmiany w listingu jednym kliknięciem",
         visualAlt:
@@ -929,7 +929,7 @@ const PL: HomeContent = {
         lead: "Zrzuty ekranu, ikony i grafiki promocyjne leżą w jednej siatce, per urządzenie i per język. Zaprojektujesz je we wbudowanym edytorze, przechylisz prawdziwe urządzenie 3D i wyeksportujesz dokładnie w wymiarach, których wymaga każdy sklep. To nagranie prawdziwego edytora, prosto z przeglądarki.",
         points: [
           "Per język i per urządzenie, od iPhone'a po tablety 10 cali",
-          "Prawdziwe modele urządzeń WebGL, które obracasz, plus 40 szablonów scen",
+          "Prawdziwe modele urządzeń WebGL, które obracasz, plus 20 szablonów scen",
           "Za darmo i bez konta, nic nie trafia na serwer",
         ],
         title: "Edytor grafik, który zna wymiary każdego sklepu",
@@ -977,7 +977,7 @@ const DE: HomeContent = {
     lead: "Klicken Sie sich durch die Live-Demo und sehen Sie sich einen echten Workspace an, oder verbinden Sie in wenigen Minuten Ihre eigenen Stores. Während der Beta kostenlos.",
     primaryCta: "Live-Demo öffnen",
     secondaryCta: "Kostenloses Konto anlegen",
-    titleHighlight: "ruhig",
+    titleHighlight: "ruhig werden",
     titleLead: "Ihr nächster Release-Tag könnte",
   },
   diffDemo: {
@@ -1012,12 +1012,12 @@ const DE: HomeContent = {
     entries: [
       {
         answer:
-          "Nein. Die Live-Demo ist ein echter AppBoard-Workspace, gefüllt mit Beispiel-Apps, Rezensionen und Eintragsverlauf. Sie können sich durch alles klicken, ohne Registrierung und ohne Store-Zugangsdaten.",
+          "Ja. Die Live-Demo ist ein echter AppBoard-Workspace mit Beispiel-Apps, Rezensionen und Eintragsverlauf und öffnet sich ohne Registrierung. Der kostenlose ASO-Check prüft eine App über ihren Link aus App Store oder Google Play, ohne Konto. Und im eigenen Konto fügen Sie eine App per Store-Link hinzu, ohne API-Schlüssel.",
         question: "Kann ich AppBoard testen, ohne eigene Apps zu verbinden?",
       },
       {
         answer:
-          "Ihr App-Store-Connect-Key und Ihr Google-Play-Service-Account liegen in einem Ende-zu-Ende-verschlüsselten Tresor. Sie werden mit einem aus Ihrer Passphrase abgeleiteten Schlüssel verschlüsselt, die Server von AppBoard sehen sie also nie im Klartext, und ohne entsperrten Tresor lässt sich nichts veröffentlichen.",
+          "Ihr App-Store-Connect-Key und Ihr Google-Play-Service-Account werden verschlüsselt, bevor sie gespeichert werden, standardmäßig mit einem Schlüssel, der auf dem Server bleibt. Wenn Sie Ende-zu-Ende-Verschlüsselung möchten, schalten Sie in den Einstellungen den optionalen Tresor ein. Ihn schützt eine Passphrase, die nur Sie kennen, und solange er gesperrt ist, können die Server von AppBoard Ihre Zugangsdaten nicht lesen. Sie können auch nur mit einem Store-Link arbeiten und gar keine Schlüssel hinterlegen.",
         question: "Ist es sicher, meine Store-Zugangsdaten herzugeben?",
       },
       {
@@ -1055,7 +1055,7 @@ const DE: HomeContent = {
     faqHref: "/de/faq",
     faqLabel: "vollständigen FAQ",
     footnoteLead: "Mehr Antworten in der",
-    footnoteMiddle: "und im",
+    footnoteMiddle: "und in der",
     footnoteTail: ".",
     schemaPath: "/de",
     title: "Fragen, die wirklich gestellt werden",
@@ -1067,42 +1067,49 @@ const DE: HomeContent = {
         description:
           "Einen App-Store- oder Google-Play-Link einfügen, und der ganze Eintrag ist in AppBoard. Die Store-API verbinden Sie später, nur zum Veröffentlichen.",
         href: "/de/docs",
+        linkLabel: "Mehr erfahren",
         title: "Start mit einem Store-Link",
       },
       {
         description:
-          "ASO-Check, Keyword-Check und Screenshot-Editor laufen im Browser - kostenlos, ohne Login, nichts wird hochgeladen.",
+          "ASO-Check, Keyword-Check und Screenshot-Editor, kostenlos und ohne Login. Beim Editor bleiben Ihre Bilder im Browser.",
         href: "/de#free-tools",
+        linkLabel: "Mehr erfahren",
         title: "Kostenlose Tools ohne Konto",
       },
       {
         description:
           "Keyword-Positionen mit Tagesveränderung verfolgen, Märkte vergleichen und jede App im Store analysieren.",
-        href: "/de/docs/research",
+        href: "/docs/research",
+        linkLabel: "Mehr erfahren",
         title: "Keyword- und Marktanalyse",
       },
       {
         description:
           "Rezensionen beider Stores in einem Posteingang, mit Bewertung, Version und Gerät, plus KI-Entwürfe, die Sie freigeben.",
-        href: "/de/docs/reviews",
+        href: "/docs/reviews",
+        linkLabel: "Mehr erfahren",
         title: "Rezensionen in einem Posteingang",
       },
       {
         description:
           "Metadaten und Grafiken im Stapel in beide Stores veröffentlichen, als Entwurf oder direkt zur Prüfung, mit Bericht pro Position.",
-        href: "/de/docs/publishing",
+        href: "/docs/publishing",
+        linkLabel: "Mehr erfahren",
         title: "Aus einem Dashboard veröffentlichen",
       },
       {
         description:
-          "Store-Zugangsdaten liegen in einem Ende-zu-Ende-verschlüsselten Tresor. Die Server von AppBoard sehen sie nie im Klartext.",
-        href: "/de/docs/security",
-        title: "Verschlüsselter Tresor für Zugangsdaten",
+          "Store-Zugangsdaten werden mit einem Serverschlüssel verschlüsselt gespeichert. Mit dem optionalen Tresor entsperrt sie nur Ihre Passphrase.",
+        href: "/docs/security",
+        linkLabel: "Mehr erfahren",
+        title: "Verschlüsselte Store-Zugangsdaten",
       },
       {
         description:
           "Kostenlos in der Beta und dauerhaft quelloffen einsehbar. Betreiben Sie das Ganze jederzeit auf Ihrem eigenen Server.",
-        href: "/de/docs/self-hosting",
+        href: "/docs/self-hosting",
+        linkLabel: "Mehr erfahren",
         title: "Open Source und selbst hostbar",
       },
       {
@@ -1119,14 +1126,14 @@ const DE: HomeContent = {
     ctaLabel: "Editor öffnen",
     ctaNote: "Dauerhaft kostenlos · ohne Login",
     description:
-      "Jeden Eintrag prüfen, eigene Keywords bewerten und Store-Screenshots gestalten - alles im Browser, nichts wird hochgeladen, keine Registrierung. Dieselbe Engine, die AppBoard im Panel nutzt.",
+      "Jeden Eintrag prüfen, eigene Keywords bewerten und Store-Screenshots gestalten, ohne Registrierung. Der ASO-Check speichert seinen Bericht unter einem Link zum Teilen, der Editor lädt nichts hoch. Die Bewertung kommt aus derselben Engine, die AppBoard im Panel nutzt.",
     editorTitle: "Kostenloser ASO-Screenshot-Editor",
     eyebrow: "Kostenlose Tools",
     tools: [
       {
         ctaLabel: "Eintrag prüfen",
         description:
-          "App-Store-Link einfügen: Bewertung des Eintrags, die Keywords, für die Sie ranken (Top 200), der Wettbewerb und drei konkrete nächste Schritte.",
+          "Link aus App Store oder Google Play einfügen: Bewertung des Eintrags, die Keywords, für die Sie ranken, der Wettbewerb und bis zu drei nächste Schritte. Ein Markt oder alle 30, mit einem Berichtslink zum Teilen.",
         href: `${APP_URL}/aso-check`,
         title: "ASO-Check",
       },
@@ -1195,7 +1202,7 @@ const DE: HomeContent = {
       "Jede davon hat unter einer Minute gedauert: Vorlage wählen, Ihr Screenshot bleibt, die Szene wechselt:",
     points: [
       "Echte 3D-Gerätemodelle, iPhone oder Galaxy in echtem WebGL drehen, dazu gezeichnete und Clay-Stile",
-      "Über 20 Szenenvorlagen: Hero-Shots, Panoramen, Social Proof, Award-Lorbeeren, Dark Mode",
+      "20 Szenenvorlagen: Hero-Shots, Social Proof, Award-Lorbeeren, Dark Mode",
       "Verläufe, Mesh, Muster, dekorativer Text, Formen und Sprachvarianten pro Locale",
       "Panorama-Layouts, die als mehrere aufeinanderfolgende Store-Screenshots exportiert werden",
       "Zu 100 Prozent im Browser, ohne Registrierung, nichts wird auf einen Server geladen",
@@ -1238,7 +1245,7 @@ const DE: HomeContent = {
       },
       {
         description:
-          "Nächtliche Keyword-Positionen mit jedem Release und jeder Textänderung im Diagramm markiert, Rezensionen aus jedem Storefront in einem Posteingang und ein Hinweis, wenn ein Entwurf unveröffentlicht liegen bleibt.",
+          "Keyword-Positionen mit jedem Release und jeder Textänderung im Diagramm markiert: App Store um 00:00 und 12:00 Uhr geprüft, Google Play einmal am Tag. Dazu Rezensionen aus jedem Storefront in einem Posteingang und ein Hinweis, wenn ein Entwurf unveröffentlicht liegen bleibt.",
         title: "Sehen, was sich bewegt hat",
       },
     ],
@@ -1269,7 +1276,7 @@ const DE: HomeContent = {
     eyebrow: "Im Panel",
     stops: [
       {
-        docsHref: "/de/docs/listings",
+        docsHref: "/docs/listings",
         docsLabel: "Einträge und Sprachen",
         eyebrow: "Ein Editor",
         lead: "App Store Connect und Google Play einmal verbinden, und AppBoard holt jede Lokalisierung aus beiden Stores. Danach liegen Titel, Untertitel, Beschreibung, Keywords und Neuheiten für jede Sprache in einem einzigen Editor, als Entwürfe.",
@@ -1283,7 +1290,7 @@ const DE: HomeContent = {
           "AppBoard-Eintragseditor mit Feldern für Titel, Kurzbeschreibung und vollständige Beschreibung, Sprach-Tabs und laufenden Zeichenzählern",
       },
       {
-        docsHref: "/de/docs/publishing",
+        docsHref: "/docs/publishing",
         docsLabel: "Veröffentlichen",
         eyebrow: "Diff vor dem Veröffentlichen",
         lead: "Bevor irgendetwas einen Store erreicht, sehen Sie einen Diff im GitHub-Stil: genau welche Felder sich geändert haben, in welcher Sprache, alter Wert gegen das, was gerade live ist. Danach aus einem Dashboard in beide Stores schieben und einen Bericht pro Position bekommen.",
@@ -1296,7 +1303,7 @@ const DE: HomeContent = {
         visualAlt: "",
       },
       {
-        docsHref: "/de/docs/ai-assistant",
+        docsHref: "/docs/ai-assistant",
         docsLabel: "KI-Assistent",
         eyebrow: "KI-Übersetzung",
         lead: "Übersetzung, die ASO versteht, statt Wort für Wort zu übertragen. Titel, Untertitel und Keywords werden mit Blick auf Ihre Store-Limits und die Suchabsicht lokalisiert, und Markenbegriffe, die Sie als nicht zu übersetzen markieren, bleiben unangetastet.",
@@ -1309,27 +1316,27 @@ const DE: HomeContent = {
         visualAlt: "",
       },
       {
-        docsHref: "/de/docs/history-and-rollback",
+        docsHref: "/docs/history-and-rollback",
         docsLabel: "Verlauf und Rollback",
         eyebrow: "Verlauf",
         lead: "Jede veröffentlichte Änderung wird pro Feld und pro Sprache mit Zeitstempel festgehalten, damit Sie die Frage was haben wir im Mai geändert beantworten können, ohne durch Slack zu scrollen. Stellt sich ein Update als Fehler heraus, setzt ein Klick den alten Wert in Ihren Entwurf zurück.",
         points: [
           "Das Protokoll nach Feld und nach Sprache filtern",
           "Rollback per Klick in Ihren Entwurf, nie direkt in den Store",
-          "Ein vollständiger Prüfpfad, wer wann was geändert hat",
+          "Ein vollständiges Protokoll, was sich wann und in welcher Sprache geändert hat",
         ],
         title: "Ein Rückgängig-Knopf für Ihren Store-Eintrag",
         visualAlt:
           "AppBoard-Änderungsverlauf mit rot-grünen Diffs im GitHub-Stil pro Feld und Sprache und Rollback-Schaltflächen",
       },
       {
-        docsHref: "/de/docs/screenshots",
+        docsHref: "/docs/screenshots",
         docsLabel: "Screenshots und Grafiken",
         eyebrow: "Screenshots",
         lead: "Screenshots, Icons und Feature-Grafiken liegen in einem Raster, pro Gerät und pro Sprache. Gestalten Sie sie im eingebauten Editor, kippen Sie ein echtes 3D-Gerät und exportieren Sie in der Größe, die jeder Store verlangt. Das hier ist der echte Editor, im Browser aufgenommen.",
         points: [
           "Pro Sprache und pro Gerät, vom iPhone bis zu 10-Zoll-Tablets",
-          "Echte WebGL-Gerätemodelle zum Drehen, dazu 40 Szenenvorlagen",
+          "Echte WebGL-Gerätemodelle zum Drehen, dazu 20 Szenenvorlagen",
           "Ohne Konto nutzbar, und nichts wird auf einen Server geladen",
         ],
         title: "Ein Grafikeditor, der jede Store-Größe kennt",
@@ -1339,7 +1346,7 @@ const DE: HomeContent = {
           "Bildschirmaufnahme des AppBoard-Screenshot-Editors: die Szenenvorlage Hero 3D wird angewendet und ein WebGL-iPhone-Modell durch Pose-Presets gedreht",
       },
       {
-        docsHref: "/de/docs/research",
+        docsHref: "/docs/research",
         docsLabel: "Research und Rezensionen",
         eyebrow: "Research",
         lead: "AppBoard liest die Rezensionen für Sie und gruppiert die Beschwerden zu Themen, damit Sie erfahren, was immer wieder hakt, ohne Hunderte davon zu lesen. Dieselbe Analyse läuft auf Wettbewerbern, daneben Keyword-Positionen und Marktvergleiche.",
@@ -1412,12 +1419,12 @@ const ES: HomeContent = {
     entries: [
       {
         answer:
-          "No. La demo en vivo es un espacio de trabajo real de AppBoard con apps de ejemplo, reseñas e historial de fichas. Puedes recorrerlo todo sin registro y sin credenciales de tienda.",
+          "Sí. La demo en vivo es un espacio de trabajo real de AppBoard con apps de ejemplo, reseñas e historial de fichas, y se abre sin registro. El ASO check-up gratuito revisa una app a partir de su enlace de App Store o Google Play, sin cuenta. Y en tu propia cuenta añades una app pegando su enlace de la tienda, sin claves de API.",
         question: "¿Puedo probar AppBoard sin conectar mis apps?",
       },
       {
         answer:
-          "Tu clave de App Store Connect y tu cuenta de servicio de Google Play viven en un baúl cifrado de extremo a extremo. Se cifran con una clave derivada de tu frase de paso, así que los servidores de AppBoard nunca las ven en claro, y no se puede publicar nada sin que tú desbloquees el baúl.",
+          "Tu clave de App Store Connect y tu cuenta de servicio de Google Play se cifran antes de guardarse, por defecto con una clave que se queda en el servidor. Si quieres cifrado de extremo a extremo, activa el baúl opcional en los ajustes. Lo protege una frase de paso que solo conoces tú y, mientras está bloqueado, los servidores de AppBoard no pueden leer tus credenciales. También puedes trabajar solo con un enlace de la tienda y no entregar ninguna clave.",
         question: "¿Es seguro entregar mis credenciales de tienda?",
       },
       {
@@ -1453,9 +1460,9 @@ const ES: HomeContent = {
     ],
     eyebrow: "FAQ",
     faqHref: "/es/faq",
-    faqLabel: "FAQ completo",
+    faqLabel: "FAQ completa",
     footnoteLead: "Más respuestas en la",
-    footnoteMiddle: "y en el",
+    footnoteMiddle: "y en la",
     footnoteTail: ".",
     schemaPath: "/es",
     title: "Preguntas que la gente hace de verdad",
@@ -1467,42 +1474,49 @@ const ES: HomeContent = {
         description:
           "Pega un enlace de App Store o Google Play y toda la ficha está en AppBoard. Conecta la API de la tienda más tarde, solo para publicar.",
         href: "/es/docs",
+        linkLabel: "Más información",
         title: "Empieza con un enlace de la tienda",
       },
       {
         description:
-          "ASO check-up, keyword check y el editor de capturas funcionan en tu navegador - gratis, sin login, sin subir nada.",
+          "ASO check-up, keyword check y editor de capturas, gratis y sin login. Con el editor tus imágenes se quedan en el navegador.",
         href: "/es#free-tools",
+        linkLabel: "Más información",
         title: "Herramientas gratis, sin cuenta",
       },
       {
         description:
           "Sigue posiciones de keywords con el movimiento día a día, compara mercados y analiza a la competencia en cualquier app de la tienda.",
-        href: "/es/docs/research",
+        href: "/docs/research",
+        linkLabel: "Más información",
         title: "Research de keywords y mercados",
       },
       {
         description:
           "Las reseñas de las dos tiendas en una bandeja, con valoración, versión y dispositivo, más borradores de IA que apruebas tú.",
-        href: "/es/docs/reviews",
+        href: "/docs/reviews",
+        linkLabel: "Más información",
         title: "Reseñas en una sola bandeja",
       },
       {
         description:
           "Publica metadatos y gráficos por lotes en las dos tiendas, como borrador o directo a revisión, con informe por elemento.",
-        href: "/es/docs/publishing",
+        href: "/docs/publishing",
+        linkLabel: "Más información",
         title: "Publica desde un solo panel",
       },
       {
         description:
-          "Las credenciales viven en un baúl cifrado de extremo a extremo. Los servidores de AppBoard nunca las ven en claro.",
-        href: "/es/docs/security",
-        title: "Baúl de credenciales cifrado",
+          "Las credenciales se guardan cifradas con una clave del servidor. Activa el baúl opcional y solo tu frase de paso las desbloquea.",
+        href: "/docs/security",
+        linkLabel: "Más información",
+        title: "Credenciales de tienda cifradas",
       },
       {
         description:
           "Gratis durante la beta y con el código visible siempre. Ejecuta todo en tu propio servidor cuando quieras.",
-        href: "/es/docs/self-hosting",
+        href: "/docs/self-hosting",
+        linkLabel: "Más información",
         title: "Open source y autoalojable",
       },
       {
@@ -1519,14 +1533,14 @@ const ES: HomeContent = {
     ctaLabel: "Abrir el editor",
     ctaNote: "Gratis para siempre · sin login",
     description:
-      "Revisa cualquier ficha, puntúa tus keywords y diseña capturas para la tienda - todo en tu navegador, sin subir nada, sin registro. El mismo motor que AppBoard usa dentro del panel.",
+      "Revisa cualquier ficha, puntúa tus keywords y diseña capturas para la tienda, sin registro. El check-up guarda su informe en un enlace que puedes compartir y el editor no sube nada. Las puntuaciones salen del mismo motor que AppBoard usa dentro del panel.",
     editorTitle: "Editor de capturas ASO gratuito",
     eyebrow: "Herramientas gratis",
     tools: [
       {
         ctaLabel: "Revisar una ficha",
         description:
-          "Pega un enlace de App Store: puntuación de la ficha, las keywords en las que posicionas (top 200), la competencia y tres siguientes pasos concretos.",
+          "Pega un enlace de App Store o Google Play: puntuación de la ficha, las keywords en las que posicionas, la competencia y hasta tres siguientes pasos. Un mercado o los 30, con un enlace al informe para compartir.",
         href: `${APP_URL}/aso-check`,
         title: "ASO check-up",
       },
@@ -1595,7 +1609,7 @@ const ES: HomeContent = {
       "Cada una llevó menos de un minuto: eliges plantilla, tu captura se queda, cambia la escena:",
     points: [
       "Modelos 3D reales de dispositivos, gira un iPhone o un Galaxy en WebGL de verdad, más estilos dibujado y arcilla",
-      "Más de 20 plantillas de escena: hero, panoramas, prueba social, laureles, modo oscuro",
+      "20 plantillas de escena: hero, prueba social, laureles, modo oscuro",
       "Degradados, mesh, patrones, texto decorativo, formas y variantes por idioma",
       "Diseños panorámicos que se exportan como varias capturas consecutivas",
       "100 % en tu navegador, sin registro y sin subir nada a un servidor",
@@ -1638,7 +1652,7 @@ const ES: HomeContent = {
       },
       {
         description:
-          "Posiciones de keywords cada noche, con cada versión y cambio de texto marcado en la gráfica, reseñas de cada tienda en una bandeja y un aviso cuando un borrador se queda sin publicar.",
+          "Posiciones de keywords con cada versión y cambio de texto marcado en la gráfica: App Store a las 00:00 y a las 12:00, Google Play una vez al día. Además, reseñas de cada tienda en una bandeja y un aviso cuando un borrador se queda sin publicar.",
         title: "Sigue lo que se movió",
       },
     ],
@@ -1669,7 +1683,7 @@ const ES: HomeContent = {
     eyebrow: "Dentro del panel",
     stops: [
       {
-        docsHref: "/es/docs/listings",
+        docsHref: "/docs/listings",
         docsLabel: "Fichas e idiomas",
         eyebrow: "Un editor",
         lead: "Conecta App Store Connect y Google Play una vez y AppBoard trae todas las localizaciones de ambas tiendas. A partir de ahí, título, subtítulo, descripción, keywords y novedades de cada idioma viven en un único editor, como borradores.",
@@ -1683,7 +1697,7 @@ const ES: HomeContent = {
           "Editor de fichas de AppBoard con campos de título, descripción corta y descripción completa, pestañas por idioma y contadores de caracteres en vivo",
       },
       {
-        docsHref: "/es/docs/publishing",
+        docsHref: "/docs/publishing",
         docsLabel: "Publicación",
         eyebrow: "Diff antes de publicar",
         lead: "Antes de que algo llegue a una tienda ves un diff al estilo de GitHub: exactamente qué campos cambiaron, en qué idioma, el valor antiguo frente a lo que hay publicado ahora. Después subes a las dos tiendas desde un panel y recibes un informe por elemento.",
@@ -1696,7 +1710,7 @@ const ES: HomeContent = {
         visualAlt: "",
       },
       {
-        docsHref: "/es/docs/ai-assistant",
+        docsHref: "/docs/ai-assistant",
         docsLabel: "Asistente de IA",
         eyebrow: "Traducción con IA",
         lead: "Traducción que entiende de ASO en lugar de traducir palabra por palabra. Títulos, subtítulos y keywords se localizan teniendo en cuenta los límites de la tienda y la intención de búsqueda, y los términos de marca que marcas como no traducibles se quedan intactos.",
@@ -1709,27 +1723,27 @@ const ES: HomeContent = {
         visualAlt: "",
       },
       {
-        docsHref: "/es/docs/history-and-rollback",
+        docsHref: "/docs/history-and-rollback",
         docsLabel: "Historial y reversión",
         eyebrow: "Historial",
         lead: "Cada cambio publicado queda registrado por campo y por idioma con su marca de tiempo, así que puedes responder a qué cambiamos en mayo sin rebuscar en Slack. Cuando una actualización resulta ser un error, un clic devuelve el valor antiguo a tu borrador.",
         points: [
           "Filtra el registro por campo y por idioma",
           "Reversión en un clic a tu borrador, nunca directa a la tienda",
-          "Un rastro completo de quién cambió qué y cuándo",
+          "Un registro completo de qué cambió, cuándo y en qué idioma",
         ],
         title: "Un botón de deshacer para tu ficha",
         visualAlt:
           "Historial de cambios de AppBoard con diffs en rojo y verde al estilo de GitHub por campo e idioma, y botones de reversión",
       },
       {
-        docsHref: "/es/docs/screenshots",
+        docsHref: "/docs/screenshots",
         docsLabel: "Capturas y gráficos",
         eyebrow: "Capturas",
         lead: "Capturas, iconos y gráficos destacados viven en una sola rejilla, por dispositivo y por idioma. Diséñalos en el editor integrado, inclina un dispositivo 3D real y exporta con el tamaño exacto que exige cada tienda. Esto es el editor de verdad, grabado en el navegador.",
         points: [
           "Por idioma y por dispositivo, del iPhone a las tabletas de 10 pulgadas",
-          "Modelos WebGL reales que puedes girar, más 40 plantillas de escena",
+          "Modelos WebGL reales que puedes girar, más 20 plantillas de escena",
           "Se usa gratis sin cuenta y no se sube nada a un servidor",
         ],
         title: "Un editor de gráficos que conoce todas las medidas",
@@ -1739,7 +1753,7 @@ const ES: HomeContent = {
           "Grabación de pantalla del editor de capturas de AppBoard: se aplica la plantilla Hero 3D y se gira un modelo WebGL de iPhone entre poses predefinidas",
       },
       {
-        docsHref: "/es/docs/research",
+        docsHref: "/docs/research",
         docsLabel: "Research y reseñas",
         eyebrow: "Research",
         lead: "AppBoard lee las reseñas por ti y agrupa las quejas en temas, para que sepas qué falla una y otra vez sin leer cientos. El mismo análisis vale para la competencia, junto a las posiciones de keywords y la comparación de mercados.",

@@ -44,8 +44,7 @@ export default function GettingStartedPage(): JSX.Element {
       <p>
         Every account starts with a workspace. A workspace is the container for
         your apps, store connections, settings, and encrypted credentials - and
-        it is the boundary AppBoard uses to keep data isolated. You can create
-        more workspaces later for separate teams or clients.
+        it is the boundary AppBoard uses to keep data isolated.
       </p>
 
       <h2>Add your first app</h2>

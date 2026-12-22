@@ -14,7 +14,7 @@ export const DOCS_SECTIONS_PL: DocSection[] = [
       },
       {
         description:
-          "Podłącz App Store Connect przez API key: issuer ID, key ID i klucz prywatny .p8, plus to, jak chroni je zaszyfrowany sejf.",
+          "Podłącz App Store Connect przez API key: issuer ID, key ID i klucz prywatny .p8, plus to, jak AppBoard je szyfruje.",
         slug: "connect-app-store",
         title: "Podłącz App Store Connect",
       },
@@ -83,13 +83,13 @@ export const DOCS_SECTIONS_PL: DocSection[] = [
     pages: [
       {
         description:
-          "Jak działa szyfrowany end-to-end sejf na dane dostępowe: passphrase, odblokowywanie i co się dzieje przy resecie.",
+          "Jak AppBoard szyfruje dane dostępowe do sklepów: domyślny klucz serwera, opcjonalny sejf z passphrase i co się dzieje przy resecie.",
         slug: "security",
         title: "Bezpieczeństwo i sejf",
       },
       {
         description:
-          "Workspace'y, feature flagi, grupy aplikacji dla par Android + iOS oraz zarządzanie zakupami in-app i danymi compliance.",
+          "Workspace, feature flagi, grupy aplikacji dla par Android + iOS oraz zarządzanie zakupami in-app i danymi compliance.",
         slug: "workspace",
         title: "Workspace i ustawienia",
       },
@@ -128,7 +128,7 @@ export const DOCS_SECTIONS_DE: DocSection[] = [
       },
       {
         description:
-          "App Store Connect per API-Key verbinden: Issuer ID, Key ID und der private .p8-Schlüssel, und wie der verschlüsselte Tresor sie schützt.",
+          "App Store Connect per API-Key verbinden: Issuer ID, Key ID und der private .p8-Schlüssel, und wie AppBoard sie verschlüsselt.",
         slug: "connect-app-store",
         title: "App Store Connect verbinden",
       },
@@ -197,13 +197,13 @@ export const DOCS_SECTIONS_DE: DocSection[] = [
     pages: [
       {
         description:
-          "Wie der Ende-zu-Ende-verschlüsselte Tresor für Zugangsdaten funktioniert: Passphrase, Entsperren und was beim Zurücksetzen passiert.",
+          "Wie AppBoard Store-Zugangsdaten verschlüsselt: Serverschlüssel als Standard, optionaler Tresor mit Passphrase und was beim Zurücksetzen passiert.",
         slug: "security",
         title: "Sicherheit und Tresor",
       },
       {
         description:
-          "Workspaces, Feature-Flags, App-Gruppen für Android- und iOS-Paare sowie die Verwaltung von In-App-Käufen und Compliance-Daten.",
+          "Workspace, Feature-Flags, App-Gruppen für Android- und iOS-Paare sowie die Verwaltung von In-App-Käufen und Compliance-Daten.",
         slug: "workspace",
         title: "Workspace und Einstellungen",
       },
@@ -234,7 +234,7 @@ export const DOCS_SECTIONS_ES: DocSection[] = [
       },
       {
         description:
-          "Conecta App Store Connect con una clave de API: issuer ID, key ID y el archivo .p8, y cómo los protege el baúl cifrado.",
+          "Conecta App Store Connect con una clave de API: issuer ID, key ID y el archivo .p8, y cómo los cifra AppBoard.",
         slug: "connect-app-store",
         title: "Conectar App Store Connect",
       },
@@ -303,13 +303,13 @@ export const DOCS_SECTIONS_ES: DocSection[] = [
     pages: [
       {
         description:
-          "Cómo funciona el baúl de credenciales cifrado de extremo a extremo: frase de paso, desbloqueo y qué ocurre al restablecerlo.",
+          "Cómo cifra AppBoard las credenciales de tienda: clave del servidor por defecto, baúl opcional con frase de paso y qué ocurre al restablecerlo.",
         slug: "security",
         title: "Seguridad y baúl",
       },
       {
         description:
-          "Espacios de trabajo, feature flags, grupos de apps para parejas Android e iOS y gestión de compras integradas y datos de cumplimiento.",
+          "Espacio de trabajo, feature flags, grupos de apps para parejas Android e iOS y gestión de compras integradas y datos de cumplimiento.",
         slug: "workspace",
         title: "Espacio de trabajo y ajustes",
       },

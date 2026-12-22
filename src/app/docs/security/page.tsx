@@ -21,26 +21,50 @@ export default function SecurityPage(): JSX.Element {
     <DocsLayout slug={SLUG}>
       <p>
         Store credentials - your App Store Connect API key and Google Play service
-        account - are the most sensitive data in AppBoard. They live in an
-        end-to-end encrypted vault that only you can unlock.
+        account - are the most sensitive data in AppBoard. They are always
+        encrypted before they are stored. By default the server holds the key. If
+        you turn on the optional vault, your passphrase protects it instead.
       </p>
 
-      <h2>How the vault works</h2>
+      <h2>The default: a server key</h2>
       <p>
-        The vault&apos;s encryption key is derived from a{" "}
-        <strong>passphrase you set</strong>, scoped to your workspace. Credentials
-        are encrypted before they reach the database, and they can only be
-        decrypted while the vault is unlocked with your passphrase. Store
-        credentials cannot be saved outside the vault - there is no plaintext
-        fallback.
+        AppBoard encrypts store credentials with a server key that is kept outside
+        the database, so a copy of the database alone does not reveal them. There
+        is nothing to set up and nothing to unlock. In this mode the server can
+        decrypt the credentials whenever it needs to talk to a store for you.
+      </p>
+
+      <h2>The optional vault</h2>
+      <p>
+        For end-to-end encryption, open Settings, find the{" "}
+        <strong>Encryption Vault</strong> card and choose{" "}
+        <strong>Enable encryption</strong>. Your browser creates a new encryption
+        key and locks it with a <strong>passphrase you set</strong>. The
+        passphrase never leaves your browser. Credentials you saved earlier are
+        encrypted again with the new key, and the vault covers every store
+        connection in your workspace.
       </p>
 
       <h2>Unlocking</h2>
       <p>
         You unlock the vault by entering your passphrase. While it&apos;s locked,
-        AppBoard can&apos;t decrypt your keys, so any action that needs to reach a
-        store is refused and the interface prompts you to unlock first. Unlock
-        once and AppBoard can use the credentials for that session.
+        AppBoard can&apos;t decrypt your keys, so changes to connected apps and
+        any action that needs to reach a store are refused, and the interface
+        prompts you to unlock first. Background jobs that need your keys, such as
+        the daily review sync, are skipped. Apps added from a store link have no
+        credentials and keep working.
+      </p>
+      <p>
+        While the vault is unlocked, the server keeps the key in memory and uses
+        it to talk to your stores. It drops the key when you lock the vault, after
+        30 minutes without use, or when the server restarts.
+      </p>
+
+      <h2>Turning the vault off</h2>
+      <p>
+        <strong>Disable encryption</strong> encrypts your credentials with the
+        server key again and removes the vault. You need to unlock it first. Your
+        store connections stay as they are.
       </p>
 
       <h2>Resetting the vault</h2>
@@ -48,8 +72,9 @@ export default function SecurityPage(): JSX.Element {
         If you forget the passphrase, the only path forward is a reset - and a
         reset <strong>wipes the vault and every stored credential</strong>. There
         is no recovery code and no backdoor; that&apos;s what makes the vault
-        end-to-end encrypted. After a reset you reconnect your stores and set a
-        new passphrase.
+        end-to-end encrypted. Your apps, drafts and history stay. After a reset
+        you reconnect your stores, and you can turn the vault on again with a new
+        passphrase.
       </p>
 
       <blockquote>
@@ -63,10 +88,13 @@ export default function SecurityPage(): JSX.Element {
 
       <h2>Practical tips</h2>
       <ul>
-        <li>Store the passphrase in a password manager before you save any key.</li>
         <li>
-          Expect to unlock the vault when you start working with store data in a
-          new session.
+          If you use the vault, save the passphrase in a password manager before
+          you enable it.
+        </li>
+        <li>
+          Expect to unlock the vault again when you come back after a longer
+          break.
         </li>
         <li>
           Losing the .p8 or service account JSON isn&apos;t catastrophic - you can

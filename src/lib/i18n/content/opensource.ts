@@ -316,7 +316,7 @@ const EN: OpenSourceContent = {
       },
       {
         description:
-          "Store keys live in an end-to-end encrypted vault on your server. Self-hosting keeps your App Store and Google Play credentials entirely under your control.",
+          "Store keys are encrypted at rest with a key you generate yourself, and an optional passphrase vault adds end-to-end encryption. Self-hosting keeps your App Store and Google Play credentials entirely under your control.",
         title: "Credentials stay yours",
       },
     ],
@@ -533,7 +533,7 @@ const PL: OpenSourceContent = {
       },
       {
         description:
-          "Klucze do sklepów leżą w sejfie szyfrowanym end-to-end na Twoim serwerze. Self-hosting sprawia, że dane dostępowe do App Store i Google Play zostają w całości pod Twoją kontrolą.",
+          "Klucze do sklepów są szyfrowane kluczem, który generujesz samodzielnie, a opcjonalny sejf z hasłem dodaje szyfrowanie end-to-end. Self-hosting sprawia, że dane dostępowe do App Store i Google Play zostają w całości pod Twoją kontrolą.",
         title: "Dane dostępowe zostają Twoje",
       },
     ],
@@ -662,7 +662,7 @@ const DE: OpenSourceContent = {
   research: {
     description:
       "Die meisten ASO-Tools hören bei Keywords auf. AppBoard macht aus Rezensionen und Rankings eine Research-Maschine. Unten ein echter Deep-Durchlauf zu Instagram und TikTok.",
-    docsHref: "/de/docs/research",
+    docsHref: "/docs/research",
     docsLabel: "Zur Doku: Research",
     eyebrow: "Research und KI",
     gallery: [
@@ -728,7 +728,7 @@ const DE: OpenSourceContent = {
       "AppBoard ist quelloffen einsehbar und selbst hostbar. Betreiben Sie es auf eigenen Servern und behalten Sie die volle Kontrolle über Ihre Daten, kostenlos für private und nicht kommerzielle Nutzung.",
     discordCta: "Unserem Discord beitreten",
     docsCta: "Anleitung zum Self-Hosting",
-    docsHref: "/de/docs/self-hosting",
+    docsHref: "/docs/self-hosting",
     eyebrow: "Selbst gehostet",
     githubCta: "Auf GitHub ansehen",
     licenseNote:
@@ -751,7 +751,7 @@ const DE: OpenSourceContent = {
       },
       {
         description:
-          "Store-Schlüssel liegen in einem Ende-zu-Ende-verschlüsselten Tresor auf Ihrem Server. Self-Hosting hält Ihre Zugangsdaten für App Store und Google Play vollständig unter Ihrer Kontrolle.",
+          "Store-Schlüssel werden verschlüsselt gespeichert, mit einem Schlüssel, den Sie selbst erzeugen. Ein optionaler Tresor mit Passphrase ergänzt Ende-zu-Ende-Verschlüsselung. Self-Hosting hält Ihre Zugangsdaten für App Store und Google Play vollständig unter Ihrer Kontrolle.",
         title: "Zugangsdaten bleiben Ihre",
       },
     ],
@@ -880,7 +880,7 @@ const ES: OpenSourceContent = {
   research: {
     description:
       "La mayoría de herramientas ASO se quedan en las keywords. AppBoard convierte reseñas y rankings en un motor de research. Abajo, una pasada real en profundidad sobre Instagram y TikTok.",
-    docsHref: "/es/docs/research",
+    docsHref: "/docs/research",
     docsLabel: "Leer la documentación: Research",
     eyebrow: "Research e IA",
     gallery: [
@@ -943,10 +943,10 @@ const ES: OpenSourceContent = {
   },
   selfHosted: {
     description:
-      "El código de AppBoard es visible y se puede autoalojar. Ejecútalo en tus propios servidores y manten el control total de tus datos, gratis para uso personal y no comercial.",
+      "El código de AppBoard es visible y se puede autoalojar. Ejecútalo en tus propios servidores y mantén el control total de tus datos, gratis para uso personal y no comercial.",
     discordCta: "Entrar en nuestro Discord",
     docsCta: "Guía de self-hosting",
-    docsHref: "/es/docs/self-hosting",
+    docsHref: "/docs/self-hosting",
     eyebrow: "Autoalojado",
     githubCta: "Ver en GitHub",
     licenseNote:
@@ -969,7 +969,7 @@ const ES: OpenSourceContent = {
       },
       {
         description:
-          "Las claves de las tiendas viven en un baúl cifrado de extremo a extremo en tu servidor. El self-hosting deja tus credenciales de App Store y Google Play enteramente bajo tu control.",
+          "Las claves de las tiendas se guardan cifradas con una clave que generas tú, y un baúl opcional con frase de paso añade cifrado de extremo a extremo. El self-hosting deja tus credenciales de App Store y Google Play enteramente bajo tu control.",
         title: "Las credenciales siguen siendo tuyas",
       },
     ],
