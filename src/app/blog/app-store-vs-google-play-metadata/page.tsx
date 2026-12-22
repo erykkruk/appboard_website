@@ -152,7 +152,16 @@ export default function Page(): JSX.Element {
         Do not put spaces after your commas - each space costs a character you
         could spend on another term. Do not repeat any word already in your
         title or subtitle; those are indexed, so repeating them is pure waste.
-        And do not add your own brand name - you already rank for it.
+        And do not add your own brand name - you already rank for it. Apple lists
+        what else to leave out, plurals among them, on{" "}
+        <a href="https://developer.apple.com/app-store/search/">
+          its page about App Store search
+        </a>
+        . How to find the words is in our{" "}
+        <Link href="/blog/keyword-research-for-apps">
+          keyword research workflow
+        </Link>
+        .
       </p>
 
       <h2>Promotional text: the field with no ranking value</h2>
@@ -161,7 +170,11 @@ export default function Page(): JSX.Element {
         description and - this is the useful part - can be changed without
         submitting a new build. It is perfect for a sale, an event, or a
         &quot;new in this version&quot; note. It is not indexed, so keywords
-        here do nothing for search. Google Play has no direct equivalent; the
+        here do nothing for search, which{" "}
+        <a href="https://developer.apple.com/app-store/product-page/">
+          Apple confirms
+        </a>
+        . Google Play has no direct equivalent; the
         closest lever is editing your short description.
       </p>
 
@@ -226,10 +239,14 @@ export default function Page(): JSX.Element {
       <h2>Reviews and replies</h2>
       <p>
         You can reply publicly to reviews on both stores, but the mechanics
-        differ. Google Play allows one reply per review, and you can edit it
-        later. The App Store also supports public replies, but your reply appears
-        after moderation rather than instantly. Neither store lets you reply
-        privately, so every response is public-facing copy - write accordingly.
+        differ a little. Both show one reply per review, and you can edit it at
+        any time. On the App Store a reply can take{" "}
+        <a href="https://developer.apple.com/help/app-store-connect/monitor-ratings-and-reviews/respond-to-reviews">
+          up to 24 hours to appear
+        </a>
+        . Neither store lets you reply privately, so every response is
+        public-facing copy. What to write is in our guide to{" "}
+        <Link href="/blog/respond-to-app-reviews">answering app reviews</Link>.
       </p>
       <table>
         <thead>
@@ -247,13 +264,13 @@ export default function Page(): JSX.Element {
           </tr>
           <tr>
             <td>Replies per review</td>
-            <td>One thread</td>
+            <td>One reply, editable</td>
             <td>One reply, editable</td>
           </tr>
           <tr>
             <td>When it appears</td>
-            <td>After moderation</td>
-            <td>Immediately</td>
+            <td>Within 24 hours, pending until then</td>
+            <td>After you publish it</td>
           </tr>
         </tbody>
       </table>
@@ -270,8 +287,8 @@ export default function Page(): JSX.Element {
       <p>
         The tab-juggling is the hard part - keeping two consoles, several
         languages, and two sets of rules straight in your head. Managing both
-        listings in one place (with per-language counters against each
-        store&apos;s exact limit) is most of why AppBoard exists. But even a
+        listings in one place, with character counters per language, is most of
+        why AppBoard exists. But even a
         spreadsheet with these limits pinned at the top will save you from the
         common mistakes.
       </p>

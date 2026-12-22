@@ -218,7 +218,7 @@ export default function Page(): JSX.Element {
           <tr>
             <td>Length</td>
             <td>15 to 30 s</td>
-            <td>No hard limit, 30 to 90 s recommended</td>
+            <td>No limit stated, only the first 30 s autoplay</td>
           </tr>
           <tr>
             <td>In search results</td>
@@ -233,7 +233,7 @@ export default function Page(): JSX.Element {
           <tr>
             <td>Orientation</td>
             <td>Portrait or landscape, and it changes the layout</td>
-            <td>Landscape 16:9 preferred</td>
+            <td>Landscape or portrait, without black bars</td>
           </tr>
           <tr>
             <td>Per language</td>
@@ -289,9 +289,14 @@ export default function Page(): JSX.Element {
 
       <h2>The App Store landscape trap</h2>
       <p>
-        Apple lets a preview be portrait or landscape and warns about neither
-        consequence. On the product page a landscape preview does not lead the
-        gallery, it moves into a separate <em>A Closer Look</em> section:
+        Apple lets a preview be portrait or landscape. If its aspect ratio
+        differs from your screenshots, it does not lead the gallery on the
+        product page. It moves into a separate <em>A Closer Look</em> section,
+        which Apple mentions in{" "}
+        <a href="https://developer.apple.com/help/app-store-connect/reference/app-information/app-preview-specifications">
+          one sentence of its preview specifications
+        </a>
+        :
       </p>
       <figure>
         <Image
@@ -347,9 +352,8 @@ export default function Page(): JSX.Element {
           and subtitle carry it.
         </li>
         <li>
-          <strong>Never mix orientations</strong> in one device&apos;s set. A
-          portrait UI in a landscape frame is a documented App Review rejection
-          reason, and the{" "}
+          <strong>Never mix orientations</strong> in one device&apos;s set, or
+          the preview leaves the gallery. The{" "}
           <Link href="/blog/app-store-screenshot-sizes">
             exact sizes each store expects
           </Link>{" "}
@@ -426,9 +430,10 @@ export default function Page(): JSX.Element {
         Play are free. Run video against no video, and poster frames against each
         other separately, because those are two different experiments. Give each
         two weeks, change one variable, and record what the listing looked like
-        when the numbers moved. That last part is what quietly breaks, and
-        keeping a per-language, per-store record of what shipped and when is a
-        large part of what we built <Link href="/pricing">AppBoard</Link> to do.
+        when the numbers moved. That last part is what quietly breaks.{" "}
+        <Link href="/pricing">AppBoard</Link> keeps such a record for the texts
+        you publish from it, per language and store. For videos and screenshots
+        you have to write it down yourself.
       </p>
       <p>
         Do the cheap check first, though. Search for your own app on a phone that
@@ -447,7 +452,16 @@ export default function Page(): JSX.Element {
 
       <p>
         Store rules verified against Apple and Google documentation in August
-        2026. Conversion figures come from A/B testing vendors (SplitMetrics,
+        2026. Length, format and orientation checked again on December 22, 2026,
+        against{" "}
+        <a href="https://developer.apple.com/help/app-store-connect/reference/app-information/app-preview-specifications">
+          Apple&apos;s preview specifications
+        </a>{" "}
+        and{" "}
+        <a href="https://support.google.com/googleplay/android-developer/answer/9866151?hl=en">
+          Google&apos;s preview asset rules
+        </a>
+        . Conversion figures come from A/B testing vendors (SplitMetrics,
         StoreMaven, AppFollow) and are directional, not peer-reviewed.
       </p>
     </ArticleLayout>

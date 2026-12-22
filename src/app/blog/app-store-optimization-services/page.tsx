@@ -178,7 +178,7 @@ export default function Page(): JSX.Element {
       </table>
       <p>
         Against that, the tooling side is knowable, because tool vendors publish
-        prices. Paid ASO tools start at $9.99 per month and mid tiers land
+        prices. Paid ASO tools start at about $9 a month and mid tiers land
         between $150 and $500. Apple charges $99 a year for the Developer
         Program and Google charges $25 once. We compared the tools and their
         actual verified prices in{" "}
@@ -301,7 +301,15 @@ export default function Page(): JSX.Element {
         install, ratings priced per rating, and reviews priced per review,
         including guaranteed reviews delivered on a schedule. The pricing is
         real. So are the consequences: buying installs, ratings or reviews
-        violates both stores&apos; guidelines, and enforcement ranges from update
+        violates the rules of{" "}
+        <a href="https://developer.apple.com/app-store/review/guidelines/#5.6.3">
+          Apple
+        </a>{" "}
+        and{" "}
+        <a href="https://support.google.com/googleplay/android-developer/answer/9898684?hl=en">
+          Google
+        </a>
+        , and enforcement ranges from update
         rejection to permanent removal of the app and termination of the
         developer account. Removal for manipulation is frequently not reversed on
         appeal.

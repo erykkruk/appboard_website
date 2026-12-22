@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import { ArticleLayout } from "@/components/layout/article-layout";
@@ -38,7 +39,11 @@ export default function Page(): JSX.Element {
         Both stores collapse the description and show only the first line or two
         before a &quot;more&quot; tap. Assume most people read only that. So
         your opening sentence has to state, plainly, what the app does and who it
-        is for - not set a mood.
+        is for - not set a mood. Apple says the same on{" "}
+        <a href="https://developer.apple.com/app-store/product-page/">
+          its product page guide
+        </a>
+        : the first sentence is what people read without tapping for more.
       </p>
       <p>
         <strong>Weak:</strong> In today&apos;s fast-paced world, staying
@@ -79,8 +84,8 @@ export default function Page(): JSX.Element {
         </li>
       </ul>
       <p>
-        You have 4000 characters on both stores. That is room for maybe 250-350
-        words of actual content. Using all 4000 is almost always a mistake; the
+        You have 4000 characters on both stores. That is room for roughly 600
+        words in English. Using all 4000 is almost always a mistake; the
         density of a good landing page beats the length of a bad one.
       </p>
 
@@ -89,14 +94,22 @@ export default function Page(): JSX.Element {
         On Google Play the description feeds search, so your two or three target
         phrases should appear - but naturally, a couple of times, in sentences a
         human would actually write. Keyword-stuffing (&quot;best free habit
-        tracker habit app habit tracking daily habits&quot;) reads like spam and
-        Google demotes it. If you would be embarrassed to read the sentence
+        tracker habit app habit tracking daily habits&quot;) reads like spam, and{" "}
+        <a href="https://support.google.com/googleplay/android-developer/answer/9898842?hl=en">
+          Google&apos;s metadata policy
+        </a>{" "}
+        does not allow repetitive keywords. If you would be embarrassed to read the sentence
         aloud, rewrite it.
       </p>
       <p>
         On the App Store, since the description is not indexed, drop the keyword
         anxiety entirely and write purely to convince. Your keywords live in the
-        dedicated field; the description is a sales page.
+        dedicated field; the description is a sales page. All fields and limits
+        are side by side in our{" "}
+        <Link href="/blog/app-store-vs-google-play-metadata">
+          metadata comparison of both stores
+        </Link>
+        .
       </p>
 
       <h2>Concrete beats clever</h2>
@@ -141,7 +154,8 @@ export default function Page(): JSX.Element {
         flat, the keyword phrases people actually search differ by market, and
         the first-line hook that lands in English may be clumsy in German. At
         minimum, hand-check the opening line and the feature headers per locale -
-        those are what people read.
+        those are what people read. Which markets to start with is in our{" "}
+        <Link href="/blog/app-store-localization">localization guide</Link>.
       </p>
 
       <h2>Keep a version history</h2>
@@ -150,9 +164,10 @@ export default function Page(): JSX.Element {
         deprecated one, and six months later you cannot remember what the
         original said or which edit moved conversion. Version the copy the way
         you version code - every change, per language, with the ability to roll
-        back. This is exactly what AppBoard&apos;s change history is for, but the
-        principle holds with any tool: never let your live copy be the only copy
-        you have.
+        back. AppBoard records every text you publish from its Text &amp; keywords
+        page, per field and language, and can bring an old value back as a draft.
+        The principle holds with any tool: never let your live copy be the only
+        copy you have.
       </p>
 
       <h2>A quick editing pass</h2>

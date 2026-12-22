@@ -26,9 +26,9 @@ export default function Page(): JSX.Element {
   return (
     <ArticleLayout article={article}>
       <p>
-        Screenshots sell your app better than any sentence you write. Most
-        visitors decide from the first two frames without scrolling and without
-        reading a word of your description. Yet screenshots are usually an
+        Screenshots sell your app better than any sentence you write. The first
+        ones already show up in App Store search, before anybody has opened your
+        page or read a word of your description. Yet screenshots are usually an
         afterthought - a few raw captures with no caption, in whatever order the
         export tool spat them out. Fixing that is one of the highest-return
         things you can do to a listing.
@@ -200,9 +200,13 @@ export default function Page(): JSX.Element {
         localized listing needs its own screenshot set with translated captions.
         Upload English captions to your Japanese listing and that is exactly what
         Japanese users see. Managing separate screenshot sets per language and
-        per device is tedious enough that it gets skipped; a grid that shows
-        every set against each store&apos;s size requirements (which is one of
-        the things AppBoard organizes) keeps it from slipping.
+        per device is tedious enough that it gets skipped. AppBoard{" "}
+        <Link href="/docs/screenshots">
+          shows them per language and device
+        </Link>{" "}
+        next to the sizes the store expects, and the free{" "}
+        <Link href="/screenshot-editor">screenshot editor</Link> exports the
+        exact sizes.
       </p>
 
       <h2>Do not forget the preview video</h2>
@@ -220,18 +224,23 @@ export default function Page(): JSX.Element {
       <p>
         Whatever you ship, treat visuals as an experiment, not a one-time task.
         Change the first frame, wait a couple of weeks, and watch whether your
-        install rate moves. Screenshots are the highest-leverage thing to test
-        because they carry most of the conversion - a better frame one can lift
-        installs more than any keyword change you make that quarter.
+        install rate moves. Both stores have a free tool for that:{" "}
+        <a href="https://developer.apple.com/app-store/product-page-optimization/">
+          Product Page Optimization
+        </a>{" "}
+        on the App Store and{" "}
+        <a href="https://support.google.com/googleplay/android-developer/answer/12053285?hl=en">
+          store listing experiments
+        </a>{" "}
+        on Google Play.
       </p>
 
       <h2>A test you can run today</h2>
       <p>
         Show a friend who has never seen your app just the first two screenshots,
         for three seconds, then hide them. Ask what the app does and who it is
-        for. If they can answer, your frames are working. If they hesitate, your
-        first two frames are not pulling their weight - and that is where nearly
-        all of your conversion is won or lost.
+        for. If they can answer, your frames are working. If they hesitate, fix
+        those two before you touch anything else.
       </p>
     </ArticleLayout>
   );

@@ -227,7 +227,7 @@ export default function Page(): JSX.Element {
           <tr>
             <td>Länge</td>
             <td>15 bis 30 s</td>
-            <td>Kein hartes Limit, empfohlen 30 bis 90 s</td>
+            <td>Kein Limit genannt, nur die ersten 30 s starten von selbst</td>
           </tr>
           <tr>
             <td>In den Suchergebnissen</td>
@@ -242,7 +242,7 @@ export default function Page(): JSX.Element {
           <tr>
             <td>Ausrichtung</td>
             <td>Hoch- oder Querformat, und das ändert das Layout</td>
-            <td>Querformat 16:9 bevorzugt</td>
+            <td>Quer- oder Hochformat, ohne schwarze Balken</td>
           </tr>
           <tr>
             <td>Pro Sprache</td>
@@ -298,9 +298,14 @@ export default function Page(): JSX.Element {
 
       <h2>Die Querformat-Falle im App Store</h2>
       <p>
-        Apple erlaubt Hoch- und Querformat und warnt vor keiner der Folgen. Auf
-        der Produktseite führt ein Querformat-Video nicht die Galerie an, es
-        wandert in einen eigenen Abschnitt <em>A Closer Look</em>:
+        Apple erlaubt Hoch- und Querformat. Weicht das Seitenverhältnis des
+        Videos von dem Ihrer Screenshots ab, führt es auf der Produktseite nicht
+        die Galerie an, sondern wandert in einen eigenen Abschnitt{" "}
+        <em>A Closer Look</em>. Apple erwähnt das in{" "}
+        <a href="https://developer.apple.com/help/app-store-connect/reference/app-information/app-preview-specifications">
+          einem Satz der App-Preview-Spezifikation
+        </a>
+        :
       </p>
       <figure>
         <Image
@@ -356,8 +361,7 @@ export default function Page(): JSX.Element {
         </li>
         <li>
           <strong>Nie Ausrichtungen mischen</strong> innerhalb eines Geräte-Satzes.
-          Eine Hochformat-Oberfläche in einem Querformat-Rahmen ist ein
-          dokumentierter Ablehnungsgrund im App Review.
+          Sonst fällt das Video aus der Galerie.
         </li>
         <li>
           <strong>Nach jedem Release auf einem sauberen Gerät prüfen.</strong> Für
@@ -423,10 +427,10 @@ export default function Page(): JSX.Element {
         Optimization im App Store und Store-Eintrag-Experimente bei Google Play
         sind kostenlos. Video gegen kein Video, und getrennt davon Standbilder
         gegeneinander. Zwei Wochen pro Test, eine Variable, und notieren, wie der
-        Eintrag aussah, als sich die Zahlen bewegten. Genau das bricht still weg,
-        und festzuhalten, was wann pro Sprache und pro Store ausgeliefert wurde,
-        ist ein großer Teil dessen, wofür wir{" "}
-        <Link href="/pricing">AppBoard</Link> gebaut haben. Die Einrichtung
+        Eintrag aussah, als sich die Zahlen bewegten. Genau das bricht still weg.{" "}
+        <Link href="/de/pricing">AppBoard</Link> hält das für die Texte fest, die
+        Sie daraus veröffentlichen, pro Sprache und pro Store. Videos und
+        Screenshots müssen Sie selbst notieren. Die Einrichtung
         beider Konsolen steht in den Leitfäden zu{" "}
         <Link href="/de/blog/app-store-connect-app-veroeffentlichen">
           App Store Connect
@@ -454,7 +458,16 @@ export default function Page(): JSX.Element {
 
       <p>
         Store-Regeln geprüft an der Dokumentation von Apple und Google im August
-        2026. Die Conversion-Zahlen stammen von A/B-Testing-Anbietern
+        2026. Länge, Format und Ausrichtung haben wir am 22. Dezember 2026 erneut
+        geprüft, in{" "}
+        <a href="https://developer.apple.com/help/app-store-connect/reference/app-information/app-preview-specifications">
+          Apples Spezifikation für App Previews
+        </a>{" "}
+        und in{" "}
+        <a href="https://support.google.com/googleplay/android-developer/answer/9866151?hl=en">
+          Googles Regeln für die Grafiken und Videos im Store-Eintrag
+        </a>
+        . Die Conversion-Zahlen stammen von A/B-Testing-Anbietern
         (SplitMetrics, StoreMaven, AppFollow) und sind Richtwerte.
       </p>
     </ArticleLayout>

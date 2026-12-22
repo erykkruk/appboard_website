@@ -50,6 +50,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     tag: "Creative",
     title: "App preview video vs screenshots: what actually converts",
     topic: "creatives",
+    updated: "2026-12-22",
   },
   {
     date: "2026-08-07",
@@ -60,6 +61,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     tag: "Strategy",
     title: "App store optimization services vs doing it yourself",
     topic: "strategy",
+    updated: "2026-12-22",
   },
   {
     date: "2026-08-05",
@@ -70,6 +72,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     tag: "Localization",
     title: "App localization: which markets are actually worth it",
     topic: "metadata",
+    updated: "2026-12-22",
   },
   {
     date: "2026-08-03",
@@ -124,6 +127,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     tag: "Copywriting",
     title: "How to write app store descriptions people actually read",
     topic: "metadata",
+    updated: "2026-12-22",
   },
   {
     date: "2026-06-15",
@@ -134,6 +138,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     tag: "Research",
     title: "Keyword research for apps: a practical workflow",
     topic: "metadata",
+    updated: "2026-12-22",
   },
   {
     date: "2026-06-08",
@@ -155,6 +160,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     tag: "Reviews",
     title: "How (and why) to respond to every app review",
     topic: "strategy",
+    updated: "2026-12-22",
   },
 ];
 
@@ -168,6 +174,7 @@ export const BLOG_ARTICLES_PL: BlogArticle[] = [
     tag: "Kreacje",
     title: "Wideo promocyjne aplikacji czy zrzuty ekranu: co konwertuje lepiej",
     topic: "creatives",
+    updated: "2026-12-22",
   },
   {
     date: "2026-08-09",
@@ -223,6 +230,7 @@ export const BLOG_ARTICLES_DE: BlogArticle[] = [
     tag: "Creatives",
     title: "App Preview Video oder Screenshots: was wirklich konvertiert",
     topic: "creatives",
+    updated: "2026-12-22",
   },
   {
     date: "2026-08-11",
@@ -278,6 +286,7 @@ export const BLOG_ARTICLES_ES: BlogArticle[] = [
     tag: "Creatividades",
     title: "Vídeo promocional o capturas: qué convierte mejor en las tiendas",
     topic: "creatives",
+    updated: "2026-12-22",
   },
   {
     date: "2026-08-11",

@@ -224,7 +224,7 @@ export default function Page(): JSX.Element {
           <tr>
             <td>Długość</td>
             <td>15 do 30 s</td>
-            <td>Brak twardego limitu, zalecane 30 do 90 s</td>
+            <td>Limitu nie podano, samo odtwarza się tylko pierwsze 30 s</td>
           </tr>
           <tr>
             <td>W wynikach wyszukiwania</td>
@@ -239,7 +239,7 @@ export default function Page(): JSX.Element {
           <tr>
             <td>Orientacja</td>
             <td>Pionowa albo pozioma, i to zmienia układ strony</td>
-            <td>Preferowana pozioma 16:9</td>
+            <td>Pozioma albo pionowa, bez czarnych pasów</td>
           </tr>
           <tr>
             <td>Per język</td>
@@ -297,9 +297,14 @@ export default function Page(): JSX.Element {
 
       <h2>Pułapka poziomego wideo w App Store</h2>
       <p>
-        Apple pozwala, żeby App Preview było pionowe albo poziome, i nie ostrzega
-        przed żadną z konsekwencji. Na karcie produktu poziome wideo nie prowadzi
-        galerii, tylko trafia do osobnej sekcji <em>A Closer Look</em>:
+        Apple pozwala, żeby App Preview było pionowe albo poziome. Jeśli jego
+        proporcje różnią się od zrzutów ekranu, na karcie produktu nie prowadzi
+        galerii, tylko trafia do osobnej sekcji <em>A Closer Look</em>. Apple
+        wspomina o tym w{" "}
+        <a href="https://developer.apple.com/help/app-store-connect/reference/app-information/app-preview-specifications">
+          jednym zdaniu specyfikacji App Preview
+        </a>
+        :
       </p>
       <figure>
         <Image
@@ -355,8 +360,7 @@ export default function Page(): JSX.Element {
         </li>
         <li>
           <strong>Nigdy nie mieszaj orientacji</strong> w zestawie dla jednego
-          urządzenia. Pionowy interfejs w poziomej ramce to udokumentowany powód
-          odrzucenia w App Review, a{" "}
+          urządzenia, bo wideo wypadnie z galerii. Sprawdź też{" "}
           <Link href="/pl/blog/app-store-connect-publikacja-aplikacji">
             wymagane rozmiary zrzutów
           </Link>{" "}
@@ -429,9 +433,9 @@ export default function Page(): JSX.Element {
         darmowe. Puść wideo przeciwko brakowi wideo, a osobno klatki poster
         przeciwko sobie. Daj każdemu testowi dwa tygodnie, zmieniaj jedną rzecz
         naraz i zapisuj, jak wyglądał listing, kiedy liczby drgnęły. Ta ostatnia
-        część po cichu się sypie, a trzymanie zapisu tego, co i kiedy poszło, per
-        język i per sklep, to spora część tego, po co zrobiliśmy{" "}
-        <Link href="/pricing">AppBoard</Link>. Konfigurację obu konsol opisaliśmy
+        część po cichu się sypie. <Link href="/pl/pricing">AppBoard</Link>{" "}
+        trzyma taki zapis dla tekstów, które z niego publikujesz, per język i per
+        sklep. Wideo i zrzuty musisz zapisywać samodzielnie. Konfigurację obu konsol opisaliśmy
         w przewodnikach po{" "}
         <Link href="/pl/blog/app-store-connect-publikacja-aplikacji">
           App Store Connect
@@ -459,7 +463,16 @@ export default function Page(): JSX.Element {
 
       <p>
         Zasady sklepów sprawdzone w dokumentacji Apple i Google w sierpniu 2026
-        roku. Dane o konwersji pochodzą od dostawców narzędzi do testów A/B
+        roku. Długość, format i orientację sprawdziliśmy ponownie 22 grudnia 2026
+        w{" "}
+        <a href="https://developer.apple.com/help/app-store-connect/reference/app-information/app-preview-specifications">
+          specyfikacji App Preview od Apple
+        </a>{" "}
+        i w{" "}
+        <a href="https://support.google.com/googleplay/android-developer/answer/9866151?hl=en">
+          zasadach Google dla materiałów na karcie aplikacji
+        </a>
+        . Dane o konwersji pochodzą od dostawców narzędzi do testów A/B
         (SplitMetrics, StoreMaven, AppFollow) i są kierunkowe, nie recenzowane
         naukowo.
       </p>

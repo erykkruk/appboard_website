@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import { ArticleLayout } from "@/components/layout/article-layout";
@@ -40,9 +41,9 @@ export default function Page(): JSX.Element {
       <h3>Store autocomplete</h3>
       <p>
         Type your core term into the App Store and Google Play search bars and
-        write down every suggestion. Autocomplete is ranked by real query
-        popularity, so it is the closest thing to free volume data you have. Do
-        it on both stores - their suggestions differ.
+        write down every suggestion. Neither store explains how it orders them,
+        but they show you phrases the store itself offers to people who search.
+        Do it on both stores - their suggestions differ.
       </p>
       <h3>Your own reviews</h3>
       <p>
@@ -118,6 +119,9 @@ export default function Page(): JSX.Element {
         with tens of thousands of ratings, or a thin field of smaller apps? Is
         the exact phrase in their titles, or are they ranking loosely? A term
         where the top apps do not even target it directly is a term you can take.
+        For a second opinion, our free{" "}
+        <Link href="/keyword-check">keyword check</Link> estimates popularity and
+        difficulty for up to five keywords a day.
       </p>
 
       <h2>Step 3: place keywords by store</h2>
@@ -129,7 +133,11 @@ export default function Page(): JSX.Element {
         <li>
           <strong>App Store:</strong> highest-value phrases in the title and
           subtitle; everything else in the 100-character keywords field,
-          comma-separated with no spaces, never repeating title words.
+          comma-separated with no spaces, never repeating title words.{" "}
+          <a href="https://developer.apple.com/app-store/search/">
+            Apple&apos;s own advice
+          </a>{" "}
+          is the same.
         </li>
         <li>
           <strong>Google Play:</strong> no keywords field, so weave your phrases
@@ -141,7 +149,11 @@ export default function Page(): JSX.Element {
         A single phrase might live in your App Store subtitle and your Google
         Play short description - same research, different slot. Keeping that
         mapping straight across languages is the tedious part; a listing editor
-        with per-store counters helps, but a table works too.
+        with per-store counters helps, but a table works too. Our{" "}
+        <Link href="/blog/app-store-vs-google-play-metadata">
+          comparison of the metadata fields
+        </Link>{" "}
+        has every slot and its limit.
       </p>
 
       <h2>Step 4: measure, then iterate</h2>

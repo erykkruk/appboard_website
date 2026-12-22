@@ -20,7 +20,7 @@ import type { JSX } from "react";
 
 const DE_TITLE = "AppBoard - ASO für App Store und Google Play in einem Panel";
 const DE_DESCRIPTION =
-  "Verwalten Sie Ihre Einträge im App Store und bei Google Play aus einem Panel. Metadaten in jeder Sprache, versionierte Änderungen mit Diffs und Rollback, Veröffentlichen mit KI-gestütztem ASO.";
+  "Einträge im App Store und bei Google Play aus einem Panel verwalten: Texte in jeder Sprache, Diffs vor dem Veröffentlichen, Screenshots, Rezensionen und ASO.";
 
 export const metadata: Metadata = buildPageMetadata({
   absoluteTitle: true,

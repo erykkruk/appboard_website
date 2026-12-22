@@ -26,7 +26,7 @@ export const metadata: Metadata = buildPageMetadata({
 const FAQ: FaqEntry[] = [
   {
     answer:
-      "App Store Connect supports 50 languages for app metadata. Google Play supports 103 languages for store listing translations. The figures of 30, 39, 40, 51 and 77 that circulate in older articles are either outdated or read off the wrong Google table, which lists app-level supported languages rather than store listing translations.",
+      "App Store Connect supports 50 languages and locales for app metadata. Google lists 86 for store listing translations. Both counts include regional variants, such as English for India or French for Canada. We counted both lists on December 22, 2026. Older articles give other figures, so check the lists themselves before you plan around a number.",
     question: "How many languages do the App Store and Google Play support?",
   },
   {
@@ -75,10 +75,12 @@ export default function Page(): JSX.Element {
         that is the half you can ship this week without touching code.
       </p>
       <p>
-        It is also the half where the published advice is factually wrong most
-        often. Nearly every guide currently ranking states a language count for
-        one or both stores that is out of date, and several quote a 2012 study as
-        if it were current data.
+        It is also the half where published advice ages fastest. The language
+        counts are the usual example, so we counted both lists again on December
+        22, 2026: <a href="https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations">50 on the App Store</a>{" "}
+        and{" "}
+        <a href="https://support.google.com/googleplay/android-developer/answer/9844778?hl=en">86 on Google Play</a>
+        , regional variants included.
       </p>
 
       <h2>Three words people use interchangeably</h2>
@@ -119,7 +121,7 @@ export default function Page(): JSX.Element {
           <tr>
             <td>Listing languages</td>
             <td>50</td>
-            <td>103</td>
+            <td>86</td>
           </tr>
           <tr>
             <td>Dedicated keyword field</td>
@@ -154,8 +156,11 @@ export default function Page(): JSX.Element {
         </tbody>
       </table>
       <p>
-        One detail with real strategic value: Google states that its character
-        limits count full-width and half-width characters the same. A Japanese or
+        One detail with real strategic value: Google states that{" "}
+        <a href="https://support.google.com/googleplay/android-developer/answer/9859152?hl=en">
+          its character limits
+        </a>{" "}
+        count full-width and half-width characters the same. A Japanese or
         Chinese character costs one of your 30 title characters, exactly like a
         Latin letter, so a CJK title can carry far more meaning than an English
         one in the same budget.
@@ -338,8 +343,9 @@ export default function Page(): JSX.Element {
         In AppBoard the assistant runs on your own OpenRouter key and drafts
         translated metadata per language directly into the listing editor, where
         it lands as a draft. Nothing reaches either store until you review and
-        publish it, and the change history records what changed per field per
-        language so you can roll a bad translation back. That review gate is the
+        publish it. When you publish from the Text &amp; keywords page, the
+        history keeps the old and the new text per field and language, so you can
+        bring a replaced translation back as a draft. That review gate is the
         point, not a limitation.
       </p>
 

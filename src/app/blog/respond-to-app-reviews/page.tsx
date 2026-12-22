@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import { ArticleLayout } from "@/components/layout/article-layout";
@@ -27,9 +28,9 @@ export default function Page(): JSX.Element {
       <p>
         Replying to reviews is the highest-leverage support work you are probably
         not doing. It is public, so every reply is read by future visitors, not
-        just the one reviewer. It measurably nudges ratings - plenty of people
-        raise their star rating after a developer responds thoughtfully. And it
-        is one of the few ASO levers that costs nothing but attention. The catch
+        just the one reviewer. On the App Store and on Google Play the reviewer
+        gets a notification and can change the rating afterwards. And it is one
+        of the few ASO levers that costs nothing but attention. The catch
         is consistency: replying once in a burst does little; replying to every
         review, always, is what compounds.
       </p>
@@ -56,13 +57,13 @@ export default function Page(): JSX.Element {
           </tr>
           <tr>
             <td>Replies per review</td>
-            <td>One thread</td>
-            <td>One reply, editable later</td>
+            <td>One reply, editable at any time</td>
+            <td>One reply, editable at any time</td>
           </tr>
           <tr>
             <td>When it appears</td>
-            <td>After moderation</td>
-            <td>Immediately</td>
+            <td>Within 24 hours, pending until then</td>
+            <td>After you publish it</td>
           </tr>
           <tr>
             <td>Reviewer notified</td>
@@ -72,10 +73,17 @@ export default function Page(): JSX.Element {
         </tbody>
       </table>
       <p>
-        Because Google Play lets you edit your reply, you can update it when a bug
-        the reviewer reported is fixed - a nice touch that turns a one-star
-        complaint into a visible &quot;fixed in 2.4&quot; note. The App Store
-        reply appears after moderation, so do not expect it to be instant.
+        Both stores let you edit your reply, so you can update it when a bug the
+        reviewer reported is fixed - a nice touch that turns a one-star complaint
+        into a visible &quot;fixed in 2.4&quot; note. An App Store reply{" "}
+        <a href="https://developer.apple.com/help/app-store-connect/monitor-ratings-and-reviews/respond-to-reviews">
+          can take up to 24 hours to appear
+        </a>
+        , and an edited one is marked as edited. Google describes its side in{" "}
+        <a href="https://support.google.com/googleplay/android-developer/answer/138230?hl=en">
+          the Play Console help
+        </a>
+        .
       </p>
 
       <h2>What a good reply does</h2>
@@ -160,8 +168,9 @@ export default function Page(): JSX.Element {
       <ol>
         <li>
           <strong>One inbox.</strong> Pull both stores&apos; reviews into a
-          single list so you are not logging into two consoles. One review inbox
-          across both stores is a big part of why AppBoard exists.
+          single list so you are not logging into two consoles. In AppBoard you
+          group the iOS and the Android version of an app, and{" "}
+          <Link href="/docs/reviews">their reviews share one inbox</Link>.
         </li>
         <li>
           <strong>A fixed cadence.</strong> Ten minutes, twice a week, beats a
@@ -190,19 +199,28 @@ export default function Page(): JSX.Element {
       <p>
         Replying well is half the loop; getting good reviews in the first place
         is the other half. Both platforms provide a native in-app review prompt
-        (Apple&apos;s SKStoreReviewController and Google&apos;s In-App Review
-        API) that shows the rating dialog without kicking the user out to the
+        (
+        <a href="https://developer.apple.com/documentation/storekit/requesting-app-store-reviews">
+          requestReview in Apple&apos;s StoreKit
+        </a>{" "}
+        and{" "}
+        <a href="https://developer.android.com/guide/playcore/in-app-review">
+          Google&apos;s In-App Review API
+        </a>
+        ) that shows the rating dialog without kicking the user out to the
         store. Use them - but timing is everything. Prompt after a moment of
         success (a completed workout, a saved file, a level cleared), never
         during onboarding, never after an error, and never twice in one session.
-        The platforms also rate-limit these prompts, so you cannot spam them even
-        if you tried. A well-timed prompt on a happy user quietly raises your
+        The platforms also rate-limit these prompts: Apple shows one person at
+        most three in 365 days, and Google has a quota of its own. A well-timed prompt on a happy user quietly raises your
         average far more reliably than begging for stars on a splash screen.
       </p>
       <p>
-        And do not fake it. Buying reviews or funneling only happy users to the
-        store while diverting unhappy ones elsewhere violates both stores&apos;
-        policies and gets caught. The honest version - prompt at good moments,
+        And do not fake it. Buying reviews breaks the rules of both stores, and{" "}
+        <a href="https://support.google.com/googleplay/android-developer/answer/9898684?hl=en">
+          Google also bans rewards for ratings
+        </a>
+        . The honest version - prompt at good moments,
         reply to everyone, fix what reviews reveal - is slower but it is the only
         one that survives.
       </p>

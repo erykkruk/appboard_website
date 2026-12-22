@@ -228,7 +228,7 @@ export default function Page(): JSX.Element {
           <tr>
             <td>Duración</td>
             <td>15 a 30 s</td>
-            <td>Sin límite estricto, recomendado 30 a 90 s</td>
+            <td>Sin límite indicado, solo se reproducen solos los primeros 30 s</td>
           </tr>
           <tr>
             <td>En resultados de búsqueda</td>
@@ -243,7 +243,7 @@ export default function Page(): JSX.Element {
           <tr>
             <td>Orientación</td>
             <td>Vertical u horizontal, y eso cambia el diseño</td>
-            <td>Preferible horizontal 16:9</td>
+            <td>Horizontal o vertical, sin barras negras</td>
           </tr>
           <tr>
             <td>Por idioma</td>
@@ -302,9 +302,13 @@ export default function Page(): JSX.Element {
 
       <h2>La trampa del formato horizontal en App Store</h2>
       <p>
-        Apple permite vertical u horizontal y no avisa de ninguna consecuencia. En
-        la ficha, un vídeo horizontal no encabeza la galería: se traslada a una
-        sección propia llamada <em>A Closer Look</em>:
+        Apple permite vertical u horizontal. Si la proporción del vídeo no es la
+        de tus capturas, en la ficha no encabeza la galería: se traslada a una
+        sección propia llamada <em>A Closer Look</em>. Apple lo menciona en{" "}
+        <a href="https://developer.apple.com/help/app-store-connect/reference/app-information/app-preview-specifications">
+          una frase de la especificación de los App Previews
+        </a>
+        :
       </p>
       <figure>
         <Image
@@ -360,8 +364,7 @@ export default function Page(): JSX.Element {
         </li>
         <li>
           <strong>Nunca mezcles orientaciones</strong> en el juego de capturas de
-          un mismo dispositivo. Una interfaz vertical en un marco horizontal es
-          un motivo documentado de rechazo en App Review.
+          un mismo dispositivo. Si lo haces, el vídeo sale de la galería.
         </li>
         <li>
           <strong>Verifica en un dispositivo limpio tras cada publicación.</strong>{" "}
@@ -427,10 +430,10 @@ export default function Page(): JSX.Element {
         Optimization en App Store y los experimentos de ficha en Google Play son
         gratis. Vídeo contra no vídeo, y por separado fotogramas de portada entre
         sí. Dos semanas por test, una variable, y anota cómo era la ficha cuando
-        los números se movieron. Esa última parte es la que se rompe en silencio,
-        y guardar el registro de qué se publicó y cuándo, por idioma y por
-        tienda, es buena parte de para lo que construimos{" "}
-        <Link href="/pricing">AppBoard</Link>. La configuración de las dos
+        los números se movieron. Esa última parte es la que se rompe en silencio.{" "}
+        <Link href="/es/pricing">AppBoard</Link> guarda ese registro para los
+        textos que publicas desde él, por idioma y por tienda. Los vídeos y las
+        capturas tienes que apuntarlos tú. La configuración de las dos
         consolas está en las guías de{" "}
         <Link href="/es/blog/app-store-connect-publicar-app">
           App Store Connect
@@ -458,7 +461,16 @@ export default function Page(): JSX.Element {
 
       <p>
         Reglas de las tiendas verificadas en la documentación de Apple y Google
-        en agosto de 2026. Las cifras de conversión vienen de proveedores de
+        en agosto de 2026. La duración, el formato y la orientación los
+        comprobamos de nuevo el 22 de diciembre de 2026 en{" "}
+        <a href="https://developer.apple.com/help/app-store-connect/reference/app-information/app-preview-specifications">
+          la especificación de los App Previews de Apple
+        </a>{" "}
+        y en{" "}
+        <a href="https://support.google.com/googleplay/android-developer/answer/9866151?hl=en">
+          las normas de Google para los recursos de la ficha
+        </a>
+        . Las cifras de conversión vienen de proveedores de
         tests A/B (SplitMetrics, StoreMaven, AppFollow) y son orientativas.
       </p>
     </ArticleLayout>

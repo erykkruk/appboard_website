@@ -20,7 +20,7 @@ import type { JSX } from "react";
 
 const ES_TITLE = "AppBoard - ASO para App Store y Google Play en un panel";
 const ES_DESCRIPTION =
-  "Gestiona tus fichas de App Store y Google Play desde un solo panel. Metadatos en cada idioma, cambios versionados con diffs y reversión, y publicación con ASO asistido por IA.";
+  "Gestiona tus fichas de App Store y Google Play desde un solo panel: textos en cada idioma, diffs antes de publicar, capturas, reseñas y ASO asistido por IA.";
 
 export const metadata: Metadata = buildPageMetadata({
   absoluteTitle: true,

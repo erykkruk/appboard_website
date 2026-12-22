@@ -45,8 +45,8 @@ export default function Page(): JSX.Element {
         yesterday. When conversion drops after a release, the first question is
         always &quot;what changed?&quot; - and if you cannot answer it in
         seconds, you are guessing. Keep a versioned record of every field per
-        language. This is the kind of thing AppBoard&apos;s history view catches
-        automatically, but even a git repo of exported metadata beats nothing.
+        language. AppBoard does it for the texts you publish from its Text &amp;
+        keywords page, but even a git repo of exported metadata beats nothing.
       </p>
 
       <h2>Metadata checklist</h2>
@@ -106,19 +106,31 @@ export default function Page(): JSX.Element {
           already in your title or subtitle - they are already indexed.
         </li>
         <li>
-          <strong>Singular vs plural:</strong> the algorithm handles most stems,
-          so pick one form and spend the saved characters elsewhere.
+          <strong>Singular vs plural:</strong>{" "}
+          <a href="https://developer.apple.com/app-store/search/">
+            Apple treats them as duplicates
+          </a>
+          , so pick one form and spend the saved characters elsewhere.
         </li>
         <li>
           <strong>Google Play density:</strong> get your two or three target
           phrases into the title, short description, and naturally into the full
-          description - without keyword-stuffing, which Google demotes.
+          description - without repeating them on and on, which{" "}
+          <a href="https://support.google.com/googleplay/android-developer/answer/9898842?hl=en">
+            Google&apos;s metadata policy
+          </a>{" "}
+          does not allow.
         </li>
       </ul>
       <p>
         If you track keyword positions, note where you rank the day before a
         release so you can tell whether a metadata change actually helped. Guessing
-        from install numbers alone conflates a dozen variables.
+        from install numbers alone conflates a dozen variables. The research
+        behind the list is in our{" "}
+        <Link href="/blog/keyword-research-for-apps">
+          keyword research workflow
+        </Link>
+        .
       </p>
 
       <h2>Visual checklist</h2>
@@ -173,8 +185,12 @@ export default function Page(): JSX.Element {
       </p>
       <ul>
         <li>
-          <strong>No competitor names</strong> in any metadata field. This is a
-          fast rejection on both stores.
+          <strong>No competitor names</strong> in any metadata field.{" "}
+          <a href="https://developer.apple.com/app-store/review/guidelines/#accurate-metadata">
+            Guideline 2.3.7
+          </a>{" "}
+          bans trademarked terms and popular app names, and Google has a similar
+          rule against unrelated references.
         </li>
         <li>
           <strong>Promotional text (App Store, 170 chars):</strong> you can
