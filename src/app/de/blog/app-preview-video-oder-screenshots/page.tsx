@@ -57,7 +57,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Ja, in beiden Stores. Im App Store sind Videos pro Lokalisierung hinterlegt. Bei Google Play werden die Grafiken des Store-Eintrags inklusive Video pro Sprache lokalisiert. Zusätzlich hat Play eine eigene, selten genutzte Fläche: unter Mehr Nutzer gewinnen, App-Präsenz im Play Store, YouTube-Videos hinterlegen Sie Kanäle oder Playlists mit gesetzter Sprache, eine Sprache pro Kanal.",
+      "Ja, in beiden Stores. Im App Store sind Videos pro Lokalisierung hinterlegt. Bei Google Play werden die Grafiken des Store-Eintrags inklusive Video pro Sprache lokalisiert. Zusätzlich hat Play eine eigene, selten genutzte Fläche: Unter Mehr Nutzer gewinnen, App-Präsenz im Play Store, YouTube-Videos hinterlegen Sie Kanäle oder Playlists mit gesetzter Sprache, eine Sprache pro Kanal.",
     question: "Lässt sich pro Sprache ein eigenes Video hinterlegen?",
   },
 ];
@@ -328,7 +328,7 @@ export default function Page(): JSX.Element {
       <p>
         In den Suchergebnissen nimmt es die volle Breite der Zeile ein, die
         Screenshots werden nicht daneben gezeigt. In der Praxis kommt es
-        schlimmer: die Zeile erscheint ohne jedes Bild. Unten steht dieselbe App
+        schlimmer: Die Zeile erscheint ohne jedes Bild. Unten steht dieselbe App
         zwischen zwei Wettbewerbern mit je drei Bildern und zeigt nichts außer
         Symbol und einer Textzeile.
       </p>

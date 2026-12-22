@@ -79,7 +79,7 @@ export default function Page(): JSX.Element {
         Der deutsche Markt hat gegenüber vielen anderen einen praktischen
         Vorteil:{" "}
         <strong>
-          mehrere Agenturen veröffentlichen tatsächlich Preise in Euro.
+          Mehrere Agenturen veröffentlichen tatsächlich Preise in Euro.
         </strong>{" "}
         Damit lässt sich rechnen, statt zu schätzen. Dieser Beitrag stellt die
         veröffentlichten Zahlen nebeneinander, beschreibt, was dafür geliefert

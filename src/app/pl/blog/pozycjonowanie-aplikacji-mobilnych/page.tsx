@@ -42,7 +42,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Nie da się jednoznacznie, bo Apple i Google nie publikują zasad dopasowania form fleksyjnych. Praktyka jest taka: nie marnuj ograniczonego pola na wszystkie odmiany jednego rzeczownika, wybierz formę podstawową i tę, którą użytkownicy realnie wpisują. Sprawdź obie w kampanii Apple Ads z dopasowaniem wyszukiwania, bo to jedyne źródło realnych zapytań, jakie masz w polskim storefroncie.",
+      "Nie da się jednoznacznie, bo Apple i Google nie publikują zasad dla przypadków. Apple podaje tylko, że liczbę mnogą słowa, które już jest w polu, uznaje za powtórzenie. Praktyka jest taka: nie marnuj ograniczonego pola na wszystkie odmiany jednego rzeczownika, wybierz jedną formę, tę, którą użytkownicy realnie wpisują. Sprawdź ją w kampanii Apple Ads z dopasowaniem wyszukiwania, bo to jedyne źródło realnych zapytań, jakie masz w polskim storefroncie.",
     question: "Czy odmieniać polskie słowa kluczowe przez przypadki?",
   },
   {
@@ -176,16 +176,16 @@ export default function Page(): JSX.Element {
         Do tego dochodzi odmiana. Polski rzeczownik ma siedem przypadków w dwóch
         liczbach, więc pokusa, żeby wpisać wszystkie formy, jest duża. To zła
         strategia z prostego powodu: pole jest ograniczone, a każda dodatkowa
-        forma to bajty odebrane innemu słowu. Ani Apple, ani Google nie publikują
-        zasad dopasowania form fleksyjnych, więc nikt, kto twierdzi, że wie na
-        pewno, nie mówi prawdy.
+        forma to bajty odebrane innemu słowu. Apple podaje jedną zasadę:
+        liczbę mnogą słowa, które już jest w polu, uznaje za powtórzenie. O
+        przypadkach ani Apple, ani Google nic nie publikują, więc nikt, kto
+        twierdzi, że wie na pewno, nie mówi prawdy.
       </p>
       <p>Praktyczne podejście, które ma sens przy tych ograniczeniach:</p>
       <ol>
         <li>
-          <strong>Wybierz formę podstawową</strong>{" "}
-          i tę, którą użytkownicy
-          realnie wpisują. Często to nie to samo. Ludzie szukają
+          <strong>Wybierz jedną formę</strong>, tę, którą użytkownicy realnie
+          wpisują. Często nie jest to forma podstawowa. Ludzie szukają
           &quot;treningi&quot;, nie &quot;trening&quot;.
         </li>
         <li>

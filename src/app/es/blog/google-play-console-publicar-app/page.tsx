@@ -58,7 +58,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Sí. Todas las cuentas de desarrollador activas deben declarar en Play Console si son operadores (comerciantes) o no antes del 1 de febrero de 2027, y las cuentas nuevas justo después de crearse. Sin esa declaración, Google puede bloquear las actualizaciones y retirar la app en todo el mundo. Apple exige su propio estatus de comerciante del DSA para distribuir en la Unión Europea.",
+      "Sí. Todas las cuentas de desarrollador activas deben declarar en Play Console si son operadores (comerciantes) o no antes del 1 de febrero de 2027, y las cuentas nuevas justo después de crearse. Sin esa declaración, Google puede bloquear las actualizaciones y retirar la app en todo el mundo. Apple pide su propia declaración de si eres comerciante o no según la Ley de Servicios Digitales.",
     question: "¿Google Play exige declarar el estatus de comerciante?",
   },
 ];
@@ -195,7 +195,9 @@ export default function Page(): JSX.Element {
       </p>
       <p>
         Consecuencia práctica de calendario: si eres desarrollador individual,{" "}
-        <strong>añade dos semanas largas a tu plan</strong>. Recluta a los
+        <strong>añade unas tres semanas a tu plan</strong>: los 14 días de prueba
+        y después la revisión de tu solicitud de acceso a producción, que según
+        Google suele durar 7 días o menos, aunque a veces tarda más. Recluta a los
         testers antes de tener la app terminada, porque reunir 12 personas que
         acepten la invitación y no se den de baja cuesta más que programar la
         pantalla de ajustes.
@@ -361,13 +363,15 @@ export default function Page(): JSX.Element {
       <p>
         Ninguna de las páginas españolas mejor posicionadas para esta consulta
         cubre este punto, ni siquiera la que se titula &laquo;requisitos en
-        España&raquo;. Y las dos tiendas piden la
-        declaración aunque no distribuyas en la Unión Europea.
+        España&raquo;. Y las dos tiendas piden la declaración aunque no
+        distribuyas en la Unión Europea.
       </p>
       <p>
-        <strong>Apple.</strong> El estatus de comerciante es obligatorio para
-        las apps distribuidas en la Unión Europea bajo la Ley de Servicios
-        Digitales. Una vez verificado,{" "}
+        <strong>Apple.</strong> Tienes que declarar si eres comerciante o no,
+        distribuyas donde distribuyas. Si no lo eres, no tienes que dar datos de
+        contacto. Si lo eres y distribuyes en la Unión Europea, Apple verifica tus
+        datos de contacto, como exige la Ley de Servicios Digitales. Una vez
+        verificados,{" "}
         <strong>
           Apple publica el nombre, la dirección, el teléfono y el correo del
           comerciante en la ficha del App Store en los 27 territorios de la UE
@@ -499,8 +503,8 @@ export default function Page(): JSX.Element {
       <p>
         Cifras, límites y requisitos verificados en la documentación de Google y
         de Apple en agosto de 2026. El tamaño y la proporción de las capturas, las
-        listas de testers y la declaración del estado de operador, por última vez
-        el 22 de diciembre de 2026. Si lees esto mucho después, comprueba el límite de caracteres del título y los requisitos de la prueba cerrada
+        listas de testers, el plazo de acceso a producción y la declaración del
+        estado de operador, por última vez el 22 de diciembre de 2026. Si lees esto mucho después, comprueba el límite de caracteres del título y los requisitos de la prueba cerrada
         antes de fijar una fecha de lanzamiento: son las dos cosas que Google
         cambia con más frecuencia.
       </p>

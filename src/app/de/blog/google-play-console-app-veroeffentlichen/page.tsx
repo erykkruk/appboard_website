@@ -53,7 +53,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Ja. Alle aktiven Entwicklerkonten müssen bis zum 1. Februar 2027 in der Play Console angeben, ob sie Gewerbetreibende sind, neue Konten direkt nach der Kontoerstellung. Ohne die Angabe kann Google Updates sperren und Apps weltweit entfernen. Bei Apple ist der DSA-Händlerstatus für die Verbreitung in der EU schon heute Pflicht.",
+      "Ja. Alle aktiven Entwicklerkonten müssen bis zum 1. Februar 2027 in der Play Console angeben, ob sie Gewerbetreibende sind, neue Konten direkt nach der Kontoerstellung. Ohne die Angabe kann Google Updates sperren und Apps weltweit entfernen. Bei Apple ist die Angabe, ob Sie Händler sind oder nicht, schon heute Pflicht.",
     question: "Muss ich auch bei Google Play einen Händlerstatus angeben?",
   },
   {
@@ -130,7 +130,7 @@ export default function Page(): JSX.Element {
         Der wichtigste Punkt in dieser Tabelle wird auf deutschen Seiten fast
         durchgängig falsch dargestellt:{" "}
         <strong>
-          die D-U-N-S-Nummer ist keine reine Apple-Anforderung, Google verlangt
+          Die D-U-N-S-Nummer ist keine reine Apple-Anforderung, Google verlangt
           sie ebenfalls für Organisationskonten.
         </strong>{" "}
         Sie wird von Dun and Bradstreet vergeben und kostet nichts, die
@@ -345,12 +345,13 @@ export default function Page(): JSX.Element {
       </p>
       <ul>
         <li>
-          <strong>Apple:</strong> Der Händlerstatus ist für die Verbreitung in der
-          EU nach den Artikeln 30 und 31 DSA erforderlich. Nach der Verifizierung
-          veröffentlicht Apple Name, Adresse, Telefonnummer und E-Mail-Adresse
-          des Händlers auf der Produktseite im App Store in allen 27
-          EU-Territorien. Privatpersonen können eine Adresse oder ein Postfach
-          angeben. Seit dem 16. Oktober 2024 ist der Status Voraussetzung für das
+          <strong>Apple:</strong> Jeder Account muss angeben, ob er Händler ist
+          oder nicht, auch ohne Vertrieb in der EU. Wer kein Händler ist, gibt
+          keine Kontaktdaten an. Bei Händlern mit Vertrieb in der EU
+          veröffentlicht Apple nach der Verifizierung Name, Adresse,
+          Telefonnummer und E-Mail-Adresse auf der Produktseite im App Store in
+          allen 27 EU-Territorien. Händler mit Einzelaccount können eine Adresse
+          oder ein Postfach angeben. Seit dem 16. Oktober 2024 ist der Status Voraussetzung für das
           Einreichen von Updates, und seit dem 17. Februar 2025 wurden Apps ohne
           Händlerstatus aus dem EU-App-Store entfernt, bis der Status angegeben
           und verifiziert ist.

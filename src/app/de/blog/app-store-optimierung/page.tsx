@@ -79,7 +79,7 @@ export default function Page(): JSX.Element {
         Beginnen wir mit einer Beobachtung, die für deutsche Inhalte praktische
         Folgen hat:{" "}
         <strong>
-          das bloße Kürzel &quot;ASO&quot; bedeutet im deutschen Netz nicht App
+          Das bloße Kürzel &quot;ASO&quot; bedeutet im deutschen Netz nicht App
           Store Optimization.
         </strong>{" "}
         Die erste Ergebnisseite wird von der abwertenden Kurzform für

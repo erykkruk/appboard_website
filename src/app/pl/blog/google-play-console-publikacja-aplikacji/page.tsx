@@ -169,8 +169,8 @@ export default function Page(): JSX.Element {
       <h2>Wymóg 12 testerów przez 14 dni</h2>
       <p>
         To jest najważniejsza sekcja tego tekstu, bo to jest rzecz, która
-        najczęściej zatrzymuje polskiego solowego dewelopera na tydzień albo
-        dwa, zwykle w najgorszym możliwym momencie.
+        najczęściej zatrzymuje polskiego solowego dewelopera na około trzy
+        tygodnie, zwykle w najgorszym możliwym momencie.
       </p>
       <p>
         Jeśli założyłeś konto osobiste po 13 listopada 2023 roku, przed
