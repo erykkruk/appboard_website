@@ -360,14 +360,13 @@ export default function Page(): JSX.Element {
         </li>
       </ul>
       <p>
-        Für Google Play gilt das <strong>nicht analog</strong>. Eine offizielle
-        Hilfeseite von Google Play, die eine gleichwertige DSA-Anforderung
-        dokumentiert, ließ sich nicht finden. Google dokumentiert eine Pflicht zur
-        vollständigen Adressangabe für Händlerkonten aus dem
-        Verbraucherschutzrecht, und die Seite zu den allgemeinen
-        Zugangsbedingungen im EWR behandelt den DMA, nicht den DSA. Wer eine
-        symmetrische Pflicht in beiden Stores annimmt, argumentiert über die
-        Quellenlage hinaus.
+        Auch Google Play verlangt inzwischen eine Angabe, mit eigener Frist: Alle
+        aktiven Entwicklerkonten müssen bis zum 1. Februar 2027 in der Play
+        Console{" "}
+        <a href="https://support.google.com/googleplay/android-developer/answer/17594752?hl=de">
+          angeben, ob sie Gewerbetreibende sind
+        </a>
+        . Ohne die Angabe kann Google Updates sperren und Apps weltweit entfernen.
       </p>
       <p>
         Getrennt davon steht die deutsche Rechtslage: Nach juristischer
@@ -385,8 +384,8 @@ export default function Page(): JSX.Element {
         </li>
         <li>
           <strong>Bundle-ID und App-Eintrag anlegen.</strong> Die Bundle-ID ist
-          nach dem Upload des ersten Builds nicht mehr änderbar, die SKU schon
-          nach dem Anlegen der App.
+          nach dem Upload des ersten Builds nicht mehr änderbar, die SKU bereits
+          nach dem Anlegen der App nicht mehr.
         </li>
         <li>
           <strong>API-Key erzeugen.</strong> Issuer ID und Key ID notieren, die

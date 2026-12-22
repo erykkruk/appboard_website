@@ -58,8 +58,8 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Apple sí documenta el estatus de comerciante del DSA y publica nombre, dirección, teléfono y correo del desarrollador en la ficha del App Store en los 27 territorios de la Unión Europea. En el caso de Google Play no encontramos una página oficial de ayuda que documente un requisito equivalente de estatus de comerciante bajo el DSA, así que no conviene dar por hecha la paridad entre ambas tiendas.",
-    question: "¿Google Play exige el estatus de comerciante del DSA?",
+      "Sí. Todas las cuentas de desarrollador activas deben declarar en Play Console si son operadores (comerciantes) o no antes del 1 de febrero de 2027, y las cuentas nuevas justo después de crearse. Sin esa declaración, Google puede bloquear las actualizaciones y retirar la app en todo el mundo. Apple exige su propio estatus de comerciante del DSA para distribuir en la Unión Europea.",
+    question: "¿Google Play exige declarar el estatus de comerciante?",
   },
 ];
 
@@ -139,13 +139,16 @@ export default function Page(): JSX.Element {
           </tr>
           <tr>
             <td>Nombre público</td>
-            <td>Tu nombre o un alias de desarrollador</td>
-            <td>La denominación de la empresa</td>
+            <td>El que elijas, pero Google muestra también tu nombre legal</td>
+            <td>
+              El que elijas, pero Google muestra también el nombre legal de la
+              empresa
+            </td>
           </tr>
           <tr>
             <td>Prueba cerrada obligatoria</td>
             <td>Sí, si la cuenta se creó tras el 13/11/2023</td>
-            <td>No documentado por Google (ver aviso más abajo)</td>
+            <td>No</td>
           </tr>
         </tbody>
       </table>
@@ -182,16 +185,13 @@ export default function Page(): JSX.Element {
         esa fecha y probablemente el resto de sus datos también.
       </p>
       <p>
-        <strong>Aviso honesto sobre las cuentas de organización.</strong> La
-        página oficial de Google describe este requisito para{" "}
-        <em>cuentas personales</em>, pero{" "}
-        <strong>
-          no afirma explícitamente que las cuentas de organización estén exentas
-        </strong>
-        . Esa exención la dan por hecha fuentes de terceros, no Google. Si vas a
-        planificar un lanzamiento corporativo asumiendo que te la saltas,
-        confirma el estado de tu cuenta concreta en Play Console antes de
-        comprometer una fecha con nadie.
+        <strong>Cuentas de organización.</strong> Este requisito no se les aplica:
+        en su guía{" "}
+        <a href="https://support.google.com/googleplay/android-developer/answer/6112435?hl=es">
+          Empezar a usar Play Console
+        </a>
+        , Google marca el paso de los requisitos de pruebas como &quot;solo para
+        cuentas personales&quot;.
       </p>
       <p>
         Consecuencia práctica de calendario: si eres desarrollador individual,{" "}
@@ -356,7 +356,7 @@ export default function Page(): JSX.Element {
         cuenta.
       </p>
 
-      <h2>El estatus de comerciante del DSA</h2>
+      <h2>El estatus de comerciante en las dos tiendas</h2>
       <p>
         Ninguna de las páginas españolas mejor posicionadas para esta consulta
         cubre este punto, ni siquiera la que se titula &laquo;requisitos en
@@ -380,18 +380,19 @@ export default function Page(): JSX.Element {
         16 de octubre de 2024, se aplicaba a apps nuevas y actualizaciones.
       </p>
       <p>
-        <strong>Google.</strong> Aquí toca ser preciso en lugar de asumir
-        simetría:{" "}
-        <strong>
-          no hemos encontrado una página oficial de ayuda de Google Play que
-          documente un requisito equivalente de estatus de comerciante bajo el
-          DSA
-        </strong>
-        . La página de Google sobre condiciones generales de acceso en el EEE
-        trata sobre el DMA, que es un reglamento distinto. Así que lo correcto
-        es decir que el requisito de Apple está documentado y el equivalente de
-        Google no lo está oficialmente, en vez de dar por hecho que ambas
-        tiendas piden lo mismo.
+        <strong>Google.</strong> También lo pide. Todas las cuentas de
+        desarrollador activas deben declarar en Play Console si son operadores
+        (comerciantes) o no{" "}
+        <strong>antes del 1 de febrero de 2027</strong>, distribuyan donde
+        distribuyan sus apps. Las cuentas nuevas lo declaran justo después de
+        crearse. Se hace en Gestionar cuenta, Información de la cuenta,
+        Información sobre ti, y quien es operador lo confirma además en cada app.
+        Sin la declaración, Google puede bloquear las actualizaciones y retirar la
+        app en todo el mundo. Las reglas están en su página{" "}
+        <a href="https://support.google.com/googleplay/android-developer/answer/17594752?hl=es">
+          Declaración del estado de operador
+        </a>
+        .
       </p>
       <p>
         <strong>Contexto legal español.</strong> Al margen de la política de las
@@ -433,8 +434,9 @@ export default function Page(): JSX.Element {
           y el formulario de seguridad de los datos completado con honestidad.
         </li>
         <li>
-          <strong>Situación legal revisada</strong>: DSA en el lado de Apple si
-          también publicas ahí, y deberes de información de la LSSI-CE.
+          <strong>Situación legal revisada</strong>: estado de operador declarado
+          en Play Console, estatus de comerciante del DSA en Apple si también
+          publicas ahí, y deberes de información de la LSSI-CE.
         </li>
       </ol>
 

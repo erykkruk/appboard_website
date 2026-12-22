@@ -32,7 +32,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Konta osobiste założone po 13 listopada 2023 roku muszą przed uzyskaniem dostępu do produkcji przeprowadzić testy zamknięte: co najmniej 12 testerów, którzy nieprzerwanie uczestniczą w programie przez co najmniej 14 dni. Jeśli tester wypisze się i wróci, licznik dni startuje od nowa. Konta organizacji ten wymóg nie obowiązuje.",
+      "Konta osobiste założone po 13 listopada 2023 roku muszą przed uzyskaniem dostępu do produkcji przeprowadzić testy zamknięte: co najmniej 12 testerów, którzy nieprzerwanie uczestniczą w programie przez co najmniej 14 dni. Jeśli tester wypisze się i wróci, jego licznik dni startuje od nowa. Konta organizacji ten wymóg nie obowiązuje.",
     question: "Ilu testerów potrzeba, żeby opublikować aplikację?",
   },
   {
@@ -126,8 +126,8 @@ export default function Page(): JSX.Element {
           </tr>
           <tr>
             <td>Nazwa widoczna w sklepie</td>
-            <td>Twoje imię i nazwisko lub nazwa profilu</td>
-            <td>Nazwa firmy</td>
+            <td>Dowolna, ale Google pokazuje też Twoje imię i nazwisko</td>
+            <td>Dowolna, ale Google pokazuje też nazwę prawną firmy</td>
           </tr>
         </tbody>
       </table>
@@ -152,6 +152,18 @@ export default function Page(): JSX.Element {
         niedotrzymanie go kończy się usunięciem treści i aplikacji ze sklepu.
         Potrzebujesz też zweryfikowanego adresu e-mail i numeru telefonu w
         formacie międzynarodowym.
+      </p>
+      <p>
+        Do tego dochodzi{" "}
+        <a href="https://support.google.com/googleplay/android-developer/answer/17594752?hl=pl">
+          deklaracja statusu przedsiębiorcy
+        </a>
+        . Każde aktywne konto dewelopera musi ją złożyć w Play Console{" "}
+        <strong>do 1 lutego 2027 roku</strong>, niezależnie od tego, gdzie
+        rozpowszechnia aplikacje, a nowe konto od razu po założeniu. Ścieżka to
+        Zarządzaj kontem, Szczegóły konta, Informacje o Tobie. Przedsiębiorca
+        potwierdza status także dla każdej aplikacji. Bez deklaracji Google może
+        zablokować aktualizacje i usunąć aplikacje ze sklepu na całym świecie.
       </p>
 
       <h2>Wymóg 12 testerów przez 14 dni</h2>

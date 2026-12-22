@@ -28,7 +28,7 @@ export const metadata: Metadata = buildPageMetadata({
 const FAQ: FaqEntry[] = [
   {
     answer:
-      "Für private Entwicklerkonten, die nach dem 13. November 2023 erstellt wurden, verlangt Google vor dem Zugang zur Produktion einen geschlossenen Test mit mindestens 12 Testern, die 14 Tage lang ununterbrochen angemeldet bleiben. Entscheidend ist die Kontinuität: Verlässt ein Tester die Testgruppe und tritt später wieder bei, beginnt die Zählung für diesen Test von vorn. Erst danach lässt sich der Produktionszugang beantragen.",
+      "Für private Entwicklerkonten, die nach dem 13. November 2023 erstellt wurden, verlangt Google vor dem Zugang zur Produktion einen geschlossenen Test mit mindestens 12 Testern, die 14 Tage lang ununterbrochen angemeldet bleiben. Entscheidend ist die Kontinuität: Verlässt ein Tester die Testgruppe und tritt später wieder bei, beginnen die 14 Tage für diesen Tester von vorn. Erst nach dem Test lässt sich der Produktionszugang beantragen.",
     question: "Was ist die 12-Tester-Regel in der Google Play Console?",
   },
   {
@@ -53,8 +53,8 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Für Apple ist der DSA-Händlerstatus dokumentiert und verpflichtend, für Google Play ließ sich keine offizielle Hilfeseite mit einer gleichwertigen DSA-Anforderung finden. Google dokumentiert eine Pflicht zur vollständigen Adressangabe für Händlerkonten aus dem Verbraucherschutzrecht, die Seite zu den allgemeinen Zugangsbedingungen im EWR bezieht sich dagegen auf den DMA, nicht auf den DSA. Von Symmetrie zwischen beiden Stores sollte man deshalb nicht ausgehen.",
-    question: "Gilt der DSA-Händlerstatus auch bei Google Play?",
+      "Ja. Alle aktiven Entwicklerkonten müssen bis zum 1. Februar 2027 in der Play Console angeben, ob sie Gewerbetreibende sind, neue Konten direkt nach der Kontoerstellung. Ohne die Angabe kann Google Updates sperren und Apps weltweit entfernen. Bei Apple ist der DSA-Händlerstatus für die Verbreitung in der EU schon heute Pflicht.",
+    question: "Muss ich auch bei Google Play einen Händlerstatus angeben?",
   },
   {
     answer:
@@ -116,8 +116,8 @@ export default function Page(): JSX.Element {
           </tr>
           <tr>
             <td>Öffentlich sichtbarer Entwicklername</td>
-            <td>Name der Person</td>
-            <td>Name der Organisation</td>
+            <td>Frei wählbar, der rechtsgültige Name wird zusätzlich angezeigt</td>
+            <td>Frei wählbar, der rechtsgültige Name wird zusätzlich angezeigt</td>
           </tr>
           <tr>
             <td>Vorlaufzeit</td>
@@ -157,10 +157,12 @@ export default function Page(): JSX.Element {
           zwölf Teilnehmer fällt, erfüllt die Bedingung nicht.
         </li>
         <li>
-          <strong>Austritt setzt die Zählung zurück.</strong> Verlässt ein Tester
-          die Gruppe und tritt später wieder bei, beginnt die Zählung für diesen
-          Test von vorn. Das ist der häufigste Grund, warum ein Antrag scheitert,
-          obwohl gefühlt alles passte.
+          <strong>
+            Austritt setzt die Zählung für diesen Tester zurück.
+          </strong>{" "}
+          Verlässt ein Tester die Gruppe und tritt später wieder bei, beginnen die
+          14 Tage für ihn von vorn. Bleiben zwölf andere Tester durchgehend
+          angemeldet, ändert das am Test nichts.
         </li>
       </ol>
       <p>
@@ -256,9 +258,8 @@ export default function Page(): JSX.Element {
 
       <h2>Grafiken: die vollständige Tabelle</h2>
       <p>
-        Die Grafikvorgaben sind der zweithäufigste Grund für Verzögerungen, weil
-        sie sich in Details unterscheiden, die keine Vorlage aus dem Netz
-        zuverlässig abbildet.
+        Die Grafikvorgaben unterscheiden sich in Details, die Vorlagen aus dem
+        Netz oft nicht abbilden.
       </p>
       <table>
         <thead>
@@ -336,13 +337,10 @@ export default function Page(): JSX.Element {
         bevor Sie die Datei selbst hochladen.
       </p>
 
-      <h2>DSA-Händlerstatus: der größte blinde Fleck</h2>
+      <h2>Händlerstatus: Pflicht bei Apple und bei Google Play</h2>
       <p>
-        Kein einziger der reichweitenstarken deutschen Ratgeber zur Google Play
-        Console erwähnt den Händlerstatus nach dem Digital Services Act. Für
-        Apple ist die Lage eindeutig dokumentiert, für Google ist sie es
-        ausdrücklich nicht. Diese Asymmetrie ist wichtig, denn sie wird gern
-        weggeglättet.
+        Beide Stores verlangen eine Angabe zum Händlerstatus, jeweils mit eigener
+        Frist und eigenen Regeln.
       </p>
       <ul>
         <li>
@@ -357,13 +355,18 @@ export default function Page(): JSX.Element {
           und verifiziert ist.
         </li>
         <li>
-          <strong>Google:</strong> Eine offizielle Hilfeseite von Google Play, die
-          eine gleichwertige DSA-Anforderung zum Händlerstatus dokumentiert, ließ
-          sich nicht finden. Google dokumentiert eine Pflicht zur vollständigen
-          Adressangabe für Händlerkonten aus dem Verbraucherschutzrecht, und die
-          Seite zu den allgemeinen Zugangsbedingungen im EWR behandelt den DMA,
-          nicht den DSA. Es sollte also{" "}
-          <strong>keine Symmetrie zwischen beiden Stores unterstellt werden.</strong>
+          <strong>Google:</strong> Alle aktiven Entwicklerkonten müssen bis zum{" "}
+          <strong>1. Februar 2027</strong> in der Play Console angeben, ob sie
+          Gewerbetreibende sind, unabhängig davon, wo die Apps vertrieben werden.
+          Neue Konten geben das direkt nach der Kontoerstellung an. Der Weg: Konto
+          verwalten, Kontodetails, Über mich. Gewerbetreibende bestätigen den
+          Status zusätzlich für jede App. Ohne die Angabe kann Google Updates
+          sperren und Apps weltweit entfernen. Die Regeln stehen auf der
+          Hilfeseite zum{" "}
+          <a href="https://support.google.com/googleplay/android-developer/answer/17594752?hl=de">
+            Gewerbetreibendenstatus
+          </a>
+          .
         </li>
       </ul>
       <p>
@@ -422,7 +425,7 @@ export default function Page(): JSX.Element {
         </li>
         <li>
           <strong>Testergruppe während der Frist umbauen.</strong> Austritt und
-          Wiedereintritt setzen die Zählung zurück.
+          Wiedereintritt setzen die Zählung für den jeweiligen Tester zurück.
         </li>
         <li>
           <strong>Titel auf 50 Zeichen schreiben.</strong> Das Limit liegt seit

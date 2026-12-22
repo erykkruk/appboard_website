@@ -357,16 +357,13 @@ export default function Page(): JSX.Element {
         de octubre de 2024, afectaba a apps nuevas y a actualizaciones.
       </p>
       <p>
-        <strong>Google.</strong> Conviene no asumir paridad:{" "}
-        <strong>
-          no hemos localizado una página oficial de ayuda de Google Play que
-          documente un requisito equivalente de estatus de comerciante bajo el
-          DSA
-        </strong>
-        . La página de Google sobre condiciones generales de acceso en el EEE se
-        refiere al DMA, que es otro reglamento. Lo correcto es afirmar que el
-        requisito de Apple está documentado y el de Google no lo está de forma
-        oficial.
+        <strong>Google.</strong> También pide una declaración, con su propio plazo:
+        todas las cuentas de desarrollador activas deben{" "}
+        <a href="https://support.google.com/googleplay/android-developer/answer/17594752?hl=es">
+          declarar en Play Console si son operadores (comerciantes) o no
+        </a>{" "}
+        antes del 1 de febrero de 2027. Sin la declaración, Google puede bloquear
+        las actualizaciones y retirar la app en todo el mundo.
       </p>
       <p>
         <strong>Contexto legal español.</strong> Con independencia de la política
@@ -429,7 +426,7 @@ export default function Page(): JSX.Element {
         </li>
         <li>
           Capturas sin canal alfa, en un tamaño aceptado, entre 1 y 10 por
-          localización.
+          tamaño de dispositivo e idioma.
         </li>
         <li>
           Localizaciones abiertas solo las que puedas mantener: español (España)
