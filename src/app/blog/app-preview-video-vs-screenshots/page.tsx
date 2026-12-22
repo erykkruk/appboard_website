@@ -50,7 +50,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "No. A Google Play promo video does not appear in Play search results at all. It only works on the product page, where it may autoplay inline muted for up to 30 seconds. That is the opposite of the App Store, where an app preview plays in search results before anyone has chosen you.",
+      "It may. Google says a preview video may also be displayed on its home and search pages, but not when or for which apps. You can only count on your listing, where the video comes before the screenshots and may autoplay muted for up to 30 seconds. On the App Store an app preview plays in search results before anyone has chosen you.",
     question: "Does the Google Play promo video show in search results?",
   },
   {
@@ -90,8 +90,9 @@ export default function Page(): JSX.Element {
           Games gain most, some finance and productivity tests come out negative.
         </li>
         <li>
-          An App Store preview autoplays in search results. A Google Play video
-          never appears in Play search at all.
+          An App Store preview autoplays in search results. Google says a Play
+          video may also appear on the home and search pages, without a
+          guarantee.
         </li>
         <li>
           Play has a second, mostly unused surface: YouTube channels per
@@ -223,7 +224,7 @@ export default function Page(): JSX.Element {
           <tr>
             <td>In search results</td>
             <td>Autoplays, muted</td>
-            <td>Does not appear at all</td>
+            <td>May appear, no guarantee</td>
           </tr>
           <tr>
             <td>On the product page</td>
@@ -244,9 +245,8 @@ export default function Page(): JSX.Element {
       </table>
       <p>
         On the App Store video is a discovery asset that plays before anyone has
-        chosen you. On Play it only exists after the tap. That one difference
-        should decide the budget split, and it is the opposite of how most teams
-        allocate.
+        chosen you. On Play you can only count on it after the tap, on your
+        listing. That one difference should decide the budget split.
       </p>
 
       <h2>Play: YouTube channels per language</h2>
@@ -421,8 +421,8 @@ export default function Page(): JSX.Element {
           and risk without adding information.
         </li>
         <li>
-          If budget is tight, iOS first: there video buys a discovery surface, on
-          Play it only pays off after the tap.
+          If budget is tight, iOS first: there the preview plays in search. On
+          Play you can only count on it on your listing.
         </li>
       </ol>
       <p>

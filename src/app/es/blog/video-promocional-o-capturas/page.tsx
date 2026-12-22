@@ -52,7 +52,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "No. El vídeo promocional de Google Play no aparece en los resultados de búsqueda de Play. Solo actúa en la ficha del producto, donde puede reproducirse solo y sin sonido hasta 30 segundos. Es lo contrario que en App Store, donde el vídeo de presentación se reproduce en los resultados de búsqueda antes de que nadie te haya elegido.",
+      "Puede aparecer, pero no está garantizado. Según Google, el vídeo también se puede mostrar en la página principal y en la de búsqueda, pero no indica cuándo ni para qué apps. Solo puedes contar con él en la ficha, donde va antes de las capturas y puede reproducirse solo y sin sonido hasta 30 segundos. En App Store, el vídeo de presentación se reproduce en los resultados de búsqueda antes de que nadie te haya elegido.",
     question: "¿El vídeo de Google Play aparece en los resultados de búsqueda?",
   },
   {
@@ -97,7 +97,8 @@ export default function Page(): JSX.Element {
           </li>
           <li>
             El vídeo de presentación se reproduce en los resultados de búsqueda
-            de App Store. El de Google Play no aparece en la búsqueda de Play.
+            de App Store. El de Google Play también puede aparecer en la página
+            principal y en la de búsqueda, pero Google no lo garantiza.
           </li>
           <li>
             Play tiene una segunda superficie casi sin usar: canales de YouTube
@@ -233,7 +234,7 @@ export default function Page(): JSX.Element {
           <tr>
             <td>En resultados de búsqueda</td>
             <td>Se reproduce solo, sin sonido</td>
-            <td>No aparece</td>
+            <td>Puede aparecer, sin garantía</td>
           </tr>
           <tr>
             <td>En la ficha de producto</td>
@@ -253,10 +254,10 @@ export default function Page(): JSX.Element {
         </tbody>
       </table>
       <p>
-        En App Store el vídeo es un activo de descubrimiento, suena antes de que
-        nadie te haya elegido. En Play solo existe después del toque. Esa única
-        diferencia debería decidir el reparto de presupuesto, y es lo contrario
-        de como lo reparten casi todos los equipos.
+        En App Store el vídeo es un activo de descubrimiento: se reproduce antes
+        de que nadie te haya elegido. En Play solo es seguro después del toque,
+        en la ficha. Esa única diferencia debería decidir el reparto de
+        presupuesto.
       </p>
 
       <h2>Play: canales de YouTube por idioma</h2>
@@ -421,8 +422,8 @@ export default function Page(): JSX.Element {
           añadir información.
         </li>
         <li>
-          Con presupuesto ajustado, primero iOS: allí el vídeo compra una
-          superficie de descubrimiento, en Play solo rinde tras el toque.
+          Con presupuesto ajustado, primero iOS: allí el vídeo se reproduce en
+          los resultados de búsqueda. En Play solo es segura la ficha.
         </li>
       </ol>
       <p>

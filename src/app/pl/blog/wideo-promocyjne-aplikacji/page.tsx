@@ -51,7 +51,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Nie. Film promocyjny w Google Play w ogóle nie pojawia się w wynikach wyszukiwania sklepu, działa dopiero na karcie produktu, gdzie może odtworzyć się automatycznie bez dźwięku do 30 sekund. To odwrotnie niż w App Store, gdzie App Preview odtwarza się w wynikach wyszukiwania, zanim ktokolwiek Cię wybierze.",
+      "Może, ale bez gwarancji. Google pisze, że film może pojawiać się też w wynikach wyszukiwania i na stronie głównej, ale nie podaje, kiedy ani dla których aplikacji. Pewna jest tylko karta produktu, gdzie film stoi przed zrzutami i może odtworzyć się automatycznie bez dźwięku do 30 sekund. W App Store App Preview odtwarza się w wynikach wyszukiwania, zanim ktokolwiek Cię wybierze.",
     question: "Czy wideo z Google Play pokazuje się w wynikach wyszukiwania?",
   },
   {
@@ -96,7 +96,8 @@ export default function Page(): JSX.Element {
         </li>
         <li>
           App Preview odtwarza się w wynikach wyszukiwania App Store. Film z
-          Google Play nie pojawia się w wyszukiwarce Play w ogóle.
+          Google Play może się pojawić w wyszukiwarce i na stronie głównej Play,
+          ale Google tego nie gwarantuje.
         </li>
         <li>
           Play ma drugą, prawie nieużywaną powierzchnię: kanały YouTube per
@@ -229,7 +230,7 @@ export default function Page(): JSX.Element {
           <tr>
             <td>W wynikach wyszukiwania</td>
             <td>Odtwarza się automatycznie, bez dźwięku</td>
-            <td>Nie pojawia się w ogóle</td>
+            <td>Może się pojawić, bez gwarancji</td>
           </tr>
           <tr>
             <td>Na karcie produktu</td>
@@ -249,10 +250,9 @@ export default function Page(): JSX.Element {
         </tbody>
       </table>
       <p>
-        W App Store wideo jest zasobem odkrywania, gra zanim ktokolwiek Cię
-        wybrał. W Play istnieje dopiero po kliknięciu. Ta jedna różnica powinna
-        decydować o podziale budżetu i jest odwrotnością tego, jak większość
-        zespołów go dzieli.
+        W App Store wideo jest zasobem odkrywania: gra, zanim ktokolwiek Cię
+        wybrał. W Play możesz liczyć na nie dopiero po kliknięciu, na karcie
+        produktu. Ta jedna różnica powinna decydować o podziale budżetu.
       </p>
 
       <h2>Play: kanały YouTube per język</h2>
@@ -360,11 +360,12 @@ export default function Page(): JSX.Element {
         </li>
         <li>
           <strong>Nigdy nie mieszaj orientacji</strong> w zestawie dla jednego
-          urządzenia, bo wideo wypadnie z galerii. Sprawdź też{" "}
+          urządzenia, bo wideo wypadnie z galerii. Przed eksportem sprawdź
+          też{" "}
           <Link href="/pl/blog/app-store-connect-publikacja-aplikacji">
             wymagane rozmiary zrzutów
-          </Link>{" "}
-          warto sprawdzić przed eksportem.
+          </Link>
+          .
         </li>
         <li>
           <strong>Sprawdzaj na czystym urządzeniu po każdej publikacji.</strong>{" "}
@@ -423,8 +424,8 @@ export default function Page(): JSX.Element {
           i ryzyko, nie dokładając informacji.
         </li>
         <li>
-          Przy ciasnym budżecie najpierw iOS: tam wideo kupuje powierzchnię
-          odkrywania, w Play zwraca się dopiero po kliknięciu.
+          Przy ciasnym budżecie najpierw iOS: tam wideo odtwarza się w wynikach
+          wyszukiwania. W Play pewna jest tylko karta produktu.
         </li>
       </ol>
       <p>

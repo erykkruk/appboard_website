@@ -52,7 +52,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Nein. Das Promo-Video von Google Play erscheint in der Play-Suche überhaupt nicht. Es wirkt erst auf der Produktseite, wo es stummgeschaltet bis zu 30 Sekunden automatisch abspielen kann. Im App Store ist es umgekehrt: Dort läuft das App Preview bereits in den Suchergebnissen, bevor jemand Sie ausgewählt hat.",
+      "Möglich, aber nicht garantiert. Laut Google kann das Vorschauvideo auch auf der Startseite und der Suchseite erscheinen. Wann und bei welchen Apps, steht dort nicht. Verlassen können Sie sich nur auf die Produktseite, wo das Video vor den Screenshots steht und stummgeschaltet bis zu 30 Sekunden automatisch abspielen kann. Im App Store läuft das App Preview in den Suchergebnissen, bevor jemand Sie ausgewählt hat.",
     question: "Erscheint das Google-Play-Video in den Suchergebnissen?",
   },
   {
@@ -97,7 +97,8 @@ export default function Page(): JSX.Element {
           </li>
           <li>
             Ein App Preview läuft in den Suchergebnissen. Ein Google-Play-Video
-            erscheint in der Play-Suche gar nicht.
+            kann laut Google auch auf der Start- und der Suchseite erscheinen,
+            garantiert ist das nicht.
           </li>
           <li>
             Play hat eine zweite, kaum genutzte Fläche: YouTube-Kanäle pro
@@ -227,12 +228,12 @@ export default function Page(): JSX.Element {
           <tr>
             <td>Länge</td>
             <td>15 bis 30 s</td>
-            <td>Kein Limit genannt, nur die ersten 30 s starten von selbst</td>
+            <td>Kein Limit genannt, nur die ersten 30 s laufen automatisch ab</td>
           </tr>
           <tr>
             <td>In den Suchergebnissen</td>
             <td>Spielt stumm automatisch ab</td>
-            <td>Erscheint gar nicht</td>
+            <td>Möglich, nicht garantiert</td>
           </tr>
           <tr>
             <td>Auf der Produktseite</td>
@@ -253,9 +254,9 @@ export default function Page(): JSX.Element {
       </table>
       <p>
         Im App Store ist Video ein Entdeckungsmittel, es läuft, bevor jemand Sie
-        gewählt hat. Bei Play existiert es erst nach dem Tippen. Dieser eine
-        Unterschied sollte die Budgetverteilung entscheiden, und er ist das
-        Gegenteil dessen, wie die meisten Teams verteilen.
+        gewählt hat. Bei Play ist es nur nach dem Tippen sicher, auf der
+        Produktseite. Dieser eine Unterschied sollte die Budgetverteilung
+        entscheiden.
       </p>
 
       <h2>Play: YouTube-Kanäle pro Sprache</h2>
@@ -418,8 +419,8 @@ export default function Page(): JSX.Element {
           ohne zusätzliche Information.
         </li>
         <li>
-          Bei knappem Budget zuerst iOS: dort kauft Video eine Entdeckungsfläche,
-          bei Play zahlt es sich erst nach dem Tippen aus.
+          Bei knappem Budget zuerst iOS: Dort läuft das Video in den
+          Suchergebnissen. Bei Play ist nur die Produktseite sicher.
         </li>
       </ol>
       <p>
