@@ -98,7 +98,8 @@ export default function ListingsPlPage(): JSX.Element {
         draft z własnym oznaczeniem dirty, dzięki czemu duże listingi w wielu
         lokalizacjach dalej da się ogarnąć. Gdy draft wygląda dobrze, przejdź do{" "}
         <a href="/pl/docs/publishing">publikowania</a>, bo nic, co tu wpiszesz,
-        nie trafia do sklepu automatycznie.
+        nie trafia do sklepu automatycznie. Wyjątkiem jest linia copyright w wersji
+        App Store: trafia do App Store Connect, gdy AppBoard ją zapisze.
       </p>
       <p>
         Potrzebujesz pomocy przy wypełnianiu pola?{" "}

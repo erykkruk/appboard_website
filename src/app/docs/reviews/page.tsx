@@ -21,8 +21,7 @@ export default function ReviewsPage(): JSX.Element {
   return (
     <DocsLayout slug={SLUG}>
       <p>
-        The reviews inbox brings App Store and Google Play reviews together in one
-        place, so you can triage feedback and reply without switching consoles.
+        AppBoard brings App Store and Google Play reviews into one panel, so you can triage feedback and reply without switching consoles.
       </p>
 
       <ScreenshotFrame

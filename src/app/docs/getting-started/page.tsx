@@ -122,8 +122,8 @@ export default function GettingStartedPage(): JSX.Element {
           character counter. Keep a Google Play title within 30 characters.
         </li>
         <li>
-          <a href="/docs/publishing">Publish your changes</a> - text reaches a
-          store only when you push it.
+          <a href="/docs/publishing">Publish your changes</a> - listing text
+          reaches a store only when you push it.
         </li>
         <li>
           <a href="/docs/research">Run research</a> on a competitor to see

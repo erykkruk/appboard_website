@@ -96,7 +96,8 @@ export default function ListingsPage(): JSX.Element {
         an independent draft with its own dirty marker, which keeps large
         multi-locale listings manageable. When a draft looks right, move on to{" "}
         <a href="/docs/publishing">publishing</a> - nothing you type here reaches
-        the store automatically.
+        the store automatically, except the copyright line of an App Store version,
+        which goes to App Store Connect when AppBoard saves it.
       </p>
       <p>
         Need help filling a field? The{" "}

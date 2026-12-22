@@ -125,7 +125,7 @@ export default function GettingStartedPlPage(): JSX.Element {
         </li>
         <li>
           <a href="/pl/docs/publishing">Opublikuj swoje zmiany</a>, bo teksty
-          trafiają do sklepu dopiero wtedy, gdy sam je wyślesz.
+          listingu trafiają do sklepu dopiero wtedy, gdy sam je wyślesz.
         </li>
         <li>
           <a href="/pl/docs/research">Uruchom research</a> na konkurencie, żeby

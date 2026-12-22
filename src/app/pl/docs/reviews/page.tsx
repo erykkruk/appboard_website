@@ -22,7 +22,7 @@ export default function ReviewsPlPage(): JSX.Element {
   return (
     <DocsLayout locale="pl" slug={SLUG}>
       <p>
-        Skrzynka opinii zbiera opinie z App Store i Google Play w jednym miejscu,
+        AppBoard zbiera opinie z App Store i Google Play w jednym panelu,
         więc segregujesz feedback i odpowiadasz na niego bez przeskakiwania między
         konsolami.
       </p>
