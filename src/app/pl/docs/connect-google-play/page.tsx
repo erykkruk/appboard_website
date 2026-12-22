@@ -38,8 +38,8 @@ export default function ConnectGooglePlayPlPage(): JSX.Element {
         <li>
           W Play Console, w sekcji <strong>Users and permissions</strong>, zaproś
           adres e-mail service accounta i nadaj mu uprawnienia View app
-          information, Manage store presence oraz, jeśli chcesz odpowiadać na
-          opinie z AppBoard, Reply to reviews.
+          information, Manage store presence oraz, jeśli chcesz czytać opinie
+          i odpowiadać na nie w AppBoard, Reply to reviews.
         </li>
         <li>
           Zacznij nowe połączenie z Google Play w AppBoard i wgraj klucz JSON.
@@ -107,8 +107,9 @@ export default function ConnectGooglePlayPlPage(): JSX.Element {
       <h2>Publikowanie do Play</h2>
       <p>
         Gdy <a href="/pl/docs/publishing">publikujesz</a>, AppBoard może wysłać
-        Twoje zmiany jako draft albo zgłosić je do weryfikacji. To, co
-        dzieje się z nimi po zatwierdzeniu przez Google, ustawiasz w Play Console:
+        Twoje zmiany jako draft albo zgłosić je do weryfikacji. Gdy Google
+        nie przyjmie draftu w Twojej aplikacji, zmiany od razu idą do weryfikacji.
+        To, co dzieje się z nimi po zatwierdzeniu przez Google, ustawiasz w Play Console:
         gdy managed publishing jest wyłączone, trafiają do sklepu automatycznie, a
         gdy jest włączone, czekają, aż je tam opublikujesz.
       </p>

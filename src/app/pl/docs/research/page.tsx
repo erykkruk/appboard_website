@@ -46,8 +46,8 @@ export default function ResearchPlPage(): JSX.Element {
           których pozycjach aplikacja wypada dla interesujących Cię fraz.
         </li>
         <li>
-          <strong>Porównanie rynków</strong>, czyli zestawienie aplikacji w obrębie
-          rynku.
+          <strong>Porównanie rynków</strong>, czyli zestawienie oceny i opinii jednej
+          aplikacji w różnych krajach.
         </li>
         <li>
           <strong>Porównanie z konkurencją</strong>, czyli dwie aplikacje obok

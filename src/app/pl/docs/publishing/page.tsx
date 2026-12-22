@@ -23,10 +23,15 @@ export default function PublishingPlPage(): JSX.Element {
     <DocsLayout locale="pl" slug={SLUG}>
       <p>
         Publikowanie to świadomy krok, który wysyła Twoje drafty tekstów do
-        sklepu. Dopóki nie opublikujesz, edytowane teksty zostają lokalnie w
-        AppBoard. Ze screenshotami jest inaczej: wgrany obraz trafia do sklepu od
+        sklepu. Dopóki nie opublikujesz, edytowane teksty listingu zostają
+        lokalnie w AppBoard. Ze screenshotami jest inaczej: wgrany obraz trafia do sklepu od
         razu, zobacz{" "}
         <a href="/pl/docs/screenshots">Screenshoty i grafiki</a>.
+      </p>
+      <p>
+        Nazwy i opisy produktów in-app i subskrypcji, linia copyright oraz dane
+        dla App Review nie mają draftu: trafiają do sklepu, gdy AppBoard je
+        zapisze.
       </p>
 
       <ScreenshotFrame
@@ -46,8 +51,11 @@ export default function PublishingPlPage(): JSX.Element {
       <p>W aplikacjach z Play możesz:</p>
       <ul>
         <li>
-          <strong>Wysłać jako draft</strong>, czyli przekazać zmiany do sklepu bez
-          zgłaszania ich do weryfikacji, żeby dokończyć przegląd w Play Console.
+          <strong>Wysłać jako draft</strong>, czyli zapisać zmiany w Play Console bez
+          zgłaszania ich do weryfikacji, żeby zgłosić je stamtąd. Google nie
+          przyjmuje tego w każdej aplikacji: gdy odmówi, zmiany od razu idą do
+          weryfikacji. Jeśli nie mogą trafić do sklepu zaraz po zatwierdzeniu,
+          przed wysłaniem włącz managed publishing w Play Console.
         </li>
         <li>
           <strong>Zgłosić zmiany do weryfikacji</strong>, czyli przekazać

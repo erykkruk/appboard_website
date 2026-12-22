@@ -36,8 +36,8 @@ export default function ConnectGooglePlayPage(): JSX.Element {
         <li>
           In the Play Console, under <strong>Users and permissions</strong>,
           invite the service account&apos;s email and grant it View app
-          information, Manage store presence and, if you want to answer reviews
-          from AppBoard, Reply to reviews.
+          information, Manage store presence and, if you want to read and
+          answer reviews in AppBoard, Reply to reviews.
         </li>
         <li>
           Start a new Google Play connection in AppBoard and upload the JSON key.
@@ -101,7 +101,8 @@ export default function ConnectGooglePlayPage(): JSX.Element {
       <h2>Publishing to Play</h2>
       <p>
         When you <a href="/docs/publishing">publish</a>, AppBoard can push your
-        changes as a draft or send them for review. What happens after Google
+        changes as a draft or send them for review. When Google does not accept a
+        draft for your app, the changes go to review right away. What happens after Google
         approves them is set in the Play Console: with managed publishing off they
         go live automatically, with it on they wait until you publish them there.
       </p>

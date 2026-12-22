@@ -215,7 +215,7 @@ const EN: HomeContent = {
       },
       {
         answer:
-          "Not by itself. Text you edit is a draft until you explicitly publish it, and before that you see a per-field, per-language diff of what will change. Screenshots go to the store as soon as you upload them.",
+          "Not by itself. Listing text you edit is a draft until you explicitly publish it, and before that you see a per-field, per-language diff of what will change. Screenshots go to the store as soon as you upload them.",
         question: "Can AppBoard break my live store listing?",
       },
       {
@@ -230,7 +230,7 @@ const EN: HomeContent = {
       },
       {
         answer:
-          "AI features run through OpenRouter with your own API key, so you pick the model and pay the provider directly. AI drafts descriptions, translations, keyword ideas and review replies, but nothing is ever sent to a store without your approval.",
+          "AI features run through OpenRouter with your own API key, so you pick the model and pay the provider directly. AI drafts descriptions, translations, keyword ideas and review replies, but no listing text or reply is ever sent to a store without your approval.",
         question: "How does the AI work, and whose API key does it use?",
       },
       {
@@ -614,7 +614,7 @@ const PL: HomeContent = {
       },
       {
         answer:
-          "Sam z siebie nie. Edytowane teksty są wersją roboczą, dopóki świadomie ich nie opublikujesz, a przed publikacją widzisz diff pole po polu i język po języku. Screenshoty trafiają do sklepu od razu po wgraniu.",
+          "Sam z siebie nie. Edytowane teksty listingu są wersją roboczą, dopóki świadomie ich nie opublikujesz, a przed publikacją widzisz diff pole po polu i język po języku. Screenshoty trafiają do sklepu od razu po wgraniu.",
         question: "Czy AppBoard może zepsuć mój listing w sklepie?",
       },
       {
@@ -629,7 +629,7 @@ const PL: HomeContent = {
       },
       {
         answer:
-          "Funkcje AI działają przez OpenRouter na Twoim własnym kluczu API, więc sam wybierasz model i płacisz bezpośrednio dostawcy. AI pisze opisy, tłumaczenia, pomysły na słowa kluczowe i odpowiedzi na opinie, ale nic nie trafia do sklepu bez Twojej akceptacji.",
+          "Funkcje AI działają przez OpenRouter na Twoim własnym kluczu API, więc sam wybierasz model i płacisz bezpośrednio dostawcy. AI pisze opisy, tłumaczenia, pomysły na słowa kluczowe i odpowiedzi na opinie, ale żaden tekst listingu ani odpowiedź nie trafia do sklepu bez Twojej akceptacji.",
         question: "Jak działa AI i na czyim kluczu API?",
       },
       {
@@ -1022,7 +1022,7 @@ const DE: HomeContent = {
       },
       {
         answer:
-          "Nicht von selbst. Texte bleiben ein Entwurf, bis Sie sie ausdrücklich veröffentlichen, und vorher sehen Sie einen Diff pro Feld und pro Sprache. Screenshots gehen an den Store, sobald Sie sie hochladen.",
+          "Nicht von selbst. Texte Ihres Eintrags bleiben ein Entwurf, bis Sie sie ausdrücklich veröffentlichen, und vorher sehen Sie einen Diff pro Feld und pro Sprache. Screenshots gehen an den Store, sobald Sie sie hochladen.",
         question: "Kann AppBoard meinen laufenden Store-Eintrag beschädigen?",
       },
       {
@@ -1032,12 +1032,12 @@ const DE: HomeContent = {
       },
       {
         answer:
-          "App Store und Google Play funktionieren heute. Huawei AppGallery, Samsung Galaxy Store, Amazon Appstore, Xiaomi GetApps, RuStore und ONE Store sind als demnächst markiert: sie sind in aktiver Entwicklung und noch nicht veröffentlicht. Nehmen Sie jedes Demnächst-Label auf dieser Seite also genau so.",
+          "App Store und Google Play funktionieren heute. Huawei AppGallery, Samsung Galaxy Store, Amazon Appstore, Xiaomi GetApps, RuStore und ONE Store sind als demnächst markiert, weil sie in aktiver Entwicklung und noch nicht veröffentlicht sind. Nehmen Sie jedes Demnächst-Label auf dieser Seite also genau so.",
         question: "Was ist mit anderen Stores als Apple und Google?",
       },
       {
         answer:
-          "KI-Funktionen laufen über OpenRouter mit Ihrem eigenen API-Key, Sie wählen also das Modell und zahlen direkt beim Anbieter. Die KI entwirft Beschreibungen, Übersetzungen, Keyword-Ideen und Antworten auf Rezensionen, aber ohne Ihre Freigabe geht nichts in einen Store.",
+          "KI-Funktionen laufen über OpenRouter mit Ihrem eigenen API-Key, Sie wählen also das Modell und zahlen direkt beim Anbieter. Die KI entwirft Beschreibungen, Übersetzungen, Keyword-Ideen und Antworten auf Rezensionen, aber ohne Ihre Freigabe geht kein Eintragstext und keine Antwort in einen Store.",
         question: "Wie funktioniert die KI, und wessen API-Key nutzt sie?",
       },
       {
@@ -1429,7 +1429,7 @@ const ES: HomeContent = {
       },
       {
         answer:
-          "Por sí solo, no. Los textos que editas son un borrador hasta que los publicas de forma explícita, y antes ves un diff por campo y por idioma de lo que va a cambiar. Las capturas llegan a la tienda en cuanto las subes.",
+          "Por sí solo, no. Los textos de la ficha que editas son un borrador hasta que los publicas de forma explícita, y antes ves un diff por campo y por idioma de lo que va a cambiar. Las capturas llegan a la tienda en cuanto las subes.",
         question: "¿Puede AppBoard romper mi ficha publicada?",
       },
       {
@@ -1444,7 +1444,7 @@ const ES: HomeContent = {
       },
       {
         answer:
-          "Las funciones de IA van por OpenRouter con tu propia clave de API, así que eliges el modelo y pagas directamente al proveedor. La IA redacta descripciones, traducciones, ideas de keywords y respuestas a reseñas, pero nunca se envía nada a una tienda sin tu aprobación.",
+          "Las funciones de IA van por OpenRouter con tu propia clave de API, así que eliges el modelo y pagas directamente al proveedor. La IA redacta descripciones, traducciones, ideas de keywords y respuestas a reseñas, pero ningún texto de la ficha ni respuesta se envía a una tienda sin tu aprobación.",
         question: "¿Cómo funciona la IA y con qué clave de API?",
       },
       {

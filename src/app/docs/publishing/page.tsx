@@ -22,9 +22,14 @@ export default function PublishingPage(): JSX.Element {
     <DocsLayout slug={SLUG}>
       <p>
         Publishing is the deliberate step that pushes your text drafts to the
-        store. Until you publish, every text you edit stays local to AppBoard.
-        Screenshots are different: an upload goes to the store right away, see{" "}
-        <a href="/docs/screenshots">Screenshots &amp; graphics</a>.
+        store. Until you publish, the listing texts you edit stay local to
+        AppBoard. Screenshots are different: an upload goes to the store right
+        away, see <a href="/docs/screenshots">Screenshots &amp; graphics</a>.
+      </p>
+      <p>
+        Names and descriptions of in-app products and subscriptions, the copyright
+        line and the App Review details have no draft: they go to the store when
+        AppBoard saves them.
       </p>
 
       <ScreenshotFrame
@@ -46,8 +51,11 @@ export default function PublishingPage(): JSX.Element {
       </p>
       <ul>
         <li>
-          <strong>Push as draft</strong> - send the changes to the store without
-          submitting them, so you can finish review inside the Play Console.
+          <strong>Push as draft</strong> - save the changes in the Play Console
+          without sending them for review, so you can send them from there. Google
+          does not accept this for every app: when it refuses, the changes go to
+          review right away. If they must not go live as soon as Google approves
+          them, turn on managed publishing in the Play Console before you push.
         </li>
         <li>
           <strong>Send changes for review</strong> - submit the update to

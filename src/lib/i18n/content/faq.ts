@@ -97,7 +97,7 @@ const EN: FaqPageContent = {
         },
         {
           answer:
-            "Read your apps, listings, screenshots and reviews, and send your changes and replies when you trigger them. New reviews are also synced once a day in the background. Nothing is ever published to a store without an explicit action from you.",
+            "Read your apps, listings, screenshots and reviews, and send your changes and replies when you trigger them. New reviews are also synced once a day in the background. Listing text is never published to a store without an explicit action from you.",
           question: "What can AppBoard actually do with my keys?",
         },
         {
@@ -112,7 +112,7 @@ const EN: FaqPageContent = {
       entries: [
         {
           answer:
-            "Not by itself. Text you edit stays a draft until you publish it, and you see a per-field diff of what will change first. Screenshots are different: they go to the store as soon as you upload them, on the App Store into the version you are editing and on Google Play into your store listing.",
+            "Not by itself. Listing text you edit stays a draft until you publish it, and you see a per-field diff of what will change first. Screenshots are different: they go to the store as soon as you upload them, on the App Store into the version you are editing and on Google Play into your store listing.",
           question: "Can AppBoard break my live listing?",
         },
         {
@@ -122,7 +122,7 @@ const EN: FaqPageContent = {
         },
         {
           answer:
-            "You can push a version as a draft or send it for review. AppBoard doesn't override your managed publishing setting - that stays in the Play Console.",
+            "You can push a version as a draft or send it for review. When Google does not accept a draft for your app, the changes go to review right away. AppBoard doesn't override your managed publishing setting - that stays in the Play Console.",
           question: "What publishing options exist on Google Play?",
         },
         {
@@ -147,7 +147,7 @@ const EN: FaqPageContent = {
         },
         {
           answer:
-            "It drafts descriptions, translations, keyword ideas and review replies. Everything the AI produces is a suggestion you review and approve - nothing reaches a store automatically.",
+            "It drafts descriptions, translations, keyword ideas and review replies. Everything the AI writes for listings and reviews is a suggestion you review and approve before it reaches a store.",
           question: "What does the AI actually do?",
         },
         {
@@ -157,7 +157,7 @@ const EN: FaqPageContent = {
         },
         {
           answer:
-            "Yes. You can research any app on the stores - its keywords, the markets it ranks in, its reviews, and a side-by-side visual comparison with yours.",
+            "Yes. You can research any app on the stores - its keywords, the markets it ranks in and its reviews. With your own AI key you also get a comparison of its reviews with yours and an analysis of its icon and screenshots.",
           question: "Can I research competitors?",
         },
       ],
@@ -266,7 +266,7 @@ const PL: FaqPageContent = {
         },
         {
           answer:
-            "Odczytać aplikacje, listingi, zrzuty ekranu i opinie oraz wysłać Twoje zmiany i odpowiedzi, kiedy to uruchomisz. Nowe opinie pobiera też sam, raz dziennie. Nic nie trafia do sklepu bez Twojej świadomej akcji.",
+            "Odczytać aplikacje, listingi, zrzuty ekranu i opinie oraz wysłać Twoje zmiany i odpowiedzi, kiedy to uruchomisz. Nowe opinie pobiera też sam, raz dziennie. Teksty listingu nie trafiają do sklepu bez Twojej świadomej akcji.",
           question: "Co AppBoard może właściwie zrobić moimi kluczami?",
         },
         {
@@ -281,7 +281,7 @@ const PL: FaqPageContent = {
       entries: [
         {
           answer:
-            "Sam z siebie nie. Edytowane teksty pozostają wersją roboczą, dopóki ich nie opublikujesz, a przed publikacją widzisz diff pole po polu. Ze screenshotami jest inaczej: trafiają do sklepu od razu po wgraniu, w App Store do wersji, którą edytujesz, a w Google Play do Twojego listingu.",
+            "Sam z siebie nie. Edytowane teksty listingu pozostają wersją roboczą, dopóki ich nie opublikujesz, a przed publikacją widzisz diff pole po polu. Ze screenshotami jest inaczej: trafiają do sklepu od razu po wgraniu, w App Store do wersji, którą edytujesz, a w Google Play do Twojego listingu.",
           question: "Czy AppBoard może zepsuć mój listing w sklepie?",
         },
         {
@@ -291,7 +291,7 @@ const PL: FaqPageContent = {
         },
         {
           answer:
-            "Możesz wysłać wersję jako draft albo zgłosić ją do weryfikacji. AppBoard nie nadpisuje Twojego ustawienia managed publishing, ono zostaje w Play Console.",
+            "Możesz wysłać wersję jako draft albo zgłosić ją do weryfikacji. Gdy Google nie przyjmie draftu w Twojej aplikacji, zmiany od razu idą do weryfikacji. AppBoard nie nadpisuje Twojego ustawienia managed publishing, ono zostaje w Play Console.",
           question: "Jakie opcje publikacji są w Google Play?",
         },
         {
@@ -316,7 +316,7 @@ const PL: FaqPageContent = {
         },
         {
           answer:
-            "Pisze opisy, tłumaczenia, pomysły na słowa kluczowe i odpowiedzi na opinie. Wszystko, co powstaje z AI, jest propozycją, którą przeglądasz i akceptujesz. Nic nie trafia do sklepu automatycznie.",
+            "Pisze opisy, tłumaczenia, pomysły na słowa kluczowe i odpowiedzi na opinie. Wszystko, co AI pisze do listingów i opinii, jest propozycją, którą przeglądasz i akceptujesz, zanim trafi do sklepu.",
           question: "Co właściwie robi AI?",
         },
         {
@@ -326,7 +326,7 @@ const PL: FaqPageContent = {
         },
         {
           answer:
-            "Tak. Możesz zbadać dowolną aplikację ze sklepów: jej słowa kluczowe, rynki, na których się wybija, jej opinie oraz wizualne porównanie obok Twojej.",
+            "Tak. Możesz zbadać dowolną aplikację ze sklepów: jej słowa kluczowe, rynki, na których jest w rankingu, i jej opinie. Z własnym kluczem do AI dostajesz też porównanie jej opinii z opiniami Twojej aplikacji oraz analizę jej ikony i screenshotów.",
           question: "Czy mogę badać konkurencję?",
         },
       ],
@@ -436,7 +436,7 @@ const DE: FaqPageContent = {
         },
         {
           answer:
-            "Ihre Apps, Einträge, Screenshots und Rezensionen lesen und Ihre Änderungen und Antworten senden, wenn Sie es auslösen. Neue Rezensionen holt AppBoard außerdem einmal am Tag im Hintergrund. Ohne Ihre ausdrückliche Aktion geht nie etwas in einen Store.",
+            "Ihre Apps, Einträge, Screenshots und Rezensionen lesen und Ihre Änderungen und Antworten senden, wenn Sie es auslösen. Neue Rezensionen holt AppBoard außerdem einmal am Tag im Hintergrund. Texte Ihres Eintrags gehen nie ohne Ihre ausdrückliche Aktion in einen Store.",
           question: "Was kann AppBoard mit meinen Schlüsseln tatsächlich tun?",
         },
         {
@@ -451,7 +451,7 @@ const DE: FaqPageContent = {
       entries: [
         {
           answer:
-            "Nicht von selbst. Texte bleiben ein Entwurf, bis Sie sie veröffentlichen, und vorher sehen Sie einen Diff pro Feld. Screenshots dagegen gehen sofort nach dem Hochladen an den Store: im App Store in die Version, die Sie gerade bearbeiten, bei Google Play in Ihren Store-Eintrag.",
+            "Nicht von selbst. Texte Ihres Eintrags bleiben ein Entwurf, bis Sie sie veröffentlichen, und vorher sehen Sie einen Diff pro Feld. Screenshots dagegen gehen sofort nach dem Hochladen an den Store: im App Store in die Version, die Sie gerade bearbeiten, bei Google Play in Ihren Store-Eintrag.",
           question: "Kann AppBoard meinen laufenden Eintrag beschädigen?",
         },
         {
@@ -461,7 +461,7 @@ const DE: FaqPageContent = {
         },
         {
           answer:
-            "Sie können eine Version als Entwurf hochladen oder zur Prüfung einreichen. AppBoard überschreibt Ihre Einstellungen zum gesteuerten Veröffentlichen nicht, die bleiben in der Play Console.",
+            "Sie können eine Version als Entwurf hochladen oder zur Prüfung einreichen. Wenn Google für Ihre App keinen Entwurf annimmt, gehen die Änderungen sofort in die Prüfung. AppBoard überschreibt Ihre Einstellung zur verwalteten Veröffentlichung nicht, die bleibt in der Play Console.",
           question: "Welche Veröffentlichungsoptionen gibt es bei Google Play?",
         },
         {
@@ -486,7 +486,7 @@ const DE: FaqPageContent = {
         },
         {
           answer:
-            "Sie entwirft Beschreibungen, Übersetzungen, Keyword-Ideen und Antworten auf Rezensionen. Alles, was die KI produziert, ist ein Vorschlag, den Sie prüfen und freigeben. Nichts erreicht automatisch einen Store.",
+            "Sie entwirft Beschreibungen, Übersetzungen, Keyword-Ideen und Antworten auf Rezensionen. Alles, was die KI für Einträge und Rezensionen schreibt, ist ein Vorschlag, den Sie prüfen und freigeben, bevor er einen Store erreicht.",
           question: "Was macht die KI konkret?",
         },
         {
@@ -496,7 +496,7 @@ const DE: FaqPageContent = {
         },
         {
           answer:
-            "Ja. Sie können jede App in den Stores untersuchen: ihre Keywords, die Märkte, in denen sie rankt, ihre Rezensionen und einen visuellen Vergleich Seite an Seite mit Ihrer eigenen.",
+            "Ja. Sie können jede App in den Stores untersuchen: ihre Keywords, die Märkte, in denen sie rankt, und ihre Rezensionen. Mit einem eigenen KI-Key kommen ein Vergleich ihrer Rezensionen mit denen Ihrer App und eine Analyse von Icon und Screenshots dazu.",
           question: "Kann ich den Wettbewerb untersuchen?",
         },
       ],
@@ -605,7 +605,7 @@ const ES: FaqPageContent = {
         },
         {
           answer:
-            "Leer tus apps, fichas, capturas y reseñas, y enviar tus cambios y respuestas cuando tú lo lanzas. Además, AppBoard trae las reseñas nuevas una vez al día en segundo plano. Nunca se publica nada en una tienda sin una acción expresa tuya.",
+            "Leer tus apps, fichas, capturas y reseñas, y enviar tus cambios y respuestas cuando tú lo lanzas. Además, AppBoard trae las reseñas nuevas una vez al día en segundo plano. Los textos de la ficha nunca se publican en una tienda sin una acción expresa tuya.",
           question: "¿Qué puede hacer AppBoard realmente con mis claves?",
         },
         {
@@ -620,7 +620,7 @@ const ES: FaqPageContent = {
       entries: [
         {
           answer:
-            "Por sí solo, no. Los textos que editas son un borrador hasta que los publicas, y antes ves un diff campo por campo. Con las capturas es distinto: llegan a la tienda en cuanto las subes, en el App Store a la versión que estás editando y en Google Play a tu ficha.",
+            "Por sí solo, no. Los textos de la ficha que editas son un borrador hasta que los publicas, y antes ves un diff campo por campo. Con las capturas es distinto: llegan a la tienda en cuanto las subes, en el App Store a la versión que estás editando y en Google Play a tu ficha.",
           question: "¿Puede AppBoard romper mi ficha publicada?",
         },
         {
@@ -630,7 +630,7 @@ const ES: FaqPageContent = {
         },
         {
           answer:
-            "Puedes subir una versión como borrador o enviarla a revisión. AppBoard no pisa la configuración de publicación gestionada que tengas puesta, eso sigue en Play Console.",
+            "Puedes subir una versión como borrador o enviarla a revisión. Si Google no acepta un borrador para tu app, los cambios pasan a revisión de inmediato. AppBoard no pisa la configuración de publicación gestionada que tengas puesta, eso sigue en Play Console.",
           question: "¿Qué opciones de publicación hay en Google Play?",
         },
         {
@@ -655,7 +655,7 @@ const ES: FaqPageContent = {
         },
         {
           answer:
-            "Redacta descripciones, traducciones, ideas de keywords y respuestas a reseñas. Todo lo que produce la IA es una propuesta que revisas y apruebas: nada llega solo a una tienda.",
+            "Redacta descripciones, traducciones, ideas de keywords y respuestas a reseñas. Todo lo que la IA escribe para fichas y reseñas es una propuesta que revisas y apruebas antes de que llegue a la tienda.",
           question: "¿Qué hace la IA exactamente?",
         },
         {
@@ -665,7 +665,7 @@ const ES: FaqPageContent = {
         },
         {
           answer:
-            "Sí. Puedes investigar cualquier app de las tiendas: sus keywords, los mercados donde posiciona, sus reseñas y una comparación visual lado a lado con la tuya.",
+            "Sí. Puedes investigar cualquier app de las tiendas: sus keywords, los mercados donde posiciona y sus reseñas. Con tu propia clave de IA tienes además una comparación de sus reseñas con las de tu app y un análisis de su icono y sus capturas.",
           question: "¿Puedo investigar a la competencia?",
         },
       ],

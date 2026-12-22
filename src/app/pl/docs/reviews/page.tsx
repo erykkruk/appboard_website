@@ -34,7 +34,8 @@ export default function ReviewsPlPage(): JSX.Element {
 
       <h2>Jedna skrzynka dla obu sklepów</h2>
       <p>
-        Opinie z obu platform trafiają na jedną listę. Rozkład ocen podsumowuje,
+        Połącz wersje iOS i Android swojej aplikacji w jedną grupę aplikacji, a
+        opinie z obu platform trafią na jedną listę. Rozkład ocen podsumowuje,
         jak wypada Twoja aplikacja, a licznik nieodpowiedzianych pokazuje, ile
         opinii dalej czeka na reakcję, więc nic nie przepada.
       </p>

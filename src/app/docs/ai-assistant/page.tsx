@@ -22,7 +22,8 @@ export default function AiAssistantPage(): JSX.Element {
       <p>
         AppBoard&apos;s AI features run through OpenRouter using{" "}
         <strong>your own API key</strong>. You choose the provider and model, you
-        control the spend, and AI never writes to a store without your approval.
+        control the spend, and AI never publishes listing text without your
+        approval.
       </p>
 
       <h2>Set up your key</h2>
@@ -61,10 +62,11 @@ export default function AiAssistantPage(): JSX.Element {
 
       <h2>You stay in control</h2>
       <p>
-        AI output always lands as a draft or a suggestion. Nothing reaches the
-        App Store or Google Play until you review it and{" "}
+        In a listing, AI output always lands as a draft or a suggestion. Nothing
+        reaches the App Store or Google Play until you review it and{" "}
         <a href="/docs/publishing">publish</a> - the assistant proposes, you
-        approve.
+        approve. Names and descriptions it writes for in-app products and
+        subscriptions are different: they go to the store when AppBoard saves them.
       </p>
 
       <blockquote>

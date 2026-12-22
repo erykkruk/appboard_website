@@ -57,7 +57,7 @@ export function buildSoftwareApplicationSchema(): JsonLdObject {
       "Listing audit with a score and a list of what to fix",
       "Free ASO check-up for App Store and Google Play in 30 storefronts",
       "Review management with AI-drafted replies",
-      "Privacy declarations, age ratings, and in-app purchase management",
+      "App Store age rating and in-app purchase management",
       "Store credentials encrypted at rest, with an optional end-to-end encrypted vault",
       "MCP server that runs locally and a CLI, both in the backend repository",
     ],

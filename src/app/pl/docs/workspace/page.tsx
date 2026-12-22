@@ -59,9 +59,11 @@ export default function WorkspacePlPage(): JSX.Element {
 
       <h2>Oceny wiekowe i compliance</h2>
       <p>
-        Narzędzia workspace&apos;u obejmują też metadane compliance wymagane przez
-        sklepy, czyli edycję ocen wiekowych i deklaracji prywatności, dzięki czemu
-        niemarketingowe części listingu też zostają w jednym miejscu.
+        W aplikacjach z App Store możesz tu edytować ocenę wiekową i wysłać ją do
+        App Store Connect. Wypełnioną tutaj deklarację prywatności traktuj jako
+        własną kopię: odpowiedzi wpisz w App Store Connect, a dla Google Play w
+        formularzu Data safety w Play Console. Tam też ustawiasz ocenę treści dla
+        Google Play.
       </p>
 
       <h2>Ustawienia</h2>

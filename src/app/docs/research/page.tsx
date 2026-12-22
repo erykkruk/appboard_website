@@ -45,7 +45,8 @@ export default function ResearchPage(): JSX.Element {
           search terms you care about.
         </li>
         <li>
-          <strong>Market comparison</strong> - compare apps across a market.
+          <strong>Market comparison</strong> - compare the rating and reviews of one
+          app across countries.
         </li>
         <li>
           <strong>Competitor compare</strong> - put two apps side by side.

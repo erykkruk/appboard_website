@@ -32,7 +32,8 @@ export default function ReviewsPage(): JSX.Element {
 
       <h2>One inbox for both stores</h2>
       <p>
-        Reviews from both platforms land in a single list. A rating distribution
+        Put the iOS and Android versions of your app in one app group and the
+        reviews from both platforms land in a single list. A rating distribution
         summarizes how your app is scoring, and an unreplied counter shows how
         many reviews still need a response so nothing slips through.
       </p>

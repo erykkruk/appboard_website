@@ -98,7 +98,7 @@ const FAQ_CATEGORIES: FaqCategory[] = [
       },
       {
         answer:
-          "Read your apps, listings, screenshots and reviews, and send your changes and replies when you trigger them. New reviews are also synced once a day in the background. Nothing is ever published to a store without an explicit action from you.",
+          "Read your apps, listings, screenshots and reviews, and send your changes and replies when you trigger them. New reviews are also synced once a day in the background. Listing text is never published to a store without an explicit action from you.",
         question: "What can AppBoard actually do with my keys?",
       },
       {
@@ -113,7 +113,7 @@ const FAQ_CATEGORIES: FaqCategory[] = [
     entries: [
       {
         answer:
-          "Not by itself. Text you edit stays a draft until you publish it, and you see a per-field diff of what will change first. Screenshots are different: they go to the store as soon as you upload them, on the App Store into the version you are editing and on Google Play into your store listing.",
+          "Not by itself. Listing text you edit stays a draft until you publish it, and you see a per-field diff of what will change first. Screenshots are different: they go to the store as soon as you upload them, on the App Store into the version you are editing and on Google Play into your store listing.",
         question: "Can AppBoard break my live listing?",
       },
       {
@@ -123,7 +123,7 @@ const FAQ_CATEGORIES: FaqCategory[] = [
       },
       {
         answer:
-          "You can push a version as a draft or send it for review. AppBoard doesn't override your managed publishing setting - that stays in the Play Console.",
+          "You can push a version as a draft or send it for review. When Google does not accept a draft for your app, the changes go to review right away. AppBoard doesn't override your managed publishing setting - that stays in the Play Console.",
         question: "What publishing options exist on Google Play?",
       },
       {
@@ -148,7 +148,7 @@ const FAQ_CATEGORIES: FaqCategory[] = [
       },
       {
         answer:
-          "It drafts descriptions, translations, keyword ideas and review replies. Everything the AI produces is a suggestion you review and approve - nothing reaches a store automatically.",
+          "It drafts descriptions, translations, keyword ideas and review replies. Everything the AI writes for listings and reviews is a suggestion you review and approve before it reaches a store.",
         question: "What does the AI actually do?",
       },
       {
@@ -158,7 +158,7 @@ const FAQ_CATEGORIES: FaqCategory[] = [
       },
       {
         answer:
-          "Yes. You can research any app on the stores - its keywords, the markets it ranks in, its reviews, and a side-by-side visual comparison with yours.",
+          "Yes. You can research any app on the stores - its keywords, the markets it ranks in and its reviews. With your own AI key you also get a comparison of its reviews with yours and an analysis of its icon and screenshots.",
         question: "Can I research competitors?",
       },
     ],

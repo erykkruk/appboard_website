@@ -23,7 +23,7 @@ export default function AiAssistantPlPage(): JSX.Element {
       <p>
         Funkcje AI w AppBoard działają przez OpenRouter na{" "}
         <strong>Twoim własnym kluczu API</strong>. Ty wybierasz dostawcę i model,
-        Ty kontrolujesz wydatki, a AI nigdy nie zapisuje niczego do sklepu bez
+        Ty kontrolujesz wydatki, a AI nigdy nie publikuje tekstów listingu bez
         Twojej zgody.
       </p>
 
@@ -67,10 +67,11 @@ export default function AiAssistantPlPage(): JSX.Element {
 
       <h2>Kontrolę masz Ty</h2>
       <p>
-        Wynik AI zawsze ląduje jako draft albo propozycja. Do App Store i Google
+        W listingu wynik AI zawsze ląduje jako draft albo propozycja. Do App Store i Google
         Play nic nie trafia, dopóki tego nie przejrzysz i nie{" "}
         <a href="/pl/docs/publishing">opublikujesz</a>. Asystent proponuje, Ty
-        zatwierdzasz.
+        zatwierdzasz. Inaczej jest z nazwami i opisami produktów in-app i
+        subskrypcji: trafiają do sklepu, gdy AppBoard je zapisze.
       </p>
 
       <blockquote>

@@ -57,9 +57,11 @@ export default function WorkspacePage(): JSX.Element {
 
       <h2>Ratings and compliance</h2>
       <p>
-        Workspace tools also cover the compliance metadata stores require -
-        editing age ratings and privacy declarations - so the non-marketing parts
-        of a listing stay in one place too.
+        For App Store apps you can edit the age rating here and send it to App
+        Store Connect. Treat a privacy declaration you fill in here as your own
+        copy: enter the answers in App Store Connect and, for Google Play, in the
+        Data safety form of the Play Console. The content rating for Google Play is
+        set in the Play Console too.
       </p>
 
       <h2>Settings</h2>

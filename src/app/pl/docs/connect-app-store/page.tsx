@@ -99,7 +99,7 @@ export default function ConnectAppStorePlPage(): JSX.Element {
 
       <h2>Po podłączeniu</h2>
       <p>
-        Twoje aplikacje pojawiają się na dashboardzie razem z aktualną wersją.
+        Twoje aplikacje pojawiają się na dashboardzie.
         Otwórz każdą aplikację i kliknij Sync All, żeby wczytać jej teksty. Gdy
         skończy, kliknij jeszcze raz, żeby wczytać screenshoty we wszystkich
         językach. Zrób to, zanim otworzysz Text &amp; keywords.
@@ -109,8 +109,10 @@ export default function ConnectAppStorePlPage(): JSX.Element {
         poszczególnych językach, zarządzać{" "}
         <a href="/pl/docs/screenshots">screenshotami</a> i{" "}
         <a href="/pl/docs/publishing">wysyłać lokalizacje wersji</a> z powrotem do
-        Apple. Teksty trafiają do App Store dopiero po publikacji, a screenshoty
-        od razu po wgraniu.
+        Apple. Teksty listingu trafiają do App Store dopiero po publikacji, a
+        screenshoty od razu po wgraniu. Nazwy i opisy zakupów in-app i
+        subskrypcji, linia copyright oraz dane dla App Review trafiają tam, gdy
+        tylko AppBoard je zapisze.
       </p>
     </DocsLayout>
   );
