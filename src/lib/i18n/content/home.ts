@@ -258,7 +258,7 @@ const EN: HomeContent = {
     items: [
       {
         description:
-          "Paste an App Store or Google Play link and the whole listing is in AppBoard. Connect the store API later, only for publishing.",
+          "Paste an App Store or Google Play link and AppBoard imports the title, description, screenshots and reviews. Connect the store API later for publishing, screenshot upload and review replies.",
         href: "/docs/getting-started",
         title: "Start from a store link",
       },
@@ -492,10 +492,10 @@ const EN: HomeContent = {
         docsHref: "/docs/ai-assistant",
         docsLabel: "AI assistant",
         eyebrow: "AI translation",
-        lead: "Translation that understands ASO instead of translating word for word. Titles, subtitles and keywords are localized with your store limits and keyword intent in mind, the AI is told to keep your brand name, and fields you mark as do-not-translate are copied unchanged.",
+        lead: "Translation that understands ASO instead of translating word for word. Titles, subtitles and keywords are localized with your store limits and keyword intent in mind, and the AI is told to keep your brand name.",
         points: [
-          "A do-not-translate switch for each field",
-          "Free-text instructions to steer tone and glossary",
+          "Translate one field or the whole listing into your other languages",
+          "Uses the tone and word lists from the app's ASO profile",
           "Runs on your own OpenRouter key, with any model you pick",
         ],
         title: "AI translation that speaks ASO, not just German",
@@ -658,7 +658,7 @@ const PL: HomeContent = {
     items: [
       {
         description:
-          "Wklej link z App Store albo Google Play i cały listing jest w AppBoard. API sklepu podłączysz później, tylko do publikacji.",
+          "Wklej link z App Store albo Google Play, a AppBoard pobierze tytuł, opis, zrzuty ekranu i opinie. API sklepu podłączysz później: do publikacji, wgrywania zrzutów i odpowiadania na opinie.",
         href: "/pl/docs/getting-started",
         linkLabel: "Dowiedz się więcej",
         title: "Start od linku ze sklepu",
@@ -899,10 +899,10 @@ const PL: HomeContent = {
         docsHref: "/pl/docs/ai-assistant",
         docsLabel: "Asystent AI",
         eyebrow: "Tłumaczenie AI",
-        lead: "Tłumaczenie, które rozumie ASO, zamiast przekładać słowo po słowie. Tytuły, podtytuły i słowa kluczowe lokalizujemy z myślą o limitach sklepów i intencji wyszukiwania, AI ma polecenie zachować nazwę marki, a pola oznaczone jako do-not-translate są kopiowane bez zmian.",
+        lead: "Tłumaczenie, które rozumie ASO, zamiast przekładać słowo po słowie. Tytuły, podtytuły i słowa kluczowe lokalizujemy z myślą o limitach sklepów i intencji wyszukiwania, a AI ma polecenie zachować nazwę marki.",
         points: [
-          "Przełącznik do-not-translate dla każdego pola",
-          "Instrukcje własnym tekstem, żeby ustawić ton i słownik",
+          "Jedno pole albo cały listing przetłumaczysz na pozostałe języki",
+          "Korzysta z tonu i list słów z profilu ASO aplikacji",
           "Działa na Twoim własnym kluczu OpenRouter, z dowolnym modelem",
         ],
         title: "Tłumaczenie AI, które mówi w ASO, nie tylko po niemiecku",
@@ -1065,7 +1065,7 @@ const DE: HomeContent = {
     items: [
       {
         description:
-          "Einen App-Store- oder Google-Play-Link einfügen, und der ganze Eintrag ist in AppBoard. Die Store-API verbinden Sie später, nur zum Veröffentlichen.",
+          "Einen App-Store- oder Google-Play-Link einfügen, und AppBoard importiert Titel, Beschreibung, Screenshots und Rezensionen. Die Store-API verbinden Sie später: zum Veröffentlichen, für den Screenshot-Upload und für Antworten auf Rezensionen.",
         href: "/de/docs",
         linkLabel: "Mehr erfahren",
         title: "Start mit einem Store-Link",
@@ -1306,10 +1306,10 @@ const DE: HomeContent = {
         docsHref: "/docs/ai-assistant",
         docsLabel: "KI-Assistent",
         eyebrow: "KI-Übersetzung",
-        lead: "Übersetzung, die ASO versteht, statt Wort für Wort zu übertragen. Titel, Untertitel und Keywords werden mit Blick auf Ihre Store-Limits und die Suchabsicht lokalisiert, die KI hat die Vorgabe, Ihren Markennamen beizubehalten, und Felder, die Sie als nicht zu übersetzen markieren, werden unverändert übernommen.",
+        lead: "Übersetzung, die ASO versteht, statt Wort für Wort zu übertragen. Titel, Untertitel und Keywords werden mit Blick auf Ihre Store-Limits und die Suchabsicht lokalisiert, und die KI hat die Vorgabe, Ihren Markennamen beizubehalten.",
         points: [
-          "Ein Schalter gegen das Übersetzen für jedes Feld",
-          "Freitext-Anweisungen für Tonfall und Glossar",
+          "Ein Feld oder den ganzen Eintrag in Ihre anderen Sprachen übersetzen",
+          "Nutzt Tonfall und Wortlisten aus dem ASO-Profil der App",
           "Läuft über Ihren eigenen OpenRouter-Key, mit jedem Modell Ihrer Wahl",
         ],
         title: "KI-Übersetzung, die ASO spricht, nicht nur Deutsch",
@@ -1472,7 +1472,7 @@ const ES: HomeContent = {
     items: [
       {
         description:
-          "Pega un enlace de App Store o Google Play y toda la ficha está en AppBoard. Conecta la API de la tienda más tarde, solo para publicar.",
+          "Pega un enlace de App Store o Google Play y AppBoard importa el título, la descripción, las capturas y las reseñas. Conecta la API de la tienda más tarde para publicar, subir capturas y responder a reseñas.",
         href: "/es/docs",
         linkLabel: "Más información",
         title: "Empieza con un enlace de la tienda",
@@ -1713,10 +1713,10 @@ const ES: HomeContent = {
         docsHref: "/docs/ai-assistant",
         docsLabel: "Asistente de IA",
         eyebrow: "Traducción con IA",
-        lead: "Traducción que entiende de ASO en lugar de traducir palabra por palabra. Títulos, subtítulos y keywords se localizan teniendo en cuenta los límites de la tienda y la intención de búsqueda, la IA tiene la instrucción de conservar tu nombre de marca, y los campos que marcas como no traducibles se copian sin cambios.",
+        lead: "Traducción que entiende de ASO en lugar de traducir palabra por palabra. Títulos, subtítulos y keywords se localizan teniendo en cuenta los límites de la tienda y la intención de búsqueda, y la IA tiene la instrucción de conservar tu nombre de marca.",
         points: [
-          "Un interruptor para no traducir en cada campo",
-          "Instrucciones en texto libre para dirigir el tono y el glosario",
+          "Traduce un campo o toda la ficha a tus otros idiomas",
+          "Usa el tono y las listas de palabras del perfil ASO de la app",
           "Funciona con tu propia clave de OpenRouter y el modelo que elijas",
         ],
         title: "Traducción con IA que habla ASO, no solo español",
