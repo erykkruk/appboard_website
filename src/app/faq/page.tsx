@@ -38,7 +38,7 @@ const FAQ_CATEGORIES: FaqCategory[] = [
       },
       {
         answer:
-          "No. Paste a link to your app's store page and AppBoard imports the listing in every language, the screenshots, ratings and reviews on its own. Connecting the store API is optional: it adds one-click publishing, screenshot upload and replying to reviews from the panel. Without it you copy the finished text into the console and mark it done in AppBoard.",
+          "No. Paste a link to your app's store page and AppBoard imports the public listing, the screenshots, ratings and reviews on its own: from the App Store in every language, from Google Play in one language. Apple does not publish the subtitle and the keyword field, so they start empty. Connecting the store API is optional: it adds one-click publishing, screenshot upload and replying to reviews from the panel. Without it you copy the finished text into the console and mark it done in AppBoard.",
         question: "Do I need App Store Connect or Google Play API access?",
       },
       {
@@ -133,7 +133,7 @@ const FAQ_CATEGORIES: FaqCategory[] = [
       },
       {
         answer:
-          "Upload one wide panorama and AppBoard splits it into 2-10 consecutive screenshots for the panoramic store-listing effect. If an image has the wrong size, the crop tool warns you and, for the App Store, turns it into a size Apple accepts for iPhone, iPhone Duo or iPad.",
+          "Upload one wide panorama and AppBoard splits it into 2-10 consecutive screenshots (at most 8 for Google Play) for the panoramic store-listing effect. If an image has the wrong size, the crop tool turns it, for the App Store, into a size Apple accepts for iPhone, iPhone Duo or iPad.",
         question: "What about panoramas and wrong-sized images?",
       },
     ],

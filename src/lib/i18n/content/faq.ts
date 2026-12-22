@@ -37,7 +37,7 @@ const EN: FaqPageContent = {
         },
         {
           answer:
-            "No. Paste a link to your app's store page and AppBoard imports the listing in every language, the screenshots, ratings and reviews on its own. Connecting the store API is optional: it adds one-click publishing, screenshot upload and replying to reviews from the panel. Without it you copy the finished text into the console and mark it done in AppBoard.",
+            "No. Paste a link to your app's store page and AppBoard imports the public listing, the screenshots, ratings and reviews on its own: from the App Store in every language, from Google Play in one language. Apple does not publish the subtitle and the keyword field, so they start empty. Connecting the store API is optional: it adds one-click publishing, screenshot upload and replying to reviews from the panel. Without it you copy the finished text into the console and mark it done in AppBoard.",
           question: "Do I need App Store Connect or Google Play API access?",
         },
         {
@@ -132,7 +132,7 @@ const EN: FaqPageContent = {
         },
         {
           answer:
-            "Upload one wide panorama and AppBoard splits it into 2-10 consecutive screenshots for the panoramic store-listing effect. If an image has the wrong size, the crop tool warns you and, for the App Store, turns it into a size Apple accepts for iPhone, iPhone Duo or iPad.",
+            "Upload one wide panorama and AppBoard splits it into 2-10 consecutive screenshots (at most 8 for Google Play) for the panoramic store-listing effect. If an image has the wrong size, the crop tool turns it, for the App Store, into a size Apple accepts for iPhone, iPhone Duo or iPad.",
           question: "What about panoramas and wrong-sized images?",
         },
       ],
@@ -206,7 +206,7 @@ const PL: FaqPageContent = {
         },
         {
           answer:
-            "Nie. Wklej link do strony aplikacji w sklepie, a AppBoard sam zaimportuje listing w każdym języku, zrzuty ekranu, oceny i opinie. Podłączenie API sklepu jest opcjonalne: daje publikację jednym kliknięciem, wgrywanie zrzutów i odpowiadanie na opinie z panelu. Bez niego kopiujesz gotowy tekst do konsoli i oznaczasz w AppBoard jako wdrożony.",
+            "Nie. Wklej link do strony aplikacji w sklepie, a AppBoard sam zaimportuje publiczny listing, zrzuty ekranu, oceny i opinie: z App Store w każdym języku, z Google Play w jednym. Apple nie publikuje podtytułu ani pola słów kluczowych, więc na początku są puste. Podłączenie API sklepu jest opcjonalne: daje publikację jednym kliknięciem, wgrywanie zrzutów i odpowiadanie na opinie z panelu. Bez niego kopiujesz gotowy tekst do konsoli i oznaczasz w AppBoard jako wdrożony.",
           question: "Czy potrzebuję dostępu do API App Store Connect albo Google Play?",
         },
         {
@@ -301,7 +301,7 @@ const PL: FaqPageContent = {
         },
         {
           answer:
-            "Wrzucasz jedną szeroką panoramę, a AppBoard tnie ją na od 2 do 10 kolejnych screenshotów, żeby uzyskać panoramiczny efekt w listingu. Jeśli obraz ma zły rozmiar, narzędzie do kadrowania ostrzega Cię i w przypadku App Store zamienia go na rozmiar, który Apple akceptuje dla iPhone, iPhone Duo albo iPad.",
+            "Wrzucasz jedną szeroką panoramę, a AppBoard tnie ją na od 2 do 10 kolejnych screenshotów (w Google Play najwyżej 8), żeby uzyskać panoramiczny efekt w listingu. Jeśli obraz ma zły rozmiar, narzędzie do kadrowania w przypadku App Store dopasowuje go do rozmiaru, który Apple akceptuje dla iPhone, iPhone Duo albo iPad.",
           question: "A co z panoramami i obrazami w złym rozmiarze?",
         },
       ],
@@ -376,7 +376,7 @@ const DE: FaqPageContent = {
         },
         {
           answer:
-            "Nein. Fügen Sie einen Link zur Store-Seite Ihrer App ein, und AppBoard importiert den Eintrag in jeder Sprache, die Screenshots, Bewertungen und Rezensionen von selbst. Die Store-API zu verbinden ist optional: Sie bringt Veröffentlichen mit einem Klick, Screenshot-Upload und Antworten auf Rezensionen aus dem Panel. Ohne sie kopieren Sie den fertigen Text in die Konsole und markieren ihn in AppBoard als erledigt.",
+            "Nein. Fügen Sie einen Link zur Store-Seite Ihrer App ein, und AppBoard importiert den öffentlichen Eintrag, die Screenshots, Bewertungen und Rezensionen von selbst: aus dem App Store in jeder Sprache, aus Google Play in einer Sprache. Apple veröffentlicht Untertitel und Keyword-Feld nicht, daher sind sie zu Beginn leer. Die Store-API zu verbinden ist optional: Sie bringt Veröffentlichen mit einem Klick, Screenshot-Upload und Antworten auf Rezensionen aus dem Panel. Ohne sie kopieren Sie den fertigen Text in die Konsole und markieren ihn in AppBoard als erledigt.",
           question: "Brauche ich Zugang zur API von App Store Connect oder Google Play?",
         },
         {
@@ -451,7 +451,7 @@ const DE: FaqPageContent = {
       entries: [
         {
           answer:
-            "Nicht von selbst. Texte bleiben ein Entwurf, bis Sie sie veröffentlichen, und vorher sehen Sie einen Diff pro Feld. Bei Screenshots ist das anders: Sie gehen sofort nach dem Hochladen an den Store, im App Store in die Version, die Sie gerade bearbeiten, bei Google Play in Ihren Store-Eintrag.",
+            "Nicht von selbst. Texte bleiben ein Entwurf, bis Sie sie veröffentlichen, und vorher sehen Sie einen Diff pro Feld. Screenshots dagegen gehen sofort nach dem Hochladen an den Store: im App Store in die Version, die Sie gerade bearbeiten, bei Google Play in Ihren Store-Eintrag.",
           question: "Kann AppBoard meinen laufenden Eintrag beschädigen?",
         },
         {
@@ -471,7 +471,7 @@ const DE: FaqPageContent = {
         },
         {
           answer:
-            "Laden Sie ein breites Panorama hoch, und AppBoard teilt es in 2 bis 10 aufeinanderfolgende Screenshots für den Panorama-Effekt im Store-Eintrag. Wenn ein Bild die falsche Größe hat, warnt Sie das Zuschneidewerkzeug und bringt es für den App Store auf eine Größe, die Apple für iPhone, iPhone Duo oder iPad akzeptiert.",
+            "Laden Sie ein breites Panorama hoch, und AppBoard teilt es in 2 bis 10 aufeinanderfolgende Screenshots (bei Google Play höchstens 8) für den Panorama-Effekt im Store-Eintrag. Wenn ein Bild die falsche Größe hat, bringt das Zuschneidewerkzeug es für den App Store auf eine Größe, die Apple für iPhone, iPhone Duo oder iPad akzeptiert.",
           question: "Was ist mit Panoramen und Bildern in falscher Größe?",
         },
       ],
@@ -545,7 +545,7 @@ const ES: FaqPageContent = {
         },
         {
           answer:
-            "No. Pega un enlace a la página de tu app en la tienda y AppBoard importa por su cuenta la ficha en cada idioma, las capturas, las valoraciones y las reseñas. Conectar la API de la tienda es opcional: añade la publicación con un clic, la subida de capturas y las respuestas a reseñas desde el panel. Sin ella copias el texto final a la consola y lo marcas como hecho en AppBoard.",
+            "No. Pega un enlace a la página de tu app en la tienda y AppBoard importa por su cuenta la ficha pública, las capturas, las valoraciones y las reseñas: de App Store en cada idioma, de Google Play en un solo idioma. Apple no publica el subtítulo ni el campo de keywords, así que empiezan vacíos. Conectar la API de la tienda es opcional: añade la publicación con un clic, la subida de capturas y las respuestas a reseñas desde el panel. Sin ella copias el texto final a la consola y lo marcas como hecho en AppBoard.",
           question: "¿Necesito acceso a la API de App Store Connect o Google Play?",
         },
         {
@@ -640,7 +640,7 @@ const ES: FaqPageContent = {
         },
         {
           answer:
-            "Sube un panorama ancho y AppBoard lo parte en 2 a 10 capturas consecutivas para el efecto panorámico en la ficha. Si una imagen tiene el tamaño equivocado, la herramienta de recorte te avisa y, para el App Store, la convierte a un tamaño que Apple acepta para iPhone, iPhone Duo o iPad.",
+            "Sube un panorama ancho y AppBoard lo parte en 2 a 10 capturas consecutivas (8 como máximo en Google Play) para el efecto panorámico en la ficha. Si una imagen tiene el tamaño equivocado, la herramienta de recorte la convierte, para el App Store, a un tamaño que Apple acepta para iPhone, iPhone Duo o iPad.",
           question: "¿Y los panoramas y las imágenes con tamaño incorrecto?",
         },
       ],

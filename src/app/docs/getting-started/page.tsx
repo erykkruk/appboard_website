@@ -50,9 +50,11 @@ export default function GettingStartedPage(): JSX.Element {
       <h2>Add your first app</h2>
       <p>
         Paste a link to your app&apos;s App Store or Google Play page. AppBoard
-        imports the listing in every language it ships, the screenshots at full
-        size, the store rating and the reviews - no API credentials, no console.
-        Not published yet? Choose &quot;Something new&quot; and start from a
+        imports the public listing (from the App Store in every language, from
+        Google Play in one), the screenshots at full size, the store rating and
+        the reviews - no API credentials, no console. Apple does not publish the
+        subtitle and the keyword field, so fill those in yourself or connect the
+        store API. Not published yet? Choose &quot;Something new&quot; and start from a
         blank listing.
       </p>
       <p>
@@ -117,8 +119,8 @@ export default function GettingStartedPage(): JSX.Element {
           limits shown live.
         </li>
         <li>
-          <a href="/docs/publishing">Publish your changes</a> - nothing reaches
-          a store until you push it.
+          <a href="/docs/publishing">Publish your changes</a> - text reaches a
+          store only when you push it.
         </li>
         <li>
           <a href="/docs/research">Run research</a> on a competitor to see

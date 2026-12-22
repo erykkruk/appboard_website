@@ -282,7 +282,7 @@ const EN: HomeContent = {
       },
       {
         description:
-          "Batch publish metadata and graphics to both stores, as a draft or straight for review, with a per-item report.",
+          "Batch publish metadata to both stores, as a draft or straight for review, with a per-item report.",
         href: "/docs/publishing",
         title: "Publish from one dashboard",
       },
@@ -319,7 +319,7 @@ const EN: HomeContent = {
       {
         ctaLabel: "Check a listing",
         description:
-          "Paste an App Store or Google Play link: listing score, the keywords you rank for, the competition and up to three next steps. One storefront or all 30, with a report link to share.",
+          "Paste an App Store or Google Play link: listing score, the keywords you rank for, the competition and up to three next steps. One storefront or all 30, with a report link to share. Two check-ups a day.",
         href: `${APP_URL}/aso-check`,
         title: "ASO check-up",
       },
@@ -416,7 +416,7 @@ const EN: HomeContent = {
     steps: [
       {
         description:
-          "Add an app from its App Store or Google Play page. The listing in every language, screenshots, ratings and reviews come in on their own - no API credentials, no console.",
+          "Add an app from its App Store or Google Play page. The public listing (every language from the App Store, one from Google Play), screenshots, ratings and reviews come in on their own - no API credentials, no console.",
         title: "Paste a store link",
       },
       {
@@ -479,11 +479,11 @@ const EN: HomeContent = {
         docsHref: "/docs/publishing",
         docsLabel: "Publishing",
         eyebrow: "Diff before publish",
-        lead: "Before anything reaches a store you see a GitHub-style diff: exactly which fields changed, in which language, old value against what is live right now. Then push to both stores from one dashboard and get a per-item report.",
+        lead: "Before any text reaches a store you see a GitHub-style diff: exactly which fields changed, in which language, old value against what is live right now. Then push to both stores from one dashboard and get a per-item report.",
         points: [
           "Red and green, field by field, language by language",
           "Push as a draft or send straight for review",
-          "Nothing leaves your draft until you press publish",
+          "No text leaves your draft until you press publish",
         ],
         title: "See exactly what changes before it goes live",
         visualAlt: "",
@@ -686,7 +686,7 @@ const PL: HomeContent = {
       },
       {
         description:
-          "Wysyłaj metadane i grafiki do obu sklepów w paczkach, jako wersję roboczą albo od razu do recenzji, z raportem pozycja po pozycji.",
+          "Wysyłaj metadane do obu sklepów w paczkach, jako wersję roboczą albo od razu do recenzji, z raportem pozycja po pozycji.",
         href: "/pl/docs/publishing",
         linkLabel: "Dowiedz się więcej",
         title: "Publikuj z jednego panelu",
@@ -726,7 +726,7 @@ const PL: HomeContent = {
       {
         ctaLabel: "Sprawdź listing",
         description:
-          "Wklej link z App Store albo Google Play: ocena listingu, słowa kluczowe, na które rankujesz, konkurencja i do trzech kolejnych kroków. Jeden rynek albo wszystkie 30, z linkiem do raportu, który możesz wysłać dalej.",
+          "Wklej link z App Store albo Google Play: ocena listingu, słowa kluczowe, na które rankujesz, konkurencja i do trzech kolejnych kroków. Jeden rynek albo wszystkie 30, z linkiem do raportu, który możesz wysłać dalej. Dwa check-upy dziennie.",
         href: `${APP_URL}/aso-check`,
         title: "ASO check-up",
       },
@@ -823,7 +823,7 @@ const PL: HomeContent = {
     steps: [
       {
         description:
-          "Dodaj aplikację z jej strony w App Store albo Google Play. Listing w każdym języku, zrzuty ekranu, oceny i opinie wchodzą same - bez danych API, bez konsoli.",
+          "Dodaj aplikację z jej strony w App Store albo Google Play. Publiczny listing (z App Store w każdym języku, z Google Play w jednym), zrzuty ekranu, oceny i opinie wchodzą same - bez danych API, bez konsoli.",
         title: "Wklej link ze sklepu",
       },
       {
@@ -886,11 +886,11 @@ const PL: HomeContent = {
         docsHref: "/pl/docs/publishing",
         docsLabel: "Publikacja",
         eyebrow: "Diff przed publikacją",
-        lead: "Zanim cokolwiek trafi do sklepu, widzisz diff w stylu GitHuba: dokładnie które pola się zmieniły, w którym języku, stara wartość obok tego, co jest w sklepie teraz. Potem wysyłasz zmiany do obu sklepów z jednego panelu i dostajesz raport pozycja po pozycji.",
+        lead: "Zanim jakikolwiek tekst trafi do sklepu, widzisz diff w stylu GitHuba: dokładnie które pola się zmieniły, w którym języku, stara wartość obok tego, co jest w sklepie teraz. Potem wysyłasz zmiany do obu sklepów z jednego panelu i dostajesz raport pozycja po pozycji.",
         points: [
           "Czerwone i zielone, pole po polu, język po języku",
           "Wyślij jako wersję roboczą albo od razu do recenzji",
-          "Nic nie opuszcza Twojego draftu, dopóki nie klikniesz publikuj",
+          "Żaden tekst nie opuszcza Twojego draftu, dopóki nie klikniesz publikuj",
         ],
         title: "Zobacz dokładnie, co się zmieni, zanim trafi do sklepu",
         visualAlt: "",
@@ -1093,7 +1093,7 @@ const DE: HomeContent = {
       },
       {
         description:
-          "Metadaten und Grafiken im Stapel in beide Stores veröffentlichen, als Entwurf oder direkt zur Prüfung, mit Bericht pro Position.",
+          "Metadaten im Stapel in beide Stores veröffentlichen, als Entwurf oder direkt zur Prüfung, mit Bericht pro Position.",
         href: "/docs/publishing",
         linkLabel: "Mehr erfahren",
         title: "Aus einem Dashboard veröffentlichen",
@@ -1133,7 +1133,7 @@ const DE: HomeContent = {
       {
         ctaLabel: "Eintrag prüfen",
         description:
-          "Link aus App Store oder Google Play einfügen: Bewertung des Eintrags, die Keywords, für die Sie ranken, der Wettbewerb und bis zu drei nächste Schritte. Ein Markt oder alle 30, mit einem Berichtslink zum Teilen.",
+          "Link aus App Store oder Google Play einfügen: Bewertung des Eintrags, die Keywords, für die Sie ranken, der Wettbewerb und bis zu drei nächste Schritte. Ein Markt oder alle 30, mit einem Berichtslink zum Teilen. Zwei Checks pro Tag.",
         href: `${APP_URL}/aso-check`,
         title: "ASO-Check",
       },
@@ -1230,7 +1230,7 @@ const DE: HomeContent = {
     steps: [
       {
         description:
-          "App über ihre App-Store- oder Google-Play-Seite hinzufügen. Der Eintrag in jeder Sprache, Screenshots, Bewertungen und Rezensionen kommen von selbst - ohne API-Zugangsdaten, ohne Konsole.",
+          "App über ihre App-Store- oder Google-Play-Seite hinzufügen. Der öffentliche Eintrag (aus dem App Store in jeder Sprache, aus Google Play in einer), Screenshots, Bewertungen und Rezensionen kommen von selbst - ohne API-Zugangsdaten, ohne Konsole.",
         title: "Store-Link einfügen",
       },
       {
@@ -1293,11 +1293,11 @@ const DE: HomeContent = {
         docsHref: "/docs/publishing",
         docsLabel: "Veröffentlichen",
         eyebrow: "Diff vor dem Veröffentlichen",
-        lead: "Bevor irgendetwas einen Store erreicht, sehen Sie einen Diff im GitHub-Stil: genau welche Felder sich geändert haben, in welcher Sprache, alter Wert gegen das, was gerade live ist. Danach aus einem Dashboard in beide Stores schieben und einen Bericht pro Position bekommen.",
+        lead: "Bevor ein Text einen Store erreicht, sehen Sie einen Diff im GitHub-Stil: genau welche Felder sich geändert haben, in welcher Sprache, alter Wert gegen das, was gerade live ist. Danach aus einem Dashboard in beide Stores schieben und einen Bericht pro Position bekommen.",
         points: [
           "Rot und Grün, Feld für Feld, Sprache für Sprache",
           "Als Entwurf hochschieben oder direkt zur Prüfung senden",
-          "Nichts verlässt Ihren Entwurf, bevor Sie auf Veröffentlichen drücken",
+          "Kein Text verlässt Ihren Entwurf, bevor Sie auf Veröffentlichen drücken",
         ],
         title: "Genau sehen, was sich ändert, bevor es live geht",
         visualAlt: "",
@@ -1500,7 +1500,7 @@ const ES: HomeContent = {
       },
       {
         description:
-          "Publica metadatos y gráficos por lotes en las dos tiendas, como borrador o directo a revisión, con informe por elemento.",
+          "Publica metadatos por lotes en las dos tiendas, como borrador o directo a revisión, con informe por elemento.",
         href: "/docs/publishing",
         linkLabel: "Más información",
         title: "Publica desde un solo panel",
@@ -1540,7 +1540,7 @@ const ES: HomeContent = {
       {
         ctaLabel: "Revisar una ficha",
         description:
-          "Pega un enlace de App Store o Google Play: puntuación de la ficha, las keywords en las que posicionas, la competencia y hasta tres siguientes pasos. Un mercado o los 30, con un enlace al informe para compartir.",
+          "Pega un enlace de App Store o Google Play: puntuación de la ficha, las keywords en las que posicionas, la competencia y hasta tres siguientes pasos. Un mercado o los 30, con un enlace al informe para compartir. Dos check-ups al día.",
         href: `${APP_URL}/aso-check`,
         title: "ASO check-up",
       },
@@ -1637,7 +1637,7 @@ const ES: HomeContent = {
     steps: [
       {
         description:
-          "Añade una app desde su página de App Store o Google Play. La ficha en cada idioma, las capturas, las valoraciones y las reseñas entran solas - sin credenciales de API, sin consola.",
+          "Añade una app desde su página de App Store o Google Play. La ficha pública (de App Store en cada idioma, de Google Play en uno), las capturas, las valoraciones y las reseñas entran solas - sin credenciales de API, sin consola.",
         title: "Pega un enlace de la tienda",
       },
       {
@@ -1700,11 +1700,11 @@ const ES: HomeContent = {
         docsHref: "/docs/publishing",
         docsLabel: "Publicación",
         eyebrow: "Diff antes de publicar",
-        lead: "Antes de que algo llegue a una tienda ves un diff al estilo de GitHub: exactamente qué campos cambiaron, en qué idioma, el valor antiguo frente a lo que hay publicado ahora. Después subes a las dos tiendas desde un panel y recibes un informe por elemento.",
+        lead: "Antes de que un texto llegue a una tienda ves un diff al estilo de GitHub: exactamente qué campos cambiaron, en qué idioma, el valor antiguo frente a lo que hay publicado ahora. Después subes a las dos tiendas desde un panel y recibes un informe por elemento.",
         points: [
           "Rojo y verde, campo por campo, idioma por idioma",
           "Sube como borrador o manda directo a revisión",
-          "Nada sale de tu borrador hasta que pulsas publicar",
+          "Ningún texto sale de tu borrador hasta que pulsas publicar",
         ],
         title: "Ve exactamente qué cambia antes de que salga",
         visualAlt: "",

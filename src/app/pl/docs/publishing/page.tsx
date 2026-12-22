@@ -22,9 +22,11 @@ export default function PublishingPlPage(): JSX.Element {
   return (
     <DocsLayout locale="pl" slug={SLUG}>
       <p>
-        Publikowanie to świadomy krok, który wysyła Twoje drafty do sklepu. Dopóki
-        nie opublikujesz, wszystko, co edytujesz, zostaje lokalnie w AppBoard i
-        nic nie wychodzi automatycznie.
+        Publikowanie to świadomy krok, który wysyła Twoje drafty tekstów do
+        sklepu. Dopóki nie opublikujesz, edytowane teksty zostają lokalnie w
+        AppBoard. Ze screenshotami jest inaczej: wgrany obraz trafia do sklepu od
+        razu, zobacz{" "}
+        <a href="/pl/docs/screenshots">Screenshoty i grafiki</a>.
       </p>
 
       <ScreenshotFrame

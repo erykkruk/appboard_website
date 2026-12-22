@@ -301,8 +301,10 @@ claim about a store or another tool against its own page, on the day you write i
   encrypted vault is optional.
 - The change history holds texts published from the Text & keywords page. Restoring
   an old value creates a draft.
-- Screenshots go to the store when you upload, reorder or delete them. They are not
-  drafts. App previews (video) are not supported.
+- Screenshots are not drafts. App Store: an upload, a copy, a new order and a delete
+  go to the store right away. Google Play: an upload and a copy do; the site sends
+  people to the Play Console to reorder and delete. App previews (video) are not
+  supported.
 - The free screenshot editor keeps everything in the browser. The free ASO check-up
   sends its scores to AppBoard and keeps a report for 365 days. It covers 30
   storefronts.

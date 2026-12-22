@@ -104,7 +104,8 @@ export default function ConnectAppStorePage(): JSX.Element {
         you can <a href="/docs/listings">edit listings</a> per language, manage{" "}
         <a href="/docs/screenshots">screenshots</a>, and{" "}
         <a href="/docs/publishing">push version localizations</a> back to Apple.
-        Nothing is sent to the App Store until you publish it.
+        Text is sent to the App Store only when you publish it. Screenshots go
+        there as soon as you upload them.
       </p>
     </DocsLayout>
   );

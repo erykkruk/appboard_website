@@ -52,8 +52,10 @@ export default function GettingStartedPlPage(): JSX.Element {
       <h2>Dodaj pierwszą aplikację</h2>
       <p>
         Wklej link do strony aplikacji w App Store albo Google Play. AppBoard
-        importuje listing w każdym języku, w którym go wydajesz, zrzuty ekranu w
-        pełnym rozmiarze, ocenę ze sklepu i opinie. Bez danych API, bez konsoli.
+        importuje publiczny listing (z App Store w każdym języku, z Google Play w
+        jednym), zrzuty ekranu w pełnym rozmiarze, ocenę ze sklepu i opinie. Bez
+        danych API, bez konsoli. Apple nie publikuje podtytułu ani pola słów
+        kluczowych, więc uzupełnij je sam albo podłącz API sklepu.
         Aplikacja jeszcze nieopublikowana? Wybierz &quot;Something new&quot; i
         zacznij od pustego listingu.
       </p>
@@ -119,8 +121,8 @@ export default function GettingStartedPlPage(): JSX.Element {
           limitami sklepu pokazywanymi na żywo.
         </li>
         <li>
-          <a href="/pl/docs/publishing">Opublikuj swoje zmiany</a>, bo nic nie
-          trafia do sklepu, dopóki sam tego nie wyślesz.
+          <a href="/pl/docs/publishing">Opublikuj swoje zmiany</a>, bo teksty
+          trafiają do sklepu dopiero wtedy, gdy sam je wyślesz.
         </li>
         <li>
           <a href="/pl/docs/research">Uruchom research</a> na konkurencie, żeby

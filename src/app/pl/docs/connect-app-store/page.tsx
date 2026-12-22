@@ -104,7 +104,8 @@ export default function ConnectAppStorePlPage(): JSX.Element {
         poszczególnych językach, zarządzać{" "}
         <a href="/pl/docs/screenshots">screenshotami</a> i{" "}
         <a href="/pl/docs/publishing">wysyłać lokalizacje wersji</a> z powrotem do
-        Apple. Do App Store nic nie trafia, dopóki tego nie opublikujesz.
+        Apple. Teksty trafiają do App Store dopiero po publikacji, a screenshoty
+        od razu po wgraniu.
       </p>
     </DocsLayout>
   );

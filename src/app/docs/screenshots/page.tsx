@@ -104,8 +104,10 @@ export default function ScreenshotsPage(): JSX.Element {
       <p>
         For the panoramic listing effect, upload one wide image and AppBoard
         slices it vertically into 2-10 equal parts, uploading each part as a
-        consecutive screenshot. Frame the crop and zoom first, pick the number
-        of parts, and the split preview shows exactly where the cuts land.
+        consecutive screenshot. Google Play takes at most 8 screenshots per
+        device type, so use no more than 8 parts there. Frame the crop and zoom
+        first, pick the number of parts, and the split preview shows exactly
+        where the cuts land.
       </p>
 
       <ScreenshotFrame
@@ -115,11 +117,16 @@ export default function ScreenshotsPage(): JSX.Element {
 
       <h2>Pixel-perfect crop</h2>
       <p>
-        The crop tool opens for the images you upload, locked to the target
-        device&apos;s aspect ratio in portrait or landscape, and warns you when
-        an image doesn&apos;t match the slot. Zoom and position, and for the App
-        Store the upload lands at one of the exact sizes Apple accepts for that
-        device: iPhone (6.5-inch), both displays of iPhone Duo, or iPad.
+        The crop tool opens for the images you upload. For the App Store it is
+        locked to the target device&apos;s aspect ratio in portrait or landscape.
+        Zoom and position, and the upload lands at one of the exact sizes Apple
+        accepts for that device: iPhone (6.5-inch), both displays of iPhone Duo,
+        or iPad.
+      </p>
+      <p>
+        The crop presets follow App Store sizes. Send Google Play graphics with
+        &quot;Export and upload&quot; in the editor, or upload the finished files
+        in the Play Console.
       </p>
 
       <ScreenshotFrame
@@ -143,10 +150,11 @@ export default function ScreenshotsPage(): JSX.Element {
 
       <h2>Publishing screenshots</h2>
       <p>
-        Screenshots are not drafts. An upload, a new order, a copy or a delete
-        goes to the store right away: on the App Store into the version you are
-        editing, on Google Play into your store listing. Text works differently
-        and waits as a draft until you{" "}
+        Screenshots are not drafts. On the App Store, an upload, a new order, a
+        copy or a delete goes right away into the version you are editing. On
+        Google Play, an upload or a copy goes right away into your store listing.
+        Reorder and delete Google Play screenshots in the Play Console. Text
+        works differently and waits as a draft until you{" "}
         <a href="/docs/publishing">publish it</a>.
       </p>
     </DocsLayout>

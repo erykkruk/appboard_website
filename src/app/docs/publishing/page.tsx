@@ -21,9 +21,10 @@ export default function PublishingPage(): JSX.Element {
   return (
     <DocsLayout slug={SLUG}>
       <p>
-        Publishing is the deliberate step that pushes your drafts to the store.
-        Until you publish, everything you edit stays local to AppBoard - nothing
-        is sent automatically.
+        Publishing is the deliberate step that pushes your text drafts to the
+        store. Until you publish, every text you edit stays local to AppBoard.
+        Screenshots are different: an upload goes to the store right away, see{" "}
+        <a href="/docs/screenshots">Screenshots &amp; graphics</a>.
       </p>
 
       <ScreenshotFrame

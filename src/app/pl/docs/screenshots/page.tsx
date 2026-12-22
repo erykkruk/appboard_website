@@ -105,7 +105,8 @@ export default function ScreenshotsPlPage(): JSX.Element {
       <p>
         Aby uzyskać panoramiczny efekt na listingu, wgraj jeden szeroki obraz, a
         AppBoard potnie go pionowo na 2-10 równych części i wgra każdą z nich jako
-        kolejny screenshot. Najpierw kadrujesz i przybliżasz, potem wybierasz
+        kolejny screenshot. Google Play przyjmuje najwyżej 8 screenshotów na typ
+        urządzenia, więc tam wybierz nie więcej niż 8 części. Najpierw kadrujesz i przybliżasz, potem wybierasz
         liczbę części, a podgląd podziału pokazuje dokładnie, gdzie wypadną cięcia.
       </p>
 
@@ -116,12 +117,16 @@ export default function ScreenshotsPlPage(): JSX.Element {
 
       <h2>Kadrowanie co do piksela</h2>
       <p>
-        Narzędzie do kadrowania otwiera się dla wgrywanych obrazów, zablokowane na
-        proporcjach docelowego urządzenia w orientacji pionowej albo poziomej, i
-        ostrzega, gdy obraz nie pasuje do slotu. Przybliżasz i pozycjonujesz, a w
-        App Store obraz trafia w jeden z dokładnych rozmiarów, które Apple
-        akceptuje dla danego urządzenia: iPhone (6,5 cala), oba ekrany iPhone Duo
-        albo iPad.
+        Narzędzie do kadrowania otwiera się dla wgrywanych obrazów. Dla App Store
+        jest zablokowane na proporcjach docelowego urządzenia w orientacji
+        pionowej albo poziomej. Przybliżasz i pozycjonujesz, a obraz trafia w
+        jeden z dokładnych rozmiarów, które Apple akceptuje dla danego
+        urządzenia: iPhone (6,5 cala), oba ekrany iPhone Duo albo iPad.
+      </p>
+      <p>
+        Presety kadrowania trzymają się rozmiarów App Store. Grafiki do Google
+        Play wysyłaj przyciskiem &quot;Export and upload&quot; w edytorze albo
+        wgraj gotowe pliki w Play Console.
       </p>
 
       <ScreenshotFrame
@@ -140,9 +145,11 @@ export default function ScreenshotsPlPage(): JSX.Element {
 
       <h2>Publikowanie screenshotów</h2>
       <p>
-        Screenshoty nie są draftami. Wgranie, zmiana kolejności, kopiowanie i
-        usunięcie trafiają do sklepu od razu: w App Store do wersji, którą
-        edytujesz, w Google Play do Twojego listingu. Teksty działają inaczej i
+        Screenshoty nie są draftami. W App Store wgranie, zmiana kolejności,
+        kopiowanie i usunięcie trafiają od razu do wersji, którą edytujesz. W
+        Google Play od razu do Twojego listingu trafia wgranie i kopiowanie.
+        Kolejność i usuwanie screenshotów z Google Play załatwisz w Play Console.
+        Teksty działają inaczej i
         czekają jako draft, dopóki ich nie{" "}
         <a href="/pl/docs/publishing">opublikujesz</a>.
       </p>
