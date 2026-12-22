@@ -430,8 +430,9 @@ export default function Page(): JSX.Element {
         Luego testea en vez de creerte las medias de arriba. Product Page
         Optimization en App Store y los experimentos de ficha en Google Play son
         gratis. Vídeo contra no vídeo, y por separado fotogramas de portada entre
-        sí. Dos semanas por test, una variable, y anota cómo era la ficha cuando
-        los números se movieron. Esa última parte es la que se rompe en silencio.{" "}
+        sí. Deja correr cada test hasta que la consola muestre un resultado,
+        cambia una sola variable y anota cómo era la ficha cuando los números se
+        movieron. Esa última parte es la que se rompe en silencio.{" "}
         <Link href="/es/pricing">AppBoard</Link> guarda ese registro para los
         textos que publicas desde él, por idioma y por tienda. Los vídeos y las
         capturas tienes que apuntarlos tú. La configuración de las dos

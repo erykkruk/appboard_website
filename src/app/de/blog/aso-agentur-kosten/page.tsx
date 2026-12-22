@@ -28,7 +28,7 @@ export const metadata: Metadata = buildPageMetadata({
 const FAQ: FaqEntry[] = [
   {
     answer:
-      "Die veröffentlichten Preise deutscher Anbieter liegen zwischen 500 und 2.500 EUR pro Monat. Die App Agentur nennt Pakete ab 500 EUR, 1.200 EUR und 2.500 EUR monatlich. BlueBranch nennt 900 EUR für ASO-Wachstum und 1.800 EUR für ASO-Skalierung. App Marketing Hub nennt 900 EUR für ASO Starter und 1.800 EUR für ASO Plus, jeweils netto. Alle Angaben stammen von den Anbieterseiten.",
+      "Die veröffentlichten Preise deutscher Anbieter liegen zwischen 500 und 2.500 EUR pro Monat. Die App Agentur nennt Pakete ab 500 EUR, 1.200 EUR und 2.500 EUR monatlich. Bei BlueBranch kostet ASO-Wachstum ab 900 EUR und ASO-Skalierung ab 1.800 EUR. App Marketing Hub nennt 900 EUR für ASO Starter und 1.800 EUR für ASO Plus, jeweils netto. Alle Angaben stammen von den Anbieterseiten.",
     question: "Was kostet eine ASO Agentur pro Monat?",
   },
   {
@@ -110,12 +110,12 @@ export default function Page(): JSX.Element {
           <tr>
             <td>BlueBranch GmbH</td>
             <td>ASO-Wachstum</td>
-            <td>900 EUR pro Monat</td>
+            <td>ab 900 EUR pro Monat</td>
           </tr>
           <tr>
             <td>BlueBranch GmbH</td>
             <td>ASO-Skalierung</td>
-            <td>1.800 EUR pro Monat</td>
+            <td>ab 1.800 EUR pro Monat</td>
           </tr>
           <tr>
             <td>BlueBranch GmbH</td>
@@ -155,17 +155,18 @@ export default function Page(): JSX.Element {
         </tbody>
       </table>
       <p>
-        Zwei Dinge fallen auf. Erstens verlangen BlueBranch und App Marketing Hub
-        dieselben 900 EUR und 1.800 EUR pro Monat. Ein Marktpreis lässt sich
+        Zwei Dinge fallen auf. Erstens nennen BlueBranch und App Marketing Hub
+        dieselben 900 EUR und 1.800 EUR pro Monat, BlueBranch jeweils als
+        Startpreis. Ein Marktpreis lässt sich
         daraus nicht ableiten, denn App Marketing Hub ist eine Marke der
         BlueBranch GmbH. Zweitens machen Setup-Gebühr und
         Mindestlaufzeit den Unterschied:{" "}
         <strong>
-          Ein Sechsmonatsvertrag über ASO-Wachstum bei BlueBranch bindet 6.390
-          EUR
+          Ein Sechsmonatsvertrag über ASO-Wachstum bei BlueBranch bindet mindestens
+          6.390 EUR
         </strong>
         , nämlich 5.400 EUR Honorar plus 990 EUR Setup. Bei ASO-Skalierung sind es
-        11.790 EUR. App Marketing Hub nennt auf der Preisseite keine Setup-Gebühr
+        mindestens 11.790 EUR. App Marketing Hub nennt auf der Preisseite keine Setup-Gebühr
         und weist die Preise netto aus. Wer vergleicht, vergleicht deshalb nicht den
         Monatspreis, sondern die Summe über die Mindestlaufzeit.
       </p>

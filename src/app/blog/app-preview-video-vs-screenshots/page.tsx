@@ -429,9 +429,9 @@ export default function Page(): JSX.Element {
         Then test it rather than trusting the averages above. Product Page
         Optimization on the App Store and store listing experiments on Google
         Play are free. Run video against no video, and poster frames against each
-        other separately, because those are two different experiments. Give each
-        two weeks, change one variable, and record what the listing looked like
-        when the numbers moved. That last part is what quietly breaks.{" "}
+        other separately, because those are two different experiments. Let each
+        run until the console shows a result, change one variable, and record what
+        the listing looked like when the numbers moved. That last part is what quietly breaks.{" "}
         <Link href="/pricing">AppBoard</Link> keeps such a record for the texts
         you publish from it, per language and store. For videos and screenshots
         you have to write it down yourself.

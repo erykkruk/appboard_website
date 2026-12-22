@@ -430,8 +430,8 @@ export default function Page(): JSX.Element {
         Testen Sie dann, statt den Durchschnitten oben zu glauben. Product Page
         Optimization im App Store und Store-Eintrag-Experimente bei Google Play
         sind kostenlos. Video gegen kein Video, und getrennt davon Standbilder
-        gegeneinander. Zwei Wochen pro Test, eine Variable, und notieren, wie der
-        Eintrag aussah, als sich die Zahlen bewegten. Genau das bricht still weg.{" "}
+        gegeneinander. Jeden Test laufen lassen, bis die Konsole ein Ergebnis
+        zeigt, nur eine Variable ändern und notieren, wie der Eintrag aussah, als sich die Zahlen bewegten. Genau das bricht still weg.{" "}
         <Link href="/de/pricing">AppBoard</Link> hält das für die Texte fest, die
         Sie daraus veröffentlichen, pro Sprache und pro Store. Videos und
         Screenshots müssen Sie selbst notieren. Die Einrichtung

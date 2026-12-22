@@ -434,8 +434,8 @@ export default function Page(): JSX.Element {
         Potem testuj zamiast wierzyć w powyższe średnie. Product Page
         Optimization w App Store i eksperymenty karty produktu w Google Play są
         darmowe. Puść wideo przeciwko brakowi wideo, a osobno klatki poster
-        przeciwko sobie. Daj każdemu testowi dwa tygodnie, zmieniaj jedną rzecz
-        naraz i zapisuj, jak wyglądał listing, kiedy liczby drgnęły. Ta ostatnia
+        przeciwko sobie. Nie przerywaj testu, dopóki konsola nie pokaże wyniku,
+        zmieniaj jedną rzecz naraz i zapisuj, jak wyglądał listing, kiedy liczby drgnęły. Ta ostatnia
         część po cichu się sypie. <Link href="/pl/pricing">AppBoard</Link>{" "}
         trzyma taki zapis dla tekstów, które z niego publikujesz, per język i per
         sklep. Wideo i zrzuty musisz zapisywać samodzielnie. Konfigurację obu konsol opisaliśmy
