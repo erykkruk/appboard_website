@@ -138,8 +138,8 @@ export default function Page(): JSX.Element {
         App Store, bo powstała wcześniej. Numer jest darmowy, wydaje go Dun and
         Bradstreet, a na jego otrzymanie trzeba zarezerwować kilka dni roboczych.
         Jeśli planujesz aplikację fintechową albo zdrowotną, konto osobiste
-        odpada od razu i warto uruchomić procedurę D-U-N-S zanim zaczniesz pisać
-        kod.
+        odpada od razu i warto uruchomić procedurę D-U-N-S, zanim zaczniesz
+        pisać kod.
       </p>
 
       <h2>Opłata i weryfikacja tożsamości</h2>
@@ -296,8 +296,9 @@ export default function Page(): JSX.Element {
           <tr>
             <td>Zrzuty ekranu, telefon</td>
             <td>
-              Każdy bok 320 do 3840 px, dłuższy bok maks. 2,3x krótszy (w polskiej
-              wersji strony Google wciąż 2x), bez alfy
+              Każdy bok 320 do 3840 px, dłuższy bok maks. 2,3 długości
+              krótszego (w polskiej wersji strony Google wciąż 2), bez kanału
+              alfa
             </td>
             <td>Min. 2 z różnych typów urządzeń, maks. 8 na typ</td>
           </tr>
@@ -337,8 +338,12 @@ export default function Page(): JSX.Element {
         monetyzacji.
       </p>
       <p>
-        Google Play obsługuje ponad 100 języków w tłumaczeniach karty produktu.
-        Warto podać tę liczbę ostrożnie, bo Google publikuje listę bez sumy, a
+        Google Play obsługuje{" "}
+        <a href="https://support.google.com/googleplay/android-developer/answer/9844778?hl=pl">
+          86 języków
+        </a>{" "}
+        w tłumaczeniach karty produktu, licząc warianty regionalne. Policzyliśmy
+        je na liście Google 22 grudnia 2026 roku, bo Google nie podaje sumy, a
         różne tabele w dokumentacji zawierają różne zestawy: osobno języki
         tłumaczeń karty, a osobno języki interfejsu konsoli. Polskie strony
         cytują zwykle tę drugą, mniejszą tabelę i podają liczby w rodzaju 51,
@@ -380,7 +385,7 @@ export default function Page(): JSX.Element {
         </li>
         <li>
           <strong>Zrzuty ekranu o zbyt wydłużonych proporcjach.</strong>{" "}
-          Bardzo wąski panoramiczny kadr przekracza limit 2,3x.
+          Bardzo wąski panoramiczny kadr przekracza limit 2,3 do 1.
         </li>
       </ol>
 
@@ -419,7 +424,7 @@ export default function Page(): JSX.Element {
         . A jeśli chcesz prowadzić obie karty produktu w jednym miejscu, z
         historią zmian i podglądem różnic między wersją roboczą a opublikowaną,
         do tego właśnie robimy{" "}
-        <Link href="/pricing">AppBoard, darmowy w wersji beta</Link>.
+        <Link href="/pl/pricing">AppBoard, darmowy w wersji beta</Link>.
       </p>
 
       <h2>Najczęściej zadawane pytania</h2>
@@ -431,9 +436,10 @@ export default function Page(): JSX.Element {
       ))}
 
       <p>
-        Wszystkie liczby w tym tekście pochodzą z polskiej dokumentacji Google
-        Play i zostały sprawdzone w sierpniu 2026 roku, a proporcje zrzutów
-        ekranu ponownie 22 grudnia 2026 roku. Google zmienia zasady
+        Liczby w tym tekście pochodzą z polskiej dokumentacji Google Play i
+        zostały sprawdzone w sierpniu 2026 roku. Wyjątkiem są proporcje zrzutów
+        ekranu, które podajemy za angielską wersją strony, i liczba języków: oba
+        punkty sprawdziliśmy 22 grudnia 2026 roku. Google zmienia zasady
         rejestracji i testów częściej niż raz do roku, więc przy publikacji
         znacznie później niż ta data warto zweryfikować wymóg testerów i terminy
         weryfikacji tożsamości.

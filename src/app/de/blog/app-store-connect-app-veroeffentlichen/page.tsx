@@ -222,6 +222,14 @@ export default function Page(): JSX.Element {
         </li>
       </ul>
       <p>
+        Die 100 Bytes stehen in der Referenz zu App Store Connect.{" "}
+        <a href="https://developer.apple.com/app-store/search/">
+          Apples Seite zur App-Store-Suche
+        </a>{" "}
+        nennt dagegen 100 Zeichen. Mit höchstens 100 Bytes halten Sie beide
+        Angaben ein.
+      </p>
+      <p>
         Ein deutscher Keyword-Satz schöpft das Feld also messbar schneller aus als
         ein englischer, während der Zeichenzähler im Editor beide gleich lang
         anzeigt. Zwei praktische Regeln folgen daraus: Wörter mit Umlauten nur

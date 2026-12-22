@@ -325,8 +325,8 @@ export default function Page(): JSX.Element {
           the product, stated openly.
         </li>
         <li>
-          <strong>Results promised in days.</strong> Metadata takes weeks to
-          index. Anything faster is traffic, not optimization.
+          <strong>Results promised in days.</strong> Rankings usually take two
+          to four weeks to move once new metadata is indexed. Anything faster is traffic, not optimization.
         </li>
         <li>
           <strong>Vagueness about where installs come from.</strong> Ask directly

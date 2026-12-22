@@ -218,11 +218,17 @@ export default function Page(): JSX.Element {
         average far more reliably than begging for stars on a splash screen.
       </p>
       <p>
-        And do not fake it. Buying reviews breaks the rules of both stores, and{" "}
+        And do not fake it. Both stores ban bought reviews and rewards for
+        ratings.{" "}
+        <a href="https://developer.apple.com/app-store/review/guidelines/#business">
+          Apple&apos;s guidelines
+        </a>{" "}
+        name paid, incentivized, filtered and fake feedback, and breaking them can
+        cost you your developer account.{" "}
         <a href="https://support.google.com/googleplay/android-developer/answer/9898684?hl=en">
-          Google also bans rewards for ratings
-        </a>
-        . The honest version - prompt at good moments,
+          Google&apos;s policy
+        </a>{" "}
+        rules out incentives for ratings and reviews. The honest version - prompt at good moments,
         reply to everyone, fix what reviews reveal - is slower but it is the only
         one that survives.
       </p>

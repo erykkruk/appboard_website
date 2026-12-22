@@ -43,7 +43,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Google publishes a range, not fixed phone sizes. Each side must be between 320 and 3840 pixels, and the longer side can be at most 2.3 times the shorter side. For a place in its larger recommendation formats Google asks for at least 1080 by 1920 in portrait or 1920 by 1080 in landscape.",
+      "Google publishes a range, not fixed phone sizes. Each side must be between 320 and 3840 pixels, and the longer side can be at most 2.3 times the shorter side. For a place in its larger recommendation formats Google asks for 9:16 with at least 1080 by 1920 or 16:9 with at least 1920 by 1080.",
     question: "What size are Google Play screenshots?",
   },
   {
@@ -59,13 +59,13 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Yes, if you pick the size with care. A JPEG of 1320 by 2868 pixels is on Apple's list and also inside Google's range, because it is 2.17 times as tall as it is wide. Google Play also needs a feature graphic of 1024 by 500 pixels, which the App Store does not have.",
+      "Only with care. A JPEG of 1320 by 2868 pixels is on Apple's list and inside the 2.3:1 limit on Google's English page. But it is taller than 2:1 and not 9:16, so it does not meet what Google asks for in its larger recommendation formats. A separate export at 1080 by 1920 is the safer choice. Google Play also needs a feature graphic of 1024 by 500 pixels, which the App Store does not ask for.",
     question:
       "Can I use the same screenshots for the App Store and Google Play?",
   },
   {
     answer:
-      "On Google Play, yes: the store listing is separate from your releases. On the App Store, screenshots belong to a version, and Apple lets you upload them only while that version is editable, for example in the status Prepare for Submission. For a live app that means creating a new version. Custom product pages are different: you can submit them independently of an app update.",
+      "On Google Play, yes: the store listing is separate from your releases. On the App Store, only in part. You can upload screenshots to the Asset Library at any time, but to put them on your default product page you normally need an editable version, for example in the status Prepare for Submission. The exception is a product page optimization test: its screenshots are reviewed without a new version, and you can apply a treatment to your live page. Custom product pages can also be submitted independently of an app update.",
     question: "Can I update screenshots without releasing a new app version?",
   },
 ];
@@ -105,8 +105,12 @@ export default function Page(): JSX.Element {
           <strong>No alpha channel and no transparency</strong>
         </li>
         <li>
-          Exactly one of the listed pixel sizes. Every size below also works in
-          landscape, with the two numbers swapped.
+          Exactly one of the listed pixel sizes. iPhone and iPad sizes also work
+          in landscape with the two numbers swapped, except the sizes without
+          status bar: in landscape those are 1136 &times; 600 (4-inch), 960
+          &times; 600 (3.5-inch), 2048 &times; 1496 and 1024 &times; 748
+          (9.7-inch iPad). Use the Mac, Apple TV, Vision Pro and Apple Watch
+          sizes exactly as listed.
         </li>
       </ul>
 
@@ -420,8 +424,8 @@ export default function Page(): JSX.Element {
       <p>
         The minimum is not what Google recommends. To be eligible for the larger
         formats in which Google Play recommends apps, you need at least four
-        screenshots of 1080 &times; 1920 or 1920 &times; 1080 pixels or more. For
-        games it is three.
+        screenshots in 9:16 or 16:9, with at least 1080 &times; 1920 or 1920
+        &times; 1080 pixels. For games it is three.
       </p>
 
       <h2>Side by side</h2>
@@ -442,7 +446,10 @@ export default function Page(): JSX.Element {
           <tr>
             <td>Screenshot count</td>
             <td>1 to 10 per device size and language</td>
-            <td>2 minimum, 8 maximum per device type</td>
+            <td>
+              At least 2 to publish, up to 8 per device type. Tablets need at
+              least 4, foldables at least 3
+            </td>
           </tr>
           <tr>
             <td>Transparency</td>

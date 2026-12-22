@@ -220,7 +220,11 @@ export default function Page(): JSX.Element {
         conjunto de keywords en español{" "}
         <strong>llena el campo antes que el mismo conjunto en inglés</strong>, y
         el contador de caracteres de tu editor de texto te miente sobre cuánto
-        espacio te queda.
+        espacio te queda.{" "}
+        <a href="https://developer.apple.com/app-store/search/">
+          La página de Apple sobre la búsqueda
+        </a>{" "}
+        habla de 100 caracteres. Con 100 bytes como máximo cumples las dos.
       </p>
       <p>
         Tres consecuencias prácticas. Primera: no separes las keywords con
@@ -456,9 +460,9 @@ export default function Page(): JSX.Element {
       </p>
       <p>
         Nosotros hacemos{" "}
-        <Link href="/pricing">AppBoard, gratis en beta</Link>: App Store y Google
-        Play en un panel, metadatos por idioma con contador de bytes de verdad
-        para el campo de keywords, historial de cambios con diferencias y
+        <Link href="/es/pricing">AppBoard, gratis en beta</Link>: App Store y Google
+        Play en un panel, metadatos por idioma con contador de caracteres (no
+        de bytes) en cada campo, historial de cambios con diferencias y
         reversión, y exportación de capturas en las medidas exactas.
       </p>
 

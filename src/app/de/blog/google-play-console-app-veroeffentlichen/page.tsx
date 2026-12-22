@@ -6,7 +6,7 @@ import { JsonLd } from "@/components/ui";
 import { BLOG_ARTICLES_DE } from "@/lib/blog";
 import { buildAlternates } from "@/lib/i18n/routes";
 import { buildFaqSchema } from "@/lib/schema";
-import { buildPageMetadata } from "@/lib/seo";
+import { APP_URL, buildPageMetadata } from "@/lib/seo";
 
 import type { FaqEntry } from "@/lib/schema";
 import type { Metadata } from "next";
@@ -240,7 +240,7 @@ export default function Page(): JSX.Element {
           <tr>
             <td>Vollständige Beschreibung</td>
             <td>4000 Zeichen</td>
-            <td>Einzige Quelle für Keywords, es gibt kein Keyword-Feld</td>
+            <td>Wird indexiert, ein eigenes Keyword-Feld gibt es nicht</td>
           </tr>
         </tbody>
       </table>
@@ -283,6 +283,12 @@ export default function Page(): JSX.Element {
             </td>
           </tr>
           <tr>
+            <td>Screenshots, Format</td>
+            <td>
+              JPEG oder 24-Bit-PNG <strong>ohne</strong> Alphakanal
+            </td>
+          </tr>
+          <tr>
             <td>Screenshots, Kantenlänge</td>
             <td>320 bis 3840 Pixel je Seite</td>
           </tr>
@@ -296,17 +302,17 @@ export default function Page(): JSX.Element {
           <tr>
             <td>Screenshots, Anzahl</td>
             <td>
-              Mindestens 2 je Gerätetyp, höchstens 8 je Gerätetyp, große
-              Bildschirme mindestens 4
+              Mindestens 2 insgesamt, höchstens 8 je Gerätetyp, Tablets
+              mindestens 4
             </td>
           </tr>
         </tbody>
       </table>
       <p>
         Zwei Fallen stecken in dieser Tabelle. Erstens der Alphakanal: Das Icon
-        braucht ihn, die Feature-Grafik darf ihn nicht haben. Ein Export mit
-        einheitlichen Einstellungen für beide Assets scheitert deshalb
-        zuverlässig an einem von beiden. Zweitens die Tablets:{" "}
+        braucht ihn, Feature-Grafik und Screenshots dürfen ihn nicht haben. Ein
+        Export mit einheitlichen Einstellungen für alle Assets scheitert deshalb
+        zuverlässig. Zweitens die Tablets:{" "}
         <strong>
           Google veröffentlicht keine separaten Pixelziele für 7-Zoll- und
           10-Zoll-Tablets.
@@ -318,9 +324,10 @@ export default function Page(): JSX.Element {
       <p>
         Wer die Assets für beide Stores in den korrekten Maßen exportieren will,
         ohne pro Gerät eine eigene Datei zu pflegen: Der{" "}
-        <Link href="/pricing">Screenshot-Editor von AppBoard</Link> ist in der
-        Beta kostenlos und exportiert direkt in den vom jeweiligen Store
-        akzeptierten Größen.
+        <a href={`${APP_URL}/editor`}>Screenshot-Editor von AppBoard</a> ist
+        kostenlos und exportiert in Größen, die der jeweilige Store akzeptiert.
+        Die heruntergeladene PNG-Datei hat einen Alphakanal. Entfernen Sie ihn,
+        bevor Sie die Datei selbst hochladen.
       </p>
 
       <h2>DSA-Händlerstatus: der größte blinde Fleck</h2>

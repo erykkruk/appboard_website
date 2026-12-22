@@ -36,10 +36,16 @@ export default function Page(): JSX.Element {
 
       <h2>The first line does the work</h2>
       <p>
-        Both stores collapse the description and show only the first line or two
-        before a &quot;more&quot; tap. Assume most people read only that. So
-        your opening sentence has to state, plainly, what the app does and who it
-        is for - not set a mood. Apple says the same on{" "}
+        The App Store collapses the description and shows only its beginning
+        before a &quot;more&quot; tap. Google Play shows a separate field first,
+        the{" "}
+        <a href="https://support.google.com/googleplay/android-developer/answer/9866151?hl=en">
+          short description
+        </a>{" "}
+        of up to 80 characters, and people tap it to open the full text. Assume
+        most people read only that. So your first sentence on the App Store and
+        your short description on Google Play have to state, plainly, what the
+        app does and who it is for - not set a mood. Apple says the same on{" "}
         <a href="https://developer.apple.com/app-store/product-page/">
           its product page guide
         </a>

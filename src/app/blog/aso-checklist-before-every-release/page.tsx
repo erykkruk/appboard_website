@@ -161,8 +161,9 @@ export default function Page(): JSX.Element {
           .
         </li>
         <li>
-          <strong>Google Play:</strong> 2 to 8 screenshots per device type. Phone
-          screenshots need 320 to 3840px per side, but{" "}
+          <strong>Google Play:</strong> 2 to 8 phone screenshots. If you
+          add tablet screenshots, upload at least 4, for foldables at least 3.
+          Phone screenshots need 320 to 3840px per side, but{" "}
           <a href="https://support.google.com/googleplay/android-developer/answer/9866151?hl=en">
             Google asks for at least 1080px
           </a>{" "}

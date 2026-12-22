@@ -95,10 +95,14 @@ export default function Page(): JSX.Element {
         needs its own set. Google Play&apos;s{" "}
         <a href="https://support.google.com/googleplay/android-developer/answer/9866151?hl=en">
           feature graphic is mandatory
-        </a>{" "}
-        and has no App Store equivalent, so it is easy to forget. Google also
-        shows it in app recommendations and ads, and as the cover of your preview
-        video. All other devices are in our{" "}
+        </a>
+        , so do not forget it. Google also shows it in app recommendations and
+        ads, and as the cover of your preview video. The App Store has no
+        required counterpart. The closest match is the{" "}
+        <a href="https://developer.apple.com/help/app-store-connect/reference/app-information/creative-assets-specifications">
+          optional product page header
+        </a>
+        , shown on iOS 27 and iPadOS 27 or later. All other devices are in our{" "}
         <Link href="/blog/app-store-screenshot-sizes">
           list of screenshot sizes for both stores
         </Link>
@@ -112,11 +116,15 @@ export default function Page(): JSX.Element {
 
       <h2>The first two frames are the ad</h2>
       <p>
-        Assume the majority of viewers see only your first two screenshots - the
-        ones visible without scrolling in the search results and at the top of
-        your page. Everything after frame two is for the minority who are already
-        interested. So your two strongest ideas go first, not your onboarding
-        flow and not your settings screen.
+        Assume the majority of viewers see only your first screenshots. In App
+        Store search{" "}
+        <a href="https://developer.apple.com/app-store/asset-best-practices/">
+          up to three are visible
+        </a>
+        , depending on their orientation, and many people never look further.
+        Everything after that is for the minority who are already interested. So
+        your two strongest ideas go first, not your onboarding flow and not your
+        settings screen, and frame three has to hold up in search too.
       </p>
       <p>
         Frame one should answer &quot;what is this and why should I care?&quot;
@@ -171,11 +179,14 @@ export default function Page(): JSX.Element {
           <strong>Depth</strong> - a feature that shows the app is serious.
         </li>
         <li>
-          <strong>Proof or trust</strong> - social proof, privacy, an
-          integration people recognize.
+          <strong>Proof or trust</strong> - privacy, an integration people
+          recognize, a feature a skeptic can check.
         </li>
         <li>
-          <strong>The ask</strong> - a clean final frame that invites the tap.
+          <strong>The close</strong>{" "}
+          - one more real feature or a short summary
+          of the benefit. Do not spend a frame on &quot;Download now&quot;: Apple
+          and Google both advise against calls to action in screenshots.
         </li>
       </ol>
       <p>
@@ -191,7 +202,9 @@ export default function Page(): JSX.Element {
         like the app, install-to-retention suffers because expectations were set
         wrong - and both stores can reject screenshots that misrepresent the
         product. Frame the real UI attractively: a device bezel, a clean
-        background, a caption. Do not fake a UI that does not exist.
+        background, a caption. Do not fake a UI that does not exist. Google
+        advises against device frames and user testimonials in Play screenshots,
+        so use plain UI with a short caption there.
       </p>
 
       <h2>Localize the images, not just the store text</h2>
@@ -205,8 +218,10 @@ export default function Page(): JSX.Element {
           shows them per language and device
         </Link>{" "}
         next to the sizes the store expects, and the free{" "}
-        <a href={`${APP_URL}/editor`}>screenshot editor</a> exports the
-        exact sizes.
+        <a href={`${APP_URL}/editor`}>screenshot editor</a> exports at
+        accepted iPhone, iPhone Duo and iPad sizes. Its PNG has an alpha channel,
+        which both stores refuse, so remove it before you upload the file
+        yourself.
       </p>
 
       <h2>Do not forget the preview video</h2>

@@ -150,8 +150,11 @@ export default function Page(): JSX.Element {
           </tr>
           <tr>
             <td>Region targeting beyond language</td>
-            <td>Custom Product Pages</td>
-            <td>Custom Store Listings</td>
+            <td>
+              None. Custom product pages open by link, search keyword or ad, not
+              by country
+            </td>
+            <td>Custom store listings, per country or region</td>
           </tr>
         </tbody>
       </table>

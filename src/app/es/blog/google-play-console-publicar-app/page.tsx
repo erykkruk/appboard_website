@@ -302,13 +302,17 @@ export default function Page(): JSX.Element {
           <tr>
             <td>Capturas de pantalla</td>
             <td>
-              Entre 320 y 3840 px, con el lado largo de 2,3 veces el lado corto
-              como máximo (el doble, según la página de Google en español)
+              JPEG o PNG de 24 bits <strong>sin</strong> canal alfa, entre 320 y
+              3840 px, con el lado largo de 2,3 veces el lado corto como máximo
+              (el doble, según la página de Google en español)
             </td>
           </tr>
           <tr>
             <td>Cantidad de capturas</td>
-            <td>Mínimo 2 por tipo de dispositivo, máximo 8 por tipo</td>
+            <td>
+              Mínimo 2 en total, máximo 8 por tipo de dispositivo, tablets mínimo
+              4
+            </td>
           </tr>
           <tr>
             <td>Pantallas grandes</td>
@@ -318,8 +322,10 @@ export default function Page(): JSX.Element {
       </table>
       <p>
         Dos detalles que provocan rechazos evitables. El primero:{" "}
-        <strong>el icono lleva canal alfa y el gráfico de funciones no</strong>.
-        Exportar los dos con el mismo ajuste falla siempre en uno de ellos. El
+        <strong>
+          el icono lleva canal alfa; el gráfico de funciones y las capturas, no
+        </strong>
+        . Exportar todo con el mismo ajuste falla siempre. El
         segundo: la proporción. Una captura de 1080 &times; 2400 mide 2,22 veces
         su ancho y pasa con el límite de 2,3, pero un recorte panorámico muy
         alargado no.
@@ -338,7 +344,9 @@ export default function Page(): JSX.Element {
       <p>
         Si vas a preparar el set completo para los dos sistemas, puedes exportar
         las medidas exactas con nuestro{" "}
-        <a href={`${APP_URL}/editor`}>editor de capturas</a>, que es gratuito.
+        <a href={`${APP_URL}/editor`}>editor de capturas</a>, que es gratuito. El
+        PNG descargado lleva canal alfa: quítalo antes de subir el archivo por tu
+        cuenta.
       </p>
 
       <h2>El estatus de comerciante del DSA</h2>
@@ -406,12 +414,12 @@ export default function Page(): JSX.Element {
           lo primero que se lee en el listado.
         </li>
         <li>
-          <strong>Icono con alfa, gráfico de funciones sin alfa</strong>, y
-          capturas dentro del límite de proporción.
+          <strong>Icono con alfa, gráfico de funciones y capturas sin alfa</strong>
+          , y capturas dentro del límite de proporción.
         </li>
         <li>
-          <strong>Mínimo 2 capturas por tipo de dispositivo</strong> y 4 si
-          declaras compatibilidad con pantallas grandes.
+          <strong>Mínimo 2 capturas</strong> y al menos 4 para tablets, si las
+          subes.
         </li>
         <li>
           <strong>Política de privacidad publicada</strong> en una URL accesible
@@ -439,7 +447,7 @@ export default function Page(): JSX.Element {
         </li>
         <li>
           <strong>Exportar todos los gráficos con el mismo ajuste de alfa.</strong>{" "}
-          Icono y gráfico de funciones piden lo contrario.
+          El icono lo pide, el gráfico de funciones y las capturas lo prohíben.
         </li>
       </ul>
 
@@ -462,7 +470,7 @@ export default function Page(): JSX.Element {
       </p>
       <p>
         Nosotros construimos{" "}
-        <Link href="/pricing">AppBoard, gratis en beta</Link>: las dos tiendas en
+        <Link href="/es/pricing">AppBoard, gratis en beta</Link>: las dos tiendas en
         un solo panel, metadatos por idioma, historial de cambios con diferencias
         y opción de revertir, y exportación de capturas en las medidas exactas de
         cada tienda.

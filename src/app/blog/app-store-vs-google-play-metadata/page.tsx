@@ -221,12 +221,18 @@ export default function Page(): JSX.Element {
         </tbody>
       </table>
       <p>
-        Google&apos;s feature graphic has no App Store analogue and is easy to
-        forget. You cannot publish a store listing without it, and{" "}
+        Google&apos;s feature graphic is required and easy to forget. You cannot
+        publish a store listing without it, and{" "}
         <a href="https://support.google.com/googleplay/android-developer/answer/9866151?hl=en">
           Google shows it
         </a>{" "}
-        in recommendations, in ads and as the cover of your preview video. Both
+        in recommendations, in ads and as the cover of your preview video. The App
+        Store has no required counterpart. Since iOS 27 you can add an{" "}
+        <a href="https://developer.apple.com/help/app-store-connect/reference/app-information/creative-assets-specifications">
+          optional product page header
+        </a>{" "}
+        and an optional image or video for search results, which then appears
+        there instead of your screenshots. Both
         stores let you localize screenshots, and both will show whatever language
         you uploaded, even if it is wrong for the viewer. The sizes for iPad,
         tablets and watches are in our{" "}
