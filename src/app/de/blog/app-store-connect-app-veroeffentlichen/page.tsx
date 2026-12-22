@@ -33,7 +33,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Apple gibt an, dass im Durchschnitt 90 Prozent der eingereichten Apps in weniger als 24 Stunden geprüft werden. Die Angabe von ein bis zwei Wochen, die sich in vielen deutschsprachigen Beiträgen findet, entspricht nicht der von Apple veröffentlichten Größenordnung. Verzögerungen entstehen in der Praxis eher durch Rückfragen im Review als durch die Wartezeit selbst.",
+      "Apple gibt an, dass in der Regel mindestens 50 Prozent der Einreichungen in weniger als 24 Stunden und 90 Prozent in weniger als 48 Stunden geprüft werden. Die Angabe von ein bis zwei Wochen, die sich in vielen deutschsprachigen Beiträgen findet, entspricht nicht der von Apple veröffentlichten Größenordnung. Apps mit wenig oder keiner Prüfhistorie können laut Apple länger brauchen, und auch Rückfragen im Review kosten Zeit.",
     question: "Wie lange dauert das App Review bei Apple?",
   },
   {
@@ -53,13 +53,13 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Der Händlerstatus ist für die Verbreitung in der EU nach den Artikeln 30 und 31 DSA erforderlich. Nach der Verifizierung veröffentlicht Apple Name, Adresse, Telefonnummer und E-Mail-Adresse des Händlers auf der Produktseite im App Store in allen 27 EU-Territorien. Privatpersonen können eine Adresse oder ein Postfach angeben. Seit dem 16. Oktober 2024 ist der Status Voraussetzung für Updates, seit dem 17. Februar 2025 wurden Apps ohne Händlerstatus aus dem EU-App-Store entfernt, bis der Status angegeben und verifiziert ist.",
+      "Der Händlerstatus sagt, ob Sie im Sinne des DSA als Händler auftreten. Jeder Account muss ihn angeben, auch ohne Vertrieb in der EU. Wer kein Händler ist, gibt keine Kontaktdaten an. Bei Händlern mit Vertrieb in der EU veröffentlicht Apple nach der Verifizierung Name, Adresse, Telefonnummer und E-Mail-Adresse auf der Produktseite im App Store in allen 27 EU-Territorien. Händler mit Einzelaccount können eine Adresse oder ein Postfach angeben. Seit dem 16. Oktober 2024 ist der Status Voraussetzung für Updates, seit dem 17. Februar 2025 wurden Apps ohne Händlerstatus aus dem EU-App-Store entfernt, bis der Status angegeben und verifiziert ist.",
     question: "Was ist der DSA-Händlerstatus im App Store?",
   },
   {
     answer:
-      "Nein. Apple stellt für App Store Connect keine deutschsprachige Dokumentation bereit. Die Review-Seite unter developer.apple.com/de/app-store/review/ liefert einen 404, und der Hilfe-Leitfaden zu App Store Connect existiert auf Koreanisch, Japanisch und Chinesisch, aber nicht auf Deutsch. Als verbindliche Quelle bleibt die englische Fassung.",
-    question: "Gibt es App Store Connect auf Deutsch?",
+      "Den Hilfe-Leitfaden zu App Store Connect gibt es neben Englisch auf Koreanisch, Japanisch und Chinesisch, aber nicht auf Deutsch. Auf Deutsch gibt es die App-Prüfungsrichtlinien und die Hilfe zum Entwickleraccount. Für alles andere bleibt die englische Fassung.",
+    question: "Gibt es die Hilfe zu App Store Connect auf Deutsch?",
   },
 ];
 
@@ -78,15 +78,21 @@ export default function Page(): JSX.Element {
       <p>
         Eine Sache vorweg, die den Rest dieses Textes erklärt:{" "}
         <strong>
-          Apple stellt für App Store Connect keinerlei deutschsprachige
-          Dokumentation bereit.
+          Den Hilfe-Leitfaden zu App Store Connect gibt es nicht auf Deutsch.
         </strong>{" "}
-        Die Review-Seite unter developer.apple.com/de/app-store/review/ liefert
-        einen 404. Der Hilfe-Leitfaden zu App Store Connect existiert auf
-        Koreanisch, auf Japanisch und auf Chinesisch, aber nicht auf Deutsch. Das
-        ist der Grund, warum sich in deutschen Ratgebern falsche Zahlen so hart
-        halten: Sie werden voneinander abgeschrieben, weil es keine deutsche
-        Primärquelle gibt, gegen die sich prüfen ließe.
+        Apple bietet ihn neben Englisch auf Koreanisch, Japanisch und Chinesisch
+        an. Auf Deutsch gibt es die{" "}
+        <a href="https://developer.apple.com/app-store/review/guidelines/de/">
+          App-Prüfungsrichtlinien
+        </a>{" "}
+        und die{" "}
+        <a href="https://developer.apple.com/de/help/account/">
+          Hilfe zum Entwickleraccount
+        </a>{" "}
+        mit Registrierung, Gebühr, D-U-N-S-Nummer und Rollen. Für die
+        Review-Dauer, das Keyword-Feld und die Screenshot-Größen bleibt die
+        englische Fassung. Das ist ein Grund, warum sich in deutschen Ratgebern
+        falsche Zahlen so hart halten.
       </p>
       <p>
         Dieser Leitfaden gibt deshalb bei jedem Wert an, wogegen er geprüft
@@ -310,14 +316,14 @@ export default function Page(): JSX.Element {
       <p>
         Apple gibt an, dass{" "}
         <strong>
-          im Durchschnitt 90 Prozent der eingereichten Apps in weniger als 24
-          Stunden geprüft werden.
+          in der Regel mindestens 50 Prozent der Einreichungen in weniger als 24
+          Stunden und 90 Prozent in weniger als 48 Stunden geprüft werden.
         </strong>{" "}
         Die in deutschen Beiträgen verbreitete Angabe von ein bis zwei Wochen
-        entspricht dieser Größenordnung nicht. Wer plant, sollte den Puffer
-        deshalb nicht in die Wartezeit legen, sondern in die Iteration: Eine
-        Ablehnung, eine Korrektur und eine erneute Einreichung sind zeitlich der
-        realistische Risikofall, nicht die Erstprüfung.
+        entspricht dieser Größenordnung nicht. Apps mit wenig oder keiner
+        Prüfhistorie können laut Apple länger brauchen. Planen Sie bei der ersten
+        Version deshalb Puffer für die Wartezeit und für eine Ablehnung mit
+        erneuter Einreichung ein.
       </p>
       <p>
         Was die Prüfung tatsächlich aufhält, ist in der Regel banal:
@@ -336,8 +342,10 @@ export default function Page(): JSX.Element {
       </p>
       <ul>
         <li>
-          Der Händlerstatus ist für die Verbreitung in der EU nach den{" "}
-          <strong>Artikeln 30 und 31 DSA</strong> erforderlich.
+          Jeder Account muss angeben, ob er Händler ist oder nicht, auch ohne
+          Vertrieb in der EU. Wer kein Händler ist, gibt keine Kontaktdaten an.
+          Von Händlern mit Vertrieb in der EU verlangt Apple nach den{" "}
+          <strong>Artikeln 30 und 31 DSA</strong> verifizierte Kontaktdaten.
         </li>
         <li>
           Nach der Verifizierung <strong>veröffentlicht Apple</strong> Name,
@@ -345,8 +353,8 @@ export default function Page(): JSX.Element {
           Produktseite im App Store, und zwar in allen 27 EU-Territorien.
         </li>
         <li>
-          Privatpersonen können eine Adresse oder ein Postfach angeben. Wer als
-          Einzelperson veröffentlicht, sollte das vor der Angabe der Privatadresse
+          Händler mit Einzelaccount können eine Adresse oder ein Postfach
+          angeben. Wer als Einzelperson veröffentlicht, sollte das vor der Angabe der Privatadresse
           wissen.
         </li>
         <li>
@@ -392,8 +400,10 @@ export default function Page(): JSX.Element {
           .p8-Datei sofort sicher ablegen, sie ist nur einmal ladbar.
         </li>
         <li>
-          <strong>Händlerstatus angeben und verifizieren lassen.</strong> Ohne ihn
-          keine Updates und keine Verfügbarkeit in der EU.
+          <strong>Händlerstatus angeben.</strong> Sie erklären, ob Sie Händler
+          sind oder nicht. Wer Händler ist und in der EU vertreibt, lässt seine
+          Kontaktdaten verifizieren. Ohne Angabe keine Updates und keine
+          Verfügbarkeit in der EU.
         </li>
         <li>
           <strong>Datenschutzangaben ausfüllen.</strong> Datenerhebung pro
@@ -413,8 +423,9 @@ export default function Page(): JSX.Element {
           Hinweisen an den Reviewer, das verhindert die meisten Rückfragen.
         </li>
         <li>
-          <strong>Phased Release nutzen.</strong> Schrittweise Verteilung statt
-          alles auf einmal.
+          <strong>Phased Release erst ab dem ersten Update nutzen.</strong> Für
+          die erste Version gibt es diese Option nicht. Danach können Sie
+          automatische Updates über 7 Tage schrittweise verteilen.
         </li>
       </ol>
 
@@ -439,9 +450,9 @@ export default function Page(): JSX.Element {
       </p>
       <p>
         Alle Angaben zum App Store wurden im August 2026 gegen die Dokumentation
-        von Apple geprüft, die Screenshot-Größen erneut am 22. Dezember 2026. Die
-        Frist bei Google Play haben wir am selben Tag auf der Hilfeseite von
-        Google geprüft.
+        von Apple geprüft, die Review-Dauer, der Händlerstatus und die
+        Screenshot-Größen erneut am 22. Dezember 2026. Die Frist bei Google Play
+        haben wir am selben Tag auf der Hilfeseite von Google geprüft.
         Screenshot-Größen und Metadatenlimits ändern sich schneller als
         der Rest des Prozesses, deshalb vor jedem größeren Release kurz
         gegenprüfen.

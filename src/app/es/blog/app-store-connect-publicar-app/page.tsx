@@ -43,7 +43,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Apple publica que, de media, el 90 por ciento de los envíos se revisan en menos de 24 horas. Es una media, no una garantía: un rechazo por metadatos o por una función que el revisor no consigue probar reinicia el reloj, y conviene reservar margen antes de una fecha de lanzamiento comprometida.",
+      "Apple publica que normalmente revisa al menos el 50 por ciento de los envíos en menos de 24 horas y el 90 por ciento en menos de 48 horas. No es una garantía: las apps con poco o ningún historial de revisión pueden tardar más, un rechazo por metadatos o por una función que el revisor no consigue probar reinicia el reloj y conviene reservar margen antes de una fecha de lanzamiento comprometida.",
     question: "¿Cuánto tarda la revisión de Apple?",
   },
   {
@@ -53,7 +53,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Sí. Apple te pide declarar si eres comerciante o no, aunque no distribuyas en la Unión Europea. Si lo eres y distribuyes allí, verifica tus datos según la Ley de Servicios Digitales y publica el nombre, la dirección, el teléfono y el correo en la ficha del App Store en los 27 territorios de la UE. Las personas físicas pueden facilitar una dirección o un apartado de correos.",
+      "Sí. Apple te pide declarar si eres comerciante o no, aunque no distribuyas en la Unión Europea. Si lo eres y distribuyes allí, Apple verifica tus datos según la Ley de Servicios Digitales y publica tu nombre, dirección, teléfono y correo en la ficha del App Store en los 27 territorios de la UE. Las personas físicas pueden facilitar una dirección o un apartado de correos.",
     question: "¿Tengo que declarar el estatus de comerciante en el App Store?",
   },
   {
@@ -78,14 +78,19 @@ export default function Page(): JSX.Element {
       <p>
         Empecemos por un dato incómodo que explica por qué esta guía existe:{" "}
         <strong>
-          Apple no tiene documentación para desarrolladores en español sobre
-          este proceso
+          la ayuda de App Store Connect no está en español
         </strong>
-        . Las rutas developer.apple.com/es/programs/, /es/programs/enroll/ y
-        /es/distribute/app-review/ devuelven 404. Quien busca en español cómo
-        publicar una app en el App Store no tiene una fuente autoritativa en su
-        idioma: o lee en inglés, o depende de blogs de terceros con datos de
-        hace tres años.
+        . En español Apple publica las{" "}
+        <a href="https://developer.apple.com/app-store/review/guidelines/es/">
+          directrices de App Review
+        </a>{" "}
+        y la{" "}
+        <a href="https://developer.apple.com/la/help/account/">
+          ayuda de la cuenta de desarrollador
+        </a>
+        , con la inscripción, la cuota, el D-U-N-S y las funciones del equipo.
+        Para los metadatos, las capturas y los plazos de revisión, o lees en
+        inglés, o dependes de blogs de terceros con datos de hace tres años.
       </p>
       <p>
         Aquí van los pasos y las cifras, verificados en la documentación de
@@ -338,9 +343,11 @@ export default function Page(): JSX.Element {
         app de la tienda en toda la Unión Europea.
       </p>
       <p>
-        <strong>Apple.</strong> El estatus de comerciante es obligatorio para las
-        apps distribuidas en la UE bajo la Ley de Servicios Digitales. Una vez
-        verificado,{" "}
+        <strong>Apple.</strong> Tienes que declarar si eres comerciante o no,
+        distribuyas donde distribuyas. Si no lo eres, no tienes que dar datos de
+        contacto. Si lo eres y distribuyes en la Unión Europea, Apple verifica tus
+        datos de contacto, como exige la Ley de Servicios Digitales. Una vez
+        verificados,{" "}
         <strong>
           Apple publica el nombre, la dirección, el teléfono y el correo del
           comerciante en la página de producto del App Store en los 27
@@ -378,9 +385,11 @@ export default function Page(): JSX.Element {
       <p>
         Apple publica que{" "}
         <strong>
-          de media el 90 por ciento de los envíos se revisan en menos de 24 horas
+          normalmente revisa al menos el 50 por ciento de los envíos en menos de
+          24 horas y el 90 por ciento en menos de 48 horas
         </strong>
-        . Es una media sobre el total, no un compromiso con tu envío concreto.
+        . Es una cifra sobre el total, no un compromiso con tu envío concreto, y
+        las apps con poco o ningún historial de revisión pueden tardar más.
       </p>
       <p>Lo que más alarga el reloj, por orden de frecuencia real:</p>
       <ol>
@@ -480,8 +489,9 @@ export default function Page(): JSX.Element {
         documentación de Apple en agosto de 2026. Los tamaños de captura,
         comprobados de nuevo el 22 de diciembre de 2026, son lo que Apple cambia
         con más frecuencia, así que confírmalos antes de generar un set completo
-        si lees esto bastante después. El plazo de Google Play lo comprobamos el
-        22 de diciembre de 2026 en la ayuda de Google.
+        si lees esto bastante después. Ese mismo día comprobamos el plazo de
+        revisión y el estatus de comerciante en las páginas de Apple, y el plazo de
+        Google Play en la ayuda de Google.
       </p>
     </ArticleLayout>
   );

@@ -52,12 +52,12 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Lokalizowane są: nazwa, podtytuł, słowa kluczowe, opis, tekst promocyjny, nowości w wersji oraz zrzuty ekranu i podglądy. Nie są lokalizowane: adresy URL wsparcia, marketingu i polityki prywatności, kategorie, klasyfikacja wiekowa, prawa autorskie, Bundle ID, SKU i język podstawowy.",
+      "Lokalizowane są: nazwa, podtytuł, słowa kluczowe, opis, tekst promocyjny, nowości w wersji, adresy URL wsparcia, marketingu i polityki prywatności oraz zrzuty ekranu i podglądy. Nie są lokalizowane: kategorie, klasyfikacja wiekowa, prawa autorskie, Bundle ID, SKU i język podstawowy.",
     question: "Które pola metadanych można przetłumaczyć na inne języki?",
   },
   {
     answer:
-      "Apple podaje, że średnio 90 procent zgłoszeń jest sprawdzanych w mniej niż 24 godziny. Popularne w polskich poradnikach widełki od kilku dni do dwóch tygodni są mocno zawyżone. Ponad 40 procent nierozwiązanych problemów dotyczy wytycznej 2.1 o kompletności aplikacji, czyli awarii, treści zastępczych i niekompletnych informacji.",
+      "Apple podaje, że zwykle co najmniej 50 procent zgłoszeń jest sprawdzanych w mniej niż 24 godziny, a 90 procent w mniej niż 48 godzin. Aplikacje z krótką historią w App Review albo bez niej mogą czekać dłużej. Popularne w polskich poradnikach widełki od kilku dni do dwóch tygodni są dla większości zgłoszeń zawyżone. Ponad 40 procent nierozwiązanych problemów dotyczy wytycznej 2.1 o kompletności aplikacji, czyli awarii, treści zastępczych i niekompletnych informacji.",
     question: "Ile trwa weryfikacja aplikacji w App Store?",
   },
 ];
@@ -266,8 +266,8 @@ export default function Page(): JSX.Element {
       <h3>Czego nie da się przetłumaczyć</h3>
       <p>
         Lokalizowane są nazwa, podtytuł, słowa kluczowe, opis, tekst promocyjny,
-        nowości w wersji oraz zrzuty ekranu i podglądy. Nie są lokalizowane
-        adresy URL wsparcia, marketingu i polityki prywatności, kategoria główna i
+        nowości w wersji, adresy URL wsparcia, marketingu i polityki prywatności
+        oraz zrzuty ekranu i podglądy. Nie są lokalizowane kategoria główna i
         dodatkowa, klasyfikacja wiekowa, prawa autorskie, Bundle ID, SKU i język
         podstawowy. Dodatkowo <strong>Bundle ID zablokuje się po wgraniu
         pierwszego builda, a SKU zaraz po utworzeniu aplikacji</strong>, więc obu
@@ -373,8 +373,10 @@ export default function Page(): JSX.Element {
       <h2>Weryfikacja: ile to naprawdę trwa</h2>
       <p>
         Polskie strony podają widełki od kilku dni do dwóch tygodni. Apple podaje
-        co innego: <strong>średnio 90 procent zgłoszeń jest sprawdzanych w mniej
-        niż 24 godziny</strong>.
+        co innego: <strong>zwykle co najmniej 50 procent zgłoszeń jest
+        sprawdzanych w mniej niż 24 godziny, a 90 procent w mniej niż 48
+        godzin</strong>. Aplikacje z krótką historią w App Review albo bez niej
+        mogą czekać dłużej.
       </p>
       <p>
         Apple publikuje też, na czym najczęściej wykłada się reszta:{" "}
@@ -398,7 +400,7 @@ export default function Page(): JSX.Element {
         <li>Wygeneruj klucz API, jeśli cokolwiek automatyzujesz. Zapisz plik .p8 od razu w bezpiecznym miejscu.</li>
         <li>Uzupełnij informacje o aplikacji: kategorie, klasyfikacja wiekowa, prawa autorskie.</li>
         <li>Wypełnij ankietę prywatności. Musi zgadzać się z tym, co realnie zbiera kod.</li>
-        <li>Dodaj metadane wersji: podtytuł, słowa kluczowe liczone w bajtach, opis, nowości.</li>
+        <li>Dodaj metadane wersji: podtytuł, słowa kluczowe liczone w bajtach i opis. Pole z nowościami pojawia się dopiero przy kolejnej wersji.</li>
         <li>Wgraj zrzuty ekranu 6,9 cala i, jeśli trzeba, 13 cali. Od kwietnia 2027 roku także zestaw dla iPhone Duo.</li>
         <li>Prześlij build, przetestuj go w TestFlight, dodaj dane testowe dla recenzenta.</li>
         <li>Wyślij do weryfikacji i zdecyduj o sposobie publikacji po zatwierdzeniu.</li>
@@ -436,8 +438,8 @@ export default function Page(): JSX.Element {
 
       <p>
         Wszystkie liczby pochodzą z dokumentacji Apple dla deweloperów i zostały
-        sprawdzone w sierpniu 2026 roku, a rozmiary zrzutów ponownie 22 grudnia
-        2026 roku. Apple dodaje nowe klasy ekranów przy każdej generacji iPhone,
+        sprawdzone w sierpniu 2026 roku, a rozmiary zrzutów, czas weryfikacji i
+        lista pól lokalizowanych ponownie 22 grudnia 2026 roku. Apple dodaje nowe klasy ekranów przy każdej generacji iPhone,
         więc przed wydaniem znacznie późniejszym niż ta data warto zweryfikować
         wymagane rozmiary zrzutów.
       </p>
