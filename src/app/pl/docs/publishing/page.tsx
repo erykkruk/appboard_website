@@ -71,8 +71,7 @@ export default function PublishingPlPage(): JSX.Element {
       <h2>Publikowanie wsadowe</h2>
       <p>
         Gdy wysyłasz kilka pozycji razem, AppBoard traktuje je jako paczkę i zwraca{" "}
-        <strong>raport dla każdej pozycji</strong>: każda para pole i język
-        pokazuje, czy się udało, czy nie, więc jedna odrzucona pozycja nie zostawia
+        <strong>raport dla każdej pozycji</strong>: każdy język pokazuje, czy się udało, czy nie, więc jedna odrzucona pozycja nie zostawia
         Cię z pytaniem o resztę.
       </p>
 
@@ -87,10 +86,12 @@ export default function PublishingPlPage(): JSX.Element {
 
       <h2>Po publikacji</h2>
       <p>
-        Każda opublikowana zmiana jest zapisywana. Zajrzyj do sekcji{" "}
+        Teksty edytowane na stronie Text &amp; keywords są zapisywane przy
+        publikacji. Zajrzyj do sekcji{" "}
         <a href="/pl/docs/history-and-rollback">Historia i rollback</a>, żeby
-        zobaczyć diff przed i po dla każdego pola i języka oraz cofnąć zmianę z
-        powrotem do draftu, jeśli zmienisz zdanie.
+        zobaczyć diff przed i po dla każdego pola i języka oraz przywrócić starą
+        wartość jako draft. Historia nie obejmuje screenshotów ani tekstów
+        edytowanych na stronie wersji App Store, więc zachowaj ich kopię.
       </p>
     </DocsLayout>
   );

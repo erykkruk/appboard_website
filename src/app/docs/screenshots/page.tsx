@@ -151,7 +151,8 @@ export default function ScreenshotsPage(): JSX.Element {
       <h2>Publishing screenshots</h2>
       <p>
         Screenshots are not drafts. On the App Store, an upload, a new order, a
-        copy or a delete goes right away into the version you are editing. On
+        copy or a delete goes right away into the version you are editing. Check,
+        reorder and delete iPad screenshots in App Store Connect. On
         Google Play, an upload or a copy goes right away into your store listing.
         Reorder and delete Google Play screenshots in the Play Console. Text
         works differently and waits as a draft until you{" "}

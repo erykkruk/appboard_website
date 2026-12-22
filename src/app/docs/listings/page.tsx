@@ -84,8 +84,10 @@ export default function ListingsPage(): JSX.Element {
       <h2>Character counters</h2>
       <p>
         Each store enforces its own length limits. The editor shows a live
-        counter for every field and warns you as you approach the cap, so you
-        never submit metadata the store would reject.
+        counter for every field and turns it red when the text is too long. Keep
+        two rules in mind yourself: Google Play takes at most 30 characters in the
+        title, and Apple&apos;s reference gives the keyword field in bytes (100),
+        where a letter such as &uuml; counts twice.
       </p>
 
       <h2>Working across languages</h2>

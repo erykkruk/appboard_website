@@ -72,8 +72,7 @@ export default function PublishingPage(): JSX.Element {
       <p>
         When you push several items together, AppBoard runs them as a batch and
         returns a <strong>per-item report</strong>{" "}
-        - each field/language pair
-        shows whether it succeeded or failed, so a single rejected item
+        - each language shows whether it succeeded or failed, so a single rejected item
         doesn&apos;t leave you guessing about the rest.
       </p>
 
@@ -87,10 +86,12 @@ export default function PublishingPage(): JSX.Element {
 
       <h2>After publishing</h2>
       <p>
-        Every published change is recorded. Head to{" "}
+        Texts you edit on the Text &amp; keywords page are recorded when you
+        publish them. Head to{" "}
         <a href="/docs/history-and-rollback">History &amp; rollback</a> to see the
-        before/after diff for each field and language, and to roll a change back
-        into your draft if you change your mind.
+        before/after diff for each field and language, and to bring an old value
+        back as a draft. Screenshots and texts you edit on the page of an App
+        Store version are not recorded, so keep your own copy of those.
       </p>
     </DocsLayout>
   );

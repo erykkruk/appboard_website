@@ -28,13 +28,16 @@ export default function ConnectGooglePlayPage(): JSX.Element {
       <h2>Create and invite the service account</h2>
       <ol>
         <li>
-          In the Google Cloud project linked to your Play Console, create a
-          service account and generate a <strong>JSON key</strong> for it.
+          In a Google Cloud project, enable the Google Play Developer API and
+          the Google Play Developer Reporting API. AppBoard finds your apps
+          through the second one. Then create a service account and generate a{" "}
+          <strong>JSON key</strong> for it.
         </li>
         <li>
           In the Play Console, under <strong>Users and permissions</strong>,
-          invite the service account&apos;s email and grant it access to view app
-          information and edit store listings.
+          invite the service account&apos;s email and grant it View app
+          information, Manage store presence and, if you want to answer reviews
+          from AppBoard, Reply to reviews.
         </li>
         <li>
           Start a new Google Play connection in AppBoard and upload the JSON key.
@@ -60,14 +63,22 @@ export default function ConnectGooglePlayPage(): JSX.Element {
         If your local apps have drifted from what&apos;s on the account - stale
         entries, a reorganized console, or a fresh start - run a{" "}
         <strong>full re-import</strong>. AppBoard wipes the locally stored apps
-        for that store and fetches everything fresh from the account.
+        for that store and fetches everything fresh from the account. If you only
+        changed something in the Play Console, press Sync All in the app instead.
       </p>
 
       <blockquote>
         <p>
-          <strong>Heads up:</strong> a full re-import removes the local apps for
-          that store before re-fetching. Any local-only entries, including
-          manually registered draft packages, need to be re-added afterward.
+          <strong>Heads up:</strong> a full re-import deletes the local apps for
+          that store before it fetches them again. Everything that exists only in
+          AppBoard goes with them and cannot be restored: unpublished drafts, the
+          change history, tracked keywords with their position history, editor
+          scenes, ASO profiles and the place of the apps in app groups.
+        </p>
+        <p>
+          Package names you registered by hand stay saved with the connection.
+          While there are any, the re-import brings back only those apps, so
+          register your other apps by package name first.
         </p>
       </blockquote>
 

@@ -14,7 +14,7 @@ export const DOCS_SECTIONS: DocSection[] = [
     pages: [
       {
         description:
-          "Create a workspace, take the guided tour, and get your first app into AppBoard in about ten minutes.",
+          "Create a workspace, take the guided tour, and add your first app from its store link in about a minute.",
         slug: "getting-started",
         title: "Getting started",
       },
@@ -55,7 +55,7 @@ export const DOCS_SECTIONS: DocSection[] = [
       },
       {
         description:
-          "Every published change is recorded per field and language with red/green diffs - and one-click rollback into your draft.",
+          "Every text you publish from the Text & keywords page is recorded per field and language with red/green diffs - and one-click rollback into your draft.",
         slug: "history-and-rollback",
         title: "History & rollback",
       },

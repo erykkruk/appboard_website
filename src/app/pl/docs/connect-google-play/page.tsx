@@ -30,13 +30,16 @@ export default function ConnectGooglePlayPlPage(): JSX.Element {
       <h2>Utwórz i zaproś service account</h2>
       <ol>
         <li>
-          W projekcie Google Cloud powiązanym z Twoim Play Console utwórz service
-          account i wygeneruj dla niego <strong>klucz JSON</strong>.
+          W projekcie Google Cloud włącz Google Play Developer API i Google Play
+          Developer Reporting API. Przez to drugie AppBoard znajduje Twoje
+          aplikacje. Potem utwórz service account i wygeneruj dla niego{" "}
+          <strong>klucz JSON</strong>.
         </li>
         <li>
           W Play Console, w sekcji <strong>Users and permissions</strong>, zaproś
-          adres e-mail service accounta i nadaj mu dostęp do podglądu informacji o
-          aplikacji oraz edycji listingów w sklepie.
+          adres e-mail service accounta i nadaj mu uprawnienia View app
+          information, Manage store presence oraz, jeśli chcesz odpowiadać na
+          opinie z AppBoard, Reply to reviews.
         </li>
         <li>
           Zacznij nowe połączenie z Google Play w AppBoard i wgraj klucz JSON.
@@ -66,15 +69,22 @@ export default function ConnectGooglePlayPlPage(): JSX.Element {
         przykład zostały nieaktualne wpisy, konsola została przeorganizowana albo
         po prostu chcesz zacząć od zera, uruchom{" "}
         <strong>pełny re-import</strong>. AppBoard czyści lokalnie zapisane
-        aplikacje dla tego sklepu i pobiera wszystko na nowo z konta.
+        aplikacje dla tego sklepu i pobiera wszystko na nowo z konta. Jeśli
+        zmieniło się tylko coś w Play Console, kliknij w aplikacji Sync All.
       </p>
 
       <blockquote>
         <p>
           <strong>Uwaga:</strong> pełny re-import usuwa lokalne aplikacje dla
-          danego sklepu, zanim pobierze je ponownie. Wpisy istniejące tylko
-          lokalnie, w tym ręcznie zarejestrowane pakiety w wersji draft, trzeba
-          potem dodać jeszcze raz.
+          danego sklepu, zanim pobierze je ponownie. Razem z nimi znika
+          bezpowrotnie wszystko, co istnieje tylko w AppBoard: nieopublikowane
+          drafty, historia zmian, śledzone słowa kluczowe z historią pozycji,
+          sceny z edytora, profile ASO i przypisanie do grup aplikacji.
+        </p>
+        <p>
+          Ręcznie zarejestrowane package names zostają zapisane w połączeniu.
+          Dopóki jakieś są, re-import pobiera tylko te aplikacje, więc pozostałe
+          zarejestruj wcześniej po package name.
         </p>
       </blockquote>
 

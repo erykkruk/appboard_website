@@ -21,9 +21,11 @@ export default function HistoryPage(): JSX.Element {
   return (
     <DocsLayout slug={SLUG}>
       <p>
-        AppBoard keeps a GitHub-style version history for your listing fields.
-        Every published change is recorded so you can see what changed, when, and
-        revert it in one click.
+        AppBoard keeps a GitHub-style version history for your listing texts.
+        Every text you edit on the Text &amp; keywords page is recorded when you
+        publish it, so you can see what changed and when, and bring an old value
+        back as a draft in one click. Screenshots and texts you edit on the page
+        of an App Store version are not part of the history.
       </p>
 
       <ScreenshotFrame
@@ -33,8 +35,9 @@ export default function HistoryPage(): JSX.Element {
 
       <h2>What gets recorded</h2>
       <p>
-        Each time you publish, AppBoard stores the old and new value for every
-        field that changed, tagged with its language. The history view lists
+        Each time you publish texts from the Text &amp; keywords page, AppBoard
+        stores the old and new value for every field that changed, tagged with its
+        language. The history view lists
         these entries newest-first and lets you filter by language and by field,
         so finding a specific change in a busy multi-locale app stays quick.
       </p>

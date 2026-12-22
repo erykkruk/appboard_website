@@ -146,7 +146,8 @@ export default function ScreenshotsPlPage(): JSX.Element {
       <h2>Publikowanie screenshotów</h2>
       <p>
         Screenshoty nie są draftami. W App Store wgranie, zmiana kolejności,
-        kopiowanie i usunięcie trafiają od razu do wersji, którą edytujesz. W
+        kopiowanie i usunięcie trafiają od razu do wersji, którą edytujesz.
+        Screenshoty na iPada sprawdzaj, układaj i usuwaj w App Store Connect. W
         Google Play od razu do Twojego listingu trafia wgranie i kopiowanie.
         Kolejność i usuwanie screenshotów z Google Play załatwisz w Play Console.
         Teksty działają inaczej i

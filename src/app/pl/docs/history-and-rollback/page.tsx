@@ -22,9 +22,11 @@ export default function HistoryPlPage(): JSX.Element {
   return (
     <DocsLayout locale="pl" slug={SLUG}>
       <p>
-        AppBoard prowadzi historię wersji pól listingu w stylu GitHuba. Każda
-        opublikowana zmiana jest zapisywana, więc widzisz, co się zmieniło i
-        kiedy, i możesz to cofnąć jednym kliknięciem.
+        AppBoard prowadzi historię wersji tekstów listingu w stylu GitHuba. Każdy
+        tekst edytowany na stronie Text &amp; keywords jest zapisywany przy
+        publikacji, więc widzisz, co się zmieniło i kiedy, i możesz jednym
+        kliknięciem przywrócić starą wartość do draftu. Historia nie obejmuje
+        screenshotów ani tekstów edytowanych na stronie wersji App Store.
       </p>
 
       <ScreenshotFrame
@@ -34,8 +36,9 @@ export default function HistoryPlPage(): JSX.Element {
 
       <h2>Co jest zapisywane</h2>
       <p>
-        Przy każdej publikacji AppBoard zapisuje starą i nową wartość każdego
-        zmienionego pola, oznaczoną językiem. Widok historii wypisuje te wpisy od
+        Przy każdej publikacji tekstów ze strony Text &amp; keywords AppBoard
+        zapisuje starą i nową wartość każdego zmienionego pola, oznaczoną
+        językiem. Widok historii wypisuje te wpisy od
         najnowszych i pozwala filtrować po języku i po polu, więc znalezienie
         konkretnej zmiany w rozbudowanej aplikacji wielojęzycznej dalej idzie
         szybko.

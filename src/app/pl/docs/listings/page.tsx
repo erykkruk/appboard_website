@@ -86,8 +86,10 @@ export default function ListingsPlPage(): JSX.Element {
       <h2>Liczniki znaków</h2>
       <p>
         Każdy sklep wymusza własne limity długości. Edytor pokazuje licznik na
-        żywo dla każdego pola i ostrzega, gdy zbliżasz się do limitu, więc nigdy
-        nie wyślesz metadanych, które sklep by odrzucił.
+        żywo przy każdym polu i zaznacza go na czerwono, gdy tekst jest za długi.
+        O dwóch zasadach pamiętaj sam: tytuł w Google Play może mieć najwyżej 30
+        znaków, a pole słów kluczowych dokumentacja Apple mierzy w bajtach (100),
+        więc litera taka jak ą liczy się podwójnie.
       </p>
 
       <h2>Praca w wielu językach</h2>

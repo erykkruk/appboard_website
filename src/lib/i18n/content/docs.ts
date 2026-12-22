@@ -8,7 +8,7 @@ export const DOCS_SECTIONS_PL: DocSection[] = [
     pages: [
       {
         description:
-          "Załóż workspace, przejdź przez wprowadzenie i dodaj pierwszą aplikację do AppBoard w jakieś dziesięć minut.",
+          "Załóż workspace, przejdź przez wprowadzenie i dodaj pierwszą aplikację z linku do sklepu w około minutę.",
         slug: "getting-started",
         title: "Pierwsze kroki",
       },
@@ -49,7 +49,7 @@ export const DOCS_SECTIONS_PL: DocSection[] = [
       },
       {
         description:
-          "Każda opublikowana zmiana jest zapisywana per pole i język, z czerwono-zielonymi diffami oraz rollbackiem do draftu jednym kliknięciem.",
+          "Każdy tekst opublikowany ze strony Text & keywords jest zapisywany per pole i język, z czerwono-zielonymi diffami oraz rollbackiem do draftu jednym kliknięciem.",
         slug: "history-and-rollback",
         title: "Historia i rollback",
       },
@@ -122,7 +122,7 @@ export const DOCS_SECTIONS_DE: DocSection[] = [
     pages: [
       {
         description:
-          "Workspace anlegen, das Onboarding durchlaufen und in etwa zehn Minuten die erste App in AppBoard aufnehmen.",
+          "Workspace anlegen, das Onboarding durchlaufen und die erste App per Store-Link in etwa einer Minute aufnehmen.",
         slug: "getting-started",
         title: "Erste Schritte",
       },
@@ -163,7 +163,7 @@ export const DOCS_SECTIONS_DE: DocSection[] = [
       },
       {
         description:
-          "Jede veröffentlichte Änderung wird pro Feld und Sprache festgehalten, mit rot-grünen Diffs und Rollback in den Entwurf per Klick.",
+          "Jeder Text, den Sie auf der Seite Text & keywords veröffentlichen, wird pro Feld und Sprache festgehalten, mit rot-grünen Diffs und Rollback in den Entwurf per Klick.",
         slug: "history-and-rollback",
         title: "Verlauf und Rollback",
       },
@@ -228,7 +228,7 @@ export const DOCS_SECTIONS_ES: DocSection[] = [
     pages: [
       {
         description:
-          "Crea tu espacio de trabajo, completa el onboarding y añade tu primera app a AppBoard en unos diez minutos.",
+          "Crea tu espacio de trabajo, completa el onboarding y añade tu primera app con su enlace de la tienda en más o menos un minuto.",
         slug: "getting-started",
         title: "Primeros pasos",
       },
@@ -269,7 +269,7 @@ export const DOCS_SECTIONS_ES: DocSection[] = [
       },
       {
         description:
-          "Cada cambio publicado queda registrado por campo e idioma, con diffs en rojo y verde y vuelta atrás al borrador en un clic.",
+          "Cada texto que publicas desde la página Text & keywords queda registrado por campo e idioma, con diffs en rojo y verde y vuelta atrás al borrador en un clic.",
         slug: "history-and-rollback",
         title: "Historial y reversión",
       },

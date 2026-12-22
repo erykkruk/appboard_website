@@ -37,17 +37,17 @@ export default function AiAssistantPlPage(): JSX.Element {
           dostępowe.
         </li>
         <li>
-          Opcjonalnie ustaw domyślny model i nadpisuj go per funkcja, gdy dane
-          zadanie potrzebuje czegoś większego albo tańszego.
+          Opcjonalnie wybierz w ustawieniach model dla każdego z trzech typów
+          zadań: Generate, Rephrase i Research.
         </li>
       </ol>
 
       <h2>Wybierz model</h2>
       <p>
         Ponieważ całość działa na OpenRouter, możesz użyć w zasadzie dowolnego
-        modelu, który OpenRouter udostępnia. Ustaw domyślny model dla
-        workspace&apos;u i nadpisz go dla konkretnej funkcji, na przykład mocniejszy
-        model do tłumaczeń, a szybszy do krótkich odpowiedzi na opinie.
+        modelu, który OpenRouter udostępnia. W ustawieniach są trzy modele: Generate
+        do nowych tekstów, tłumaczeń i odpowiedzi na opinie, Rephrase do
+        poprawiania istniejącego tekstu i Research do propozycji słów kluczowych.
       </p>
 
       <h2>Co potrafi asystent</h2>

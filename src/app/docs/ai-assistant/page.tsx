@@ -33,17 +33,17 @@ export default function AiAssistantPage(): JSX.Element {
           per workspace and encrypted like any other credential.
         </li>
         <li>
-          Optionally set a default model, and override it per feature when a
-          particular task needs something bigger or cheaper.
+          Optionally pick a model for each of the three task types in Settings:
+          Generate, Rephrase and Research.
         </li>
       </ol>
 
       <h2>Pick your model</h2>
       <p>
         Because it runs on OpenRouter, you can use essentially any model
-        OpenRouter offers. Set a workspace default and override it for a specific
-        feature - for example a stronger model for translations and a faster one
-        for quick review replies.
+        OpenRouter offers. Settings has three models: Generate for new texts,
+        translations and review replies, Rephrase for improving an existing text,
+        and Research for keyword suggestions.
       </p>
 
       <h2>What the assistant can do</h2>

@@ -92,7 +92,7 @@ export default function ResearchPlPage(): JSX.Element {
           </tr>
           <tr>
             <td>Opinie z Google Play</td>
-            <td>250 standardowo, do 1,500 w trybie deep</td>
+            <td>250 standardowo, do 1500 w trybie deep</td>
           </tr>
           <tr>
             <td>Porównanie z konkurencją</td>
