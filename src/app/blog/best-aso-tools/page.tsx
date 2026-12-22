@@ -3,59 +3,358 @@ import { notFound } from "next/navigation";
 
 import { ArticleLayout } from "@/components/layout/article-layout";
 import { JsonLd } from "@/components/ui";
-import { buildBlogAlternates, getArticle, getPlSlugForEn } from "@/lib/blog";
+import { buildBlogAlternates, getArticle } from "@/lib/blog";
 import { buildFaqSchema } from "@/lib/schema";
-import { APP_URL, buildPageMetadata } from "@/lib/seo";
+import { APP_URL, buildPageMetadata, GITHUB_URL } from "@/lib/seo";
 
 import type { FaqEntry } from "@/lib/schema";
 import type { Metadata } from "next";
 import type { JSX } from "react";
 
 const SLUG = "best-aso-tools";
-const PL_SLUG = getPlSlugForEn(SLUG) ?? "pozycjonowanie-aplikacji-mobilnych";
 const article = getArticle(SLUG);
 
+/** The day every price and limit on this page was read on the vendor's site. */
+const CHECKED_ON = "December 22, 2026";
+
 export const metadata: Metadata = buildPageMetadata({
-  description:
-    "A comparison of the best ASO tools in 2026 with prices checked against vendor pages: AppTweak, App Radar, Appfigures, Mobile Action, AppFollow, AppBoard and more.",
+  description: `Top ASO tools for the App Store and Google Play compared by price, keyword limits and MCP access. Every price read on the vendor's page on ${CHECKED_ON}.`,
   languages: buildBlogAlternates(SLUG),
   locale: "en_US",
   path: `/blog/${SLUG}`,
-  title: "The best ASO tools in 2026",
+  title: "Best ASO tools in 2026: prices, limits and MCP",
 });
+
+interface PriceRow {
+  entryPlan: string;
+  href: string;
+  keywords500: string;
+  tool: string;
+  withoutPaying: string;
+}
+
+/** Monthly billing, cheapest paid plan first. AppBoard has none, so it is last. */
+const PRICES: PriceRow[] = [
+  {
+    entryPlan:
+      "$9, billed yearly: unlimited apps and keywords, App Store only",
+    href: "https://tryastro.app/",
+    keywords500: "$9",
+    tool: "Astro",
+    withoutPaying: "14-day refund",
+  },
+  {
+    entryPlan: "Connector, $9: 3 apps, 500 keywords, no automatic rank tracking",
+    href: "https://asostudio.app/pricing",
+    keywords500: "$19 (Indie: 10 apps, 5,000 keywords)",
+    tool: "ASO Studio",
+    withoutPaying: "Trial, 3 or 7 days",
+  },
+  {
+    entryPlan: "Connect, $9.99: 5 apps, no keywords",
+    href: "https://appfigures.com/platform/pricing",
+    keywords500: "$149.99 (Optimize)",
+    tool: "Appfigures",
+    withoutPaying: "Free plan with 5 apps",
+  },
+  {
+    entryPlan: "Basic, $9.99: 5 apps, 50 keywords",
+    href: "https://appdrift.co/pricing",
+    keywords500: "$19.99 (Indie: 10 apps, 2,500 keywords)",
+    tool: "AppDrift",
+    withoutPaying: "1 app, 5 keywords",
+  },
+  {
+    entryPlan: "$9.99: unlimited apps and keywords under a fair use rule",
+    href: "https://www.applyra.io/pricing",
+    keywords500: "$9.99",
+    tool: "Applyra",
+    withoutPaying: "1 app, 5 keywords",
+  },
+  {
+    entryPlan: "Indie, $10: 5 apps, 1,000 pairs of keyword and country",
+    href: "https://asobeast.com/pricing",
+    keywords500: "$10",
+    tool: "AsoBeast",
+    withoutPaying: "Free if you host it yourself",
+  },
+  {
+    entryPlan: "Starter, $12: 3 apps, 250 keywords",
+    href: "https://asomap.com/",
+    keywords500: "$29 (Pro: 10 apps, 2,000 keywords)",
+    tool: "ASOMap",
+    withoutPaying: "1 app, 25 keywords",
+  },
+  {
+    entryPlan: "Lite, $15: 5 apps, 100 keywords",
+    href: "https://www.mobileaction.co/pricing/",
+    keywords500: "$69 (Basic: 8 apps, 500 keywords)",
+    tool: "MobileAction",
+    withoutPaying: "7-day trial",
+  },
+  {
+    entryPlan:
+      "EUR 15.99, or EUR 49 a year: unlimited apps and keywords, desktop app",
+    href: "https://asomaster.app/",
+    keywords500: "EUR 15.99",
+    tool: "ASOMaster",
+    withoutPaying: "3-day trial",
+  },
+  {
+    entryPlan: "Console, $19 per seat: listing editing, no keyword tracking",
+    href: "https://aso.dev/pricing/",
+    keywords500: "$39 per seat (Indie: unlimited keywords, App Store only)",
+    tool: "ASO.dev",
+    withoutPaying: "3-day trial",
+  },
+  {
+    entryPlan: "ASO, $29: 2 sources, 500 keywords, 30 days of history",
+    href: "https://appfollow.io/pricing",
+    keywords500: "$0 (Free: 500 keywords, 7 days of history)",
+    tool: "AppFollow",
+    withoutPaying: "2 sources, 500 keywords",
+  },
+  {
+    entryPlan: "Indie, $29: 10 apps, 2,500 keywords",
+    href: "https://trysonar.app/pricing",
+    keywords500: "$29",
+    tool: "Sonar",
+    withoutPaying: "7-day trial",
+  },
+  {
+    entryPlan: "Indie, $59: 5 apps, 500 keywords",
+    href: "https://asomobile.net/en/pricing/",
+    keywords500: "$59",
+    tool: "ASOMobile",
+    withoutPaying: "2 apps, 20 keywords",
+  },
+  {
+    entryPlan: "PRO ASO, $59: 2 apps, 700 keywords",
+    href: "https://asodesk.com/pricing",
+    keywords500: "$59",
+    tool: "Asodesk",
+    withoutPaying: "1 app, 200 keywords, after a 7-day trial",
+  },
+  {
+    entryPlan: "Essentials, EUR 69: 2 apps, 500 keywords",
+    href: "https://appradar.com/pricing",
+    keywords500: "EUR 69",
+    tool: "App Radar",
+    withoutPaying: "7-day trial",
+  },
+  {
+    entryPlan: "Essential, $99: 5 apps, 500 keywords",
+    href: "https://www.apptweak.com/en/pricing",
+    keywords500: "$99",
+    tool: "AppTweak",
+    withoutPaying: "7-day trial",
+  },
+  {
+    entryPlan: "By quote",
+    href: "https://sensortower.com/pricing",
+    keywords500: "By quote",
+    tool: "Sensor Tower",
+    withoutPaying: "Demo",
+  },
+  {
+    entryPlan: "No paid plan yet",
+    href: "/pricing",
+    keywords500: "Up to 80 keywords per market and app",
+    tool: "AppBoard (ours)",
+    withoutPaying: "Free while in beta",
+  },
+];
+
+interface McpRow {
+  cost: string;
+  href: string;
+  runs: string;
+  tool: string;
+  writes: string;
+}
+
+/** From servers that only read to servers that can change a listing. */
+const MCP_SERVERS: McpRow[] = [
+  {
+    cost: "In every ASO plan, from $99: 100 credits per user a day",
+    href: "https://www.apptweak.com/en/mcp",
+    runs: "Hosted",
+    tool: "AppTweak",
+    writes: "Nothing in the stores, it reads and drafts",
+  },
+  {
+    cost: "In every plan: 300 credits a month for free, 2,000 for $59",
+    href: "https://asodesk.com/mcp",
+    runs: "Hosted",
+    tool: "Asodesk",
+    writes: "Nothing, read-only",
+  },
+  {
+    cost: "Needs a separate API plan, no public price",
+    href: "https://docs.mobileaction.co/mcp/what-is-mcp",
+    runs: "Hosted",
+    tool: "MobileAction",
+    writes: "Nothing, read-only",
+  },
+  {
+    cost: "$9.99, with 10,000 requests a month",
+    href: "https://www.applyra.io/features/mcp-server",
+    runs: "Hosted or local",
+    tool: "Applyra",
+    writes: "Only what you track in Applyra",
+  },
+  {
+    cost: "$10, no fee per call",
+    href: "https://asobeast.com/mcp",
+    runs: "Hosted or your own server",
+    tool: "AsoBeast",
+    writes: "Only its own workspace, and only if you allow it",
+  },
+  {
+    cost: "From $59, with 10,000 credits a month",
+    href: "https://asomobile.net/en/api/",
+    runs: "Hosted",
+    tool: "ASOMobile",
+    writes: "Only what you track in ASOMobile",
+  },
+  {
+    cost: "Included, $9",
+    href: "https://tryastro.app/docs/mcp/",
+    runs: "Local, with the app open",
+    tool: "Astro",
+    writes: "Only what you track in Astro",
+  },
+  {
+    cost: "Seven lookups are free, the rest needs a paid plan",
+    href: "https://appdrift.co/docs/mcp",
+    runs: "Local",
+    tool: "AppDrift",
+    writes: "Only drafts in AppDrift",
+  },
+  {
+    cost: "$29; seven lookups work without an account",
+    href: "https://trysonar.app/docs/mcp",
+    runs: "Hosted or local",
+    tool: "Sonar",
+    writes: "Review replies on the App Store",
+  },
+  {
+    cost: "In every plan, also the free one, with 500 API calls",
+    href: "https://appfollow.io/mcp",
+    runs: "Hosted",
+    tool: "AppFollow",
+    writes: "Review replies on both stores, after you approve them",
+  },
+  {
+    cost: "Free for your own apps up to 1,000 requests a day; data on other apps costs credits",
+    href: "https://appfigures.com/products/ai-mcp",
+    runs: "Hosted",
+    tool: "Appfigures",
+    writes: "Review replies on both stores, on plans that include them",
+  },
+  {
+    cost: "$9 with 15 research runs a day, $19 without that limit",
+    href: "https://asostudio.app/agents",
+    runs: "Hosted, or local on a Mac",
+    tool: "ASO Studio",
+    writes:
+      "Listings, releases and ads on both stores; you approve each App Store listing change",
+  },
+  {
+    cost: "From Pro, $29",
+    href: "https://asomap.com/",
+    runs: "Hosted",
+    tool: "ASOMap",
+    writes:
+      "Listings, screenshots, releases and review replies, after a preview and your yes",
+  },
+  {
+    cost: "From Console, $19 per seat",
+    href: "https://aso.dev/metadata/mcp-server/",
+    runs: "Local, with the app open",
+    tool: "ASO.dev",
+    writes:
+      "Listings, prices, releases and review replies on both stores; each change needs a confirm flag",
+  },
+  {
+    cost: "Included, EUR 15.99",
+    href: "https://asomaster.app/docs/mcp",
+    runs: "Local, with the app open",
+    tool: "ASOMaster",
+    writes:
+      "Listings, prices and screenshots, after you confirm in a dialog of the app",
+  },
+  {
+    cost: "From $49 for one app",
+    href: "https://applistingagent.com/agents",
+    runs: "Hosted",
+    tool: "App Listing Agent",
+    writes: "Listings on both stores, after a person approves",
+  },
+  {
+    cost: "From $12, with 1,000 credits a month",
+    href: "https://docs.appeeky.com/docs/mcp",
+    runs: "Hosted",
+    tool: "Appeeky",
+    writes:
+      "Listings, review replies and ads; approval is a setting you have to turn on",
+  },
+  {
+    cost: "Free while in beta",
+    href: `${GITHUB_URL}/blob/main/src/mcp/README.md`,
+    runs: "Local",
+    tool: "AppBoard (ours)",
+    writes:
+      "Listings and review replies on both stores, with no approval step of its own",
+  },
+];
 
 const FAQ: FaqEntry[] = [
   {
-    answer:
-      "For a solo developer with one app, Appfigures Connect at $9.99 per month and Mobile Action Lite at $15 per month are the cheapest paid entry points, and Astro is $9 per month billed annually if you are on macOS and iOS only. For a team that needs deep keyword data across both stores, AppTweak at $79 per month and App Radar at 69 euros per month are the usual shortlist. There is no single best ASO tool, only the cheapest tool that covers the jobs you actually do every week.",
+    answer: `It depends on the job. For the App Store only, on a Mac, Astro costs $9 a month billed yearly and has no keyword limit. For both stores on a small budget, Applyra costs $9.99 and AsoBeast $10 a month. AppTweak, from $99, adds reports and download estimates. AppFollow is built around reviews. These are the vendors' prices on ${CHECKED_ON}.`,
     question: "What is the best ASO tool?",
   },
   {
     answer:
-      "Yes, and for a first app they are often enough. App Store Connect, Google Play Console, Apple Ads Search Match and Google Keyword Planner cost nothing and give you real first-party data. Several paid tools also keep free tiers: ASOMobile allows 20 keywords on 2 apps, App Radar allows 10 keywords, and AppBoard is free while it is in beta. The limit you hit first is usually keyword history, not features.",
-    question: "Are there free ASO tools that actually work?",
+      "Yes. App Store Connect and Google Play Console come with your developer accounts. Free plans that track keywords: AppFollow (500 keywords, seven days of history), Asodesk (200 keywords, one app), ASOMap (25 keywords, one app), ASOMobile (20 keywords, two apps), Applyra and AppDrift (five keywords, one app). AsoBeast is free if you host it yourself, and AppBoard is free while it is in beta.",
+    question: "Are there free ASO tools?",
   },
   {
     answer:
-      "Published entry prices in 2026 run from about $9.99 per month to about $79 per month, mid tiers land between $150 and $500 per month, and enterprise platforms such as Sensor Tower are quote-only annual contracts. The number that matters is not the entry price but the tier you get pushed into once your keyword list grows past the entry quota, which is usually 500 keywords.",
-    question: "How much do ASO tools cost?",
+      "The cheapest paid plans in this comparison cost between $9 and $99 a month. Tracking 500 keywords costs from $9 a month with Astro to $149.99 with Appfigures, and AppFollow includes 500 in its free plan. Sensor Tower is sold by quote.",
+    question: "How much does ASO software cost?",
   },
   {
     answer:
-      "Most of them do, but the depth differs per store. Apple exposes a dedicated keyword field and no public search volume, so vendors model iOS volume with their own estimates. Google Play has no keyword field and publishes different signals. Two tools can give you very different volume numbers for the same phrase, and neither is wrong, they are different models. Never compare a volume score from one tool against a score from another.",
+      "Most of the tools here do. Astro covers the App Store only, and ASO.dev tracks keywords on the App Store only. Popularity and difficulty scores are mostly each vendor's own estimate, so do not compare a score from one tool with a score from another.",
     question: "Can one ASO tool cover both the App Store and Google Play?",
   },
   {
     answer:
-      "No. data.ai was acquired by Sensor Tower in March 2024 and the brand was retired, with its features folded into Sensor Tower. StoreMaven no longer operates as a standalone product either. Several current comparison articles still list both, which is a good signal that the article has not been checked since it was published.",
-    question: "Is data.ai still available?",
+      "Yes. ASOMaster is also a desktop app, for macOS with a Windows beta, and tracks both stores for EUR 15.99 a month or EUR 49 a year. Applyra ($9.99 a month) and AsoBeast ($10 a month) track both stores in the browser.",
+    question: "Is there an alternative to Astro that supports Android?",
   },
   {
     answer:
-      "An ASO tool gives you data and a place to edit and publish. An ASO agency gives you a person who decides what to do with that data. Tools cost tens to hundreds of dollars a month, agency retainers commonly start around $2,000 per month. If nobody on your team will look at the dashboard weekly, the tool subscription is wasted money and the agency is the better buy.",
-    question: "What is the difference between an ASO tool and an ASO agency?",
+      "One that is hosted, stores your ranks every day and has a cost per report you can work out. Applyra at $9.99 a month is the cheapest paid plan here that does this on both stores. Asodesk has a ready-made weekly brief for up to 84 credits, and its free plan includes 300 credits a month. Sonar, at $29 a month, documents a weekly schedule that runs in the cloud.",
+    question: "Which ASO MCP tool is worth paying for if I want weekly reports?",
+  },
+  {
+    answer:
+      "Not as an independent product. Sensor Tower announced on March 18, 2024 that it had bought data.ai, and the data.ai site is now a sign-in page with a notice about the sale. Compare Sensor Tower instead.",
+    question: "Is data.ai still available?",
   },
 ];
+
+function ToolLink({ href, tool }: { href: string; tool: string }): JSX.Element {
+  return href.startsWith("/") ? (
+    <Link href={href}>{tool}</Link>
+  ) : (
+    <a href={href} rel="noopener" target="_blank">
+      {tool}
+    </a>
+  );
+}
 
 export default function Page(): JSX.Element {
   if (!article) {
@@ -65,387 +364,592 @@ export default function Page(): JSX.Element {
   return (
     <ArticleLayout
       article={article}
-      translationHref={`/pl/blog/${PL_SLUG}`}
     >
       <JsonLd data={buildFaqSchema(`/blog/${SLUG}`, FAQ)} />
       <p>
-        Every &quot;best ASO tools&quot; list currently ranking on Google was
-        written by a company that sells one of the tools, and every one of them
-        puts its own product first. That is not the real problem. The real
-        problem is that the prices are wrong. Three of the top-ranking lists
-        still quote AppTweak at $69 per month (it is $79), AppFollow at $111 (it
-        is not), and Appfigures at $29 (it starts at $9.99). Two of them still
-        recommend data.ai, a product that stopped existing in 2024.
+        The best ASO tool is the cheapest one that does the jobs you do every
+        week. This page compares {PRICES.length} tools for the App Store and
+        Google Play: what they cost a month, how many keywords that buys, and
+        whether an AI agent can use them over MCP.
       </p>
       <p>
-        So here is the disclosure up front: we build AppBoard, which is one of
-        the tools below. We have listed it where it honestly fits and said
-        plainly what it does not do. Every price in the table was read off the
-        vendor&apos;s own pricing page in August 2026, and anything we could not
-        verify at the source is marked as unverified rather than guessed.
+        AppBoard is our own product. It is one entry, and it comes last in the
+        tables. We read every price and limit on the vendor&apos;s own page on{" "}
+        {CHECKED_ON} and link that page. We did not test how accurate
+        anyone&apos;s keyword data is, so nothing here ranks the tools by data
+        quality.
       </p>
 
-      <h2>The five jobs an ASO tool has to do</h2>
+      <h2>Top ASO tools by job</h2>
       <p>
-        Before comparing products, be clear about which of these you actually do
-        every week. Most teams need two or three of them, and paying for a
-        platform that does all five is the most common way to overspend.
+        ASO tools cover up to five jobs: keyword research and rank tracking,
+        editing and publishing listings, screenshots, review replies, and market
+        data on rivals. Decide which of them you do every week, then read that
+        row.
       </p>
-      <ol>
-        <li>
-          <strong>Keyword research and rank tracking</strong> - finding phrases
-          worth targeting and watching your position move.
-        </li>
-        <li>
-          <strong>Metadata editing and publishing</strong> - actually changing
-          the title, subtitle, keyword field and description, per language,
-          without living inside two separate consoles.
-        </li>
-        <li>
-          <strong>Creative production</strong> - screenshots, feature graphics
-          and preview videos at the exact sizes each store demands.
-        </li>
-        <li>
-          <strong>Review monitoring and replies</strong> - reading and answering
-          reviews across both stores in one inbox.
-        </li>
-        <li>
-          <strong>Market intelligence</strong> - competitor downloads, revenue
-          estimates and category trends. This is the most expensive category by
-          far and the one most small teams do not need.
-        </li>
-      </ol>
+      <div className="overflow-x-auto">
+        <table className="min-w-[40rem]">
+          <thead>
+            <tr>
+              <th>You need</th>
+              <th>Look at first</th>
+              <th>Why</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>The App Store only, on a Mac</td>
+              <td>Astro</td>
+              <td>$9 a month billed yearly, no limit on apps or keywords</td>
+            </tr>
+            <tr>
+              <td>Rank monitoring on both stores for under $20 a month</td>
+              <td>Applyra, AsoBeast, ASO Studio, AppDrift</td>
+              <td>From $9.99 to $19.99, with room for 1,000 keywords or more</td>
+            </tr>
+            <tr>
+              <td>Many apps</td>
+              <td>Applyra, ASOMaster</td>
+              <td>No limit on the number of apps</td>
+            </tr>
+            <tr>
+              <td>Listing edits in the same tool</td>
+              <td>App Radar, ASO Studio, ASOMap, AppBoard</td>
+              <td>You change the listing where you track it</td>
+            </tr>
+            <tr>
+              <td>Review replies</td>
+              <td>AppFollow</td>
+              <td>A free plan with two sources and 100 replies</td>
+            </tr>
+            <tr>
+              <td>Reports for clients</td>
+              <td>AppTweak, Sonar, ASO Studio</td>
+              <td>
+                A reporting studio from $99, or white-label and branded client
+                reports at $149 and $199
+              </td>
+            </tr>
+            <tr>
+              <td>Your own downloads and revenue</td>
+              <td>Appfigures</td>
+              <td>From $9.99 a month for five apps</td>
+            </tr>
+            <tr>
+              <td>Downloads and revenue of rivals</td>
+              <td>AppTweak, Sensor Tower</td>
+              <td>Estimates from $99 a month, or a custom quote</td>
+            </tr>
+            <tr>
+              <td>Apple Ads</td>
+              <td>MobileAction, SplitMetrics Acquire</td>
+              <td>Both manage campaigns on a free plan</td>
+            </tr>
+            <tr>
+              <td>A weekly report written by an AI agent</td>
+              <td>Applyra, Asodesk, Sonar</td>
+              <td>
+                <a href="#mcp-weekly-reports">Hosted MCP servers</a> with a
+                known cost per report
+              </td>
+            </tr>
+            <tr>
+              <td>Rank data through an API</td>
+              <td>Applyra, AsoBeast</td>
+              <td>The API is part of the $9.99 and $10 plans</td>
+            </tr>
+            <tr>
+              <td>Screenshots only</td>
+              <td>LaunchShots, Mokbi, the AppBoard editor</td>
+              <td>Free editors that run in the browser</td>
+            </tr>
+            <tr>
+              <td>No budget</td>
+              <td>The store consoles and one free plan</td>
+              <td>
+                <a href="#without-paying">What you can do without paying</a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
 
-      <h2>Prices, checked in August 2026</h2>
+      <h2>ASO tool prices and keyword limits</h2>
       <p>
-        Entry price is the number vendors advertise. The quota is the number that
-        decides what you will actually pay six months in, because the entry tier
-        almost always caps you at 500 tracked keywords.
+        Prices are per month on monthly billing, cheapest paid plan first, as
+        listed on {CHECKED_ON}. Local tax can come on top. Read the third column
+        first: many entry plans stop at 500 keywords, so it shows what you pay
+        once your list is real. Every tool covers the App Store and Google Play
+        unless the row says otherwise.
       </p>
-      <table>
-        <thead>
-          <tr>
-            <th>Tool</th>
-            <th>Entry price</th>
-            <th>Entry keyword quota</th>
-            <th>Next tier</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Appfigures</td>
-            <td>$9.99/mo (Connect)</td>
-            <td>25 keywords, 5 apps</td>
-            <td>$44.99, then $149.99</td>
-          </tr>
-          <tr>
-            <td>Astro</td>
-            <td>$9/mo billed yearly</td>
-            <td>Unlimited, iOS only</td>
-            <td>Single tier</td>
-          </tr>
-          <tr>
-            <td>Mobile Action</td>
-            <td>$15/mo (Lite)</td>
-            <td>100 keywords, 5 apps</td>
-            <td>$69, then $239</td>
-          </tr>
-          <tr>
-            <td>ASODesk</td>
-            <td>$59/mo (Pro)</td>
-            <td>700 keywords, 2 apps</td>
-            <td>$159, then $199</td>
-          </tr>
-          <tr>
-            <td>ASOMobile</td>
-            <td>$59/mo (Indie)</td>
-            <td>500 keywords, 5 apps</td>
-            <td>$119, then $229</td>
-          </tr>
-          <tr>
-            <td>App Radar</td>
-            <td>69 EUR/mo (Essentials)</td>
-            <td>500 keywords, 2 apps</td>
-            <td>169 EUR, then 299 EUR</td>
-          </tr>
-          <tr>
-            <td>AppTweak</td>
-            <td>$79/mo (Essential)</td>
-            <td>500 keywords, 1 seat</td>
-            <td>$249, then $499</td>
-          </tr>
-          <tr>
-            <td>AppFollow</td>
-            <td>$179/mo (reported)</td>
-            <td>Free tier: 2 apps, 20 keywords</td>
-            <td>$599 (unverified)</td>
-          </tr>
-          <tr>
-            <td>SplitMetrics</td>
-            <td>Free Starter</td>
-            <td>20,000 keywords</td>
-            <td>$500/mo add-on</td>
-          </tr>
-          <tr>
-            <td>Sensor Tower</td>
-            <td>No public price</td>
-            <td>Quote only</td>
-            <td>Annual contract</td>
-          </tr>
-          <tr>
-            <td>AppBoard</td>
-            <td>Free in beta</td>
-            <td>No cap</td>
-            <td>Self-host at zero cost</td>
-          </tr>
-        </tbody>
-      </table>
+      <div className="overflow-x-auto">
+        <table className="min-w-[44rem]">
+          <thead>
+            <tr>
+              <th>Tool</th>
+              <th>Cheapest paid plan</th>
+              <th>500 tracked keywords</th>
+              <th>Without paying</th>
+            </tr>
+          </thead>
+          <tbody>
+            {PRICES.map((row) => (
+              <tr key={row.tool}>
+                <td>
+                  <ToolLink href={row.href} tool={row.tool} />
+                </td>
+                <td>{row.entryPlan}</td>
+                <td>{row.keywords500}</td>
+                <td>{row.withoutPaying}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
       <p>
-        Two honest caveats about that table. AppFollow&apos;s pricing page did
-        not render for us, so the $179 and $599 figures come from three
-        third-party sources rather than the vendor, and we have marked them
-        accordingly. Sensor Tower publishes nothing at all; the figures you see
-        quoted elsewhere, anywhere from $500 per month to $150,000 per year, are
-        other people&apos;s estimates and none of them are sourced. If you need
-        Sensor Tower, you are going to a sales call.
+        Paying for a year is cheaper almost everywhere. AppTweak Essential drops
+        from $99 to $79 a month, MobileAction Basic from $69 to $59, App Radar
+        Essentials from 69 to 58 euros and AppFollow ASO from $29 to $19.
+      </p>
+      <p>
+        Quotas are not counted the same way. App Radar counts keywords across
+        all your apps and countries, and counts an app on both stores as two
+        apps. AsoBeast counts one phrase in five countries as five. Ask the
+        vendor before you compare two numbers.
       </p>
 
-      <h2>What each tool is genuinely best at</h2>
+      <h2>What each tool is good at</h2>
 
       <h3>AppTweak</h3>
       <p>
-        The deepest keyword dataset on both stores, covering more than 100
-        countries, with a reporting studio that agencies lean on for client
-        decks. It is the default choice when keyword data quality is the thing
-        you are buying. The Essential tier at 500 keywords is tight for anything
-        beyond a single app in a couple of markets, so budget for $249.
+        AppTweak fits teams that have to report on ASO. Essential includes a
+        reporting studio, search volume history for Apple and Google Play, and
+        download and revenue estimates, with six months of history and one seat.
+        Grow, at $299 a month, adds installs per keyword and alerts by Slack and
+        email. Expand, at $599, goes back two years.
+      </p>
+      <p>
+        Is it better value than the others? For about 500 keywords you pay $59
+        at ASOMobile, $69 at MobileAction, 69 euros at App Radar, $99 at
+        AppTweak and $149.99 at Appfigures. The AppTweak price makes sense if
+        you use the estimates and the reports. For rank tracking alone there are
+        cheaper plans.
       </p>
 
       <h3>App Radar</h3>
       <p>
-        The one big platform that lets you edit and publish metadata in the same
-        place you track it, which removes a genuinely annoying copy-and-paste
-        loop between a dashboard and two consoles. Pricing is in euros and the
-        trial requires a card.
+        App Radar, which belongs to SplitMetrics, puts keyword tracking, listing
+        edits and review replies in one tool. One app in one store counts as one
+        app, so a product on iOS and Android fills both slots of Essentials. API
+        access costs extra, from 199 euros.
       </p>
 
       <h3>Appfigures</h3>
       <p>
-        The cheapest credible entry into paid ASO, and the only mainstream tool
-        that puts revenue, downloads and keyword ranks on the same dashboard.
-        The tier ladder is long, which is good if you grow slowly and annoying if
-        you need one feature that sits three tiers up.
+        Appfigures collects your own downloads, revenue, subscriptions and ad
+        spend in one dashboard. Keywords start one plan up: 100 on Monitor for
+        $44.99 a month, 500 on Optimize for $149.99. Following competitors
+        starts on Boost, at $399.99.
       </p>
 
-      <h3>Mobile Action</h3>
+      <h3>MobileAction</h3>
       <p>
-        Strongest when your organic and paid strategies are linked, because its
-        Apple Ads campaign management is free up to $10,000 in monthly ad spend.
-        If you run Apple Search Ads at all, this changes the maths.
-      </p>
-
-      <h3>ASODesk and ASOMobile</h3>
-      <p>
-        Both sit in the $59 entry bracket with good review-reply tooling and
-        generous keyword quotas relative to price. ASOMobile has the most usable
-        free tier of any paid vendor: 20 keywords, 2 apps, 100 replies, no card
-        required. Both are a sensible middle ground if AppTweak is too expensive
-        and Appfigures is too thin.
+        MobileAction is worth a look if you buy Apple Ads: its campaign tool is
+        free up to $10,000 of ad spend a month. The ASO plans climb fast, from
+        $15 for 100 keywords to $69 for 500 and $239 for 1,500.
       </p>
 
       <h3>AppFollow</h3>
       <p>
-        Built around review management first and keyword tracking second. If you
-        have a large portfolio and a support team answering reviews, its reply
-        automation is the reason to buy it, not its ASO data.
+        AppFollow is built around reviews. The free plan has two sources, 100
+        manual replies, 500 keywords and seven days of history. Review
+        translation, CSV export and a year of history start on Essential, at
+        $179 a month.
+      </p>
+
+      <h3>Asodesk and ASOMobile</h3>
+      <p>
+        Both start at $59 a month and keep a free plan. Asodesk gives you 700
+        keywords on two apps, and has separate plans for review replies and for
+        AI access. ASOMobile gives you 500 keywords on five apps. Its free plan
+        needs no card and covers two apps, 20 keywords and 100 review replies.
+      </p>
+
+      <h3>Astro, and what to use for Android</h3>
+      <p>
+        Astro is a Mac app for the App Store: 90+ countries, unlimited apps and
+        keywords, $108 a year. It does not cover Google Play. If you also ship
+        on Android, look at ASOMaster, another desktop app, or at Applyra and
+        AsoBeast in the browser.
+      </p>
+
+      <h3>Applyra and AsoBeast</h3>
+      <p>
+        Two inexpensive trackers for both stores. Applyra has one paid plan with
+        no keyword limit, under a fair use rule. AsoBeast puts every feature in
+        both of its plans, and its code is under AGPL-3.0, so you can host it
+        yourself for free.
+      </p>
+
+      <h3>Sonar</h3>
+      <p>
+        Sonar sells keyword, competitor and revenue data for both stores and is
+        made to be used from an AI agent. It drafts your title, subtitle and
+        keyword field. You paste them into the consoles yourself.
+      </p>
+
+      <h3>ASO Studio, ASOMap and AppDrift</h3>
+      <p>
+        All three track keywords and publish listings. ASO Studio has a web app
+        and a Mac app. Its $9 Connector plan answers questions from an AI
+        assistant but does not track ranks on its own, so for tracking you need
+        Indie. ASOMap also covers RuStore, and its free plan checks 25 keywords
+        every three days. ASOMap and AppDrift make screenshots too.
+      </p>
+
+      <h3>ASO.dev</h3>
+      <p>
+        ASO.dev is a desktop app for people who spend their day in App Store
+        Connect and Play Console. It handles metadata, prices, releases and bulk
+        media uploads for $19 per seat. Keyword tracking needs Indie, at $39,
+        and works for the App Store only.
       </p>
 
       <h3>Sensor Tower</h3>
       <p>
-        Market intelligence, not day-to-day ASO. You buy Sensor Tower to know
-        what a competitor earned last quarter, not to fix your subtitle. If your
-        job is shipping a listing next week, this is the wrong product.
+        Sensor Tower sells market data by custom quote. You buy it to see what a
+        rival earns, not to improve a subtitle.
       </p>
 
       <h3>SplitMetrics</h3>
       <p>
-        Store listing A/B testing at scale. The Starter tier is free with no time
-        limit, which makes it worth having in the stack even if you never buy the
-        $500 per month App Intelligence add-on.
+        Two products under one name.{" "}
+        <a
+          href="https://splitmetrics.com/acquire/pricing/"
+          rel="noopener"
+          target="_blank"
+        >
+          Acquire
+        </a>{" "}
+        manages Apple Ads and is free up to $25,000 of ad spend a month.{" "}
+        <a
+          href="https://splitmetrics.com/optimize/"
+          rel="noopener"
+          target="_blank"
+        >
+          Optimize
+        </a>{" "}
+        runs A/B tests of a store page and is sold through a demo.
       </p>
 
-      <h3>Astro</h3>
+      <h3>LaunchShots and Mokbi</h3>
       <p>
-        A native macOS app for iOS-only developers, $9 per month billed annually,
-        unlimited keywords, 60 or more countries. If you ship on the App Store
-        only and you live on a Mac, this is the best value in the whole list.
-      </p>
-
-      <h3>Launch Shots and Mokbi</h3>
-      <p>
-        Both attack the creative half of ASO: screenshots, store copy and
-        publishing to both stores. Launch Shots has a free tier that gives you
-        one publish credit per month with no watermark. Mokbi is free forever for
-        the editor itself and charges from 29.99 euros per month once you want to
-        publish. Neither does keyword research, and neither pretends to.
+        These two make screenshots.{" "}
+        <a href="https://launchshots.app/" rel="noopener" target="_blank">
+          LaunchShots
+        </a>{" "}
+        is free, needs no account and adds no watermark.{" "}
+        <a href="https://mokbi.com/" rel="noopener" target="_blank">
+          Mokbi
+        </a>{" "}
+        is free to design in. Unlimited exports, translation and publishing to
+        both stores start at 29.99 euros a month. For the sizes each store asks
+        for, see our{" "}
+        <Link href="/blog/app-store-screenshot-sizes">
+          list of screenshot sizes
+        </Link>
+        .
       </p>
 
       <h3>AppBoard</h3>
       <p>
-        We built AppBoard for the case none of the above covers cheaply: editing
-        and publishing the same listing to both stores, per language, with a
-        change history you can diff and roll back like code. It includes a{" "}
-        <a href={`${APP_URL}/editor`}>free browser-based screenshot editor</a>{" "}
-        that exports at exact store dimensions, review management, and AI
-        drafting that runs on your own OpenRouter key. It is free while in beta
-        and source-available under the PolyForm Noncommercial License, so you can
-        self-host it.
+        Our product. You edit and publish both listings per language, with a
+        change history you can roll back, answer reviews, and track up to 80
+        keywords per market and app. It is free while in beta. The{" "}
+        <a href={`${APP_URL}/editor`}>screenshot editor</a> and the{" "}
+        <a href={`${APP_URL}/aso-check`}>ASO check-up</a> work without an
+        account.
       </p>
       <p>
-        Where it is not the right pick: it does not sell competitor download or
-        revenue estimates, and its keyword data is not a substitute for
-        AppTweak&apos;s if market-level keyword volume is the thing you are
-        paying for. If your ASO job is mostly research, buy a research tool.
+        Where it is the wrong pick: it has no download or revenue estimates for
+        rivals, it checks positions within the top 50 only, and its code is
+        source-available under the PolyForm Noncommercial License, so hosting it
+        yourself is for personal and non-commercial use. If research is most of
+        your work, buy a research tool.
       </p>
 
-      <h2>Tools that no longer exist</h2>
+      <h2 id="mcp">ASO tools an AI agent can use over MCP</h2>
       <p>
-        Check any comparison article against this list before trusting the rest
-        of it.
+        MCP is the protocol that lets Claude, ChatGPT, Cursor and other
+        assistants call a tool directly. Check three things: where the server
+        runs, what it can change, and what it costs. The table starts with
+        servers that only read and ends with servers that can change your
+        listing. It is based on the vendors&apos; own pages. We did not connect
+        the servers.
+      </p>
+      <div className="overflow-x-auto">
+        <table className="min-w-[44rem]">
+          <thead>
+            <tr>
+              <th>MCP server</th>
+              <th>Runs</th>
+              <th>What it can change</th>
+              <th>Cost per month</th>
+            </tr>
+          </thead>
+          <tbody>
+            {MCP_SERVERS.map((row) => (
+              <tr key={row.tool}>
+                <td>
+                  <ToolLink href={row.href} tool={row.tool} />
+                </td>
+                <td>{row.runs}</td>
+                <td>{row.writes}</td>
+                <td>{row.cost}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Sensor Tower has{" "}
+        <a
+          href="https://sensortower.com/blog/introducing-the-sensor-tower-mcp-server"
+          rel="noopener"
+          target="_blank"
+        >
+          an MCP server
+        </a>{" "}
+        too, as an extra product for customers who qualify.
+      </p>
+
+      <h3 id="mcp-weekly-reports">
+        Which ASO MCP tools are worth paying for if you want weekly reports?
+      </h3>
+      <p>
+        Pay when three things are true. The tool stores your ranks every day, so
+        there is a last week to compare with. The server is hosted, so a
+        scheduled run works while your computer is off. And you can work out
+        what one report costs.
       </p>
       <ul>
         <li>
-          <strong>data.ai</strong> (formerly App Annie) was acquired by Sensor
-          Tower in March 2024 and retired as a brand.
+          <strong>Applyra, $9.99 a month.</strong> The cheapest paid plan here
+          that meets all three on both stores. Claude and ChatGPT sign in
+          without a key, and you get 10,000 requests a month. AsoBeast costs $10
+          and charges nothing per call, but it connects with a token, so use a
+          client where you can set one.
         </li>
         <li>
-          <strong>StoreMaven</strong> no longer operates as an independent
-          product, though its research is still widely cited.
+          <strong>Asodesk, free or $59 a month.</strong> It has a ready-made
+          weekly brief that costs up to 84 credits. The 300 credits of the free
+          plan cover three of those a month, for one app.
         </li>
         <li>
-          <strong>Checkaso</strong> appears to be gone; the domain no longer
-          resolves. Prices for it still circulate.
+          <strong>Sonar, $29 a month.</strong> Its docs contain a weekly review
+          prompt and the steps to schedule it in the cloud. The plan covers 10
+          apps.
+        </li>
+        <li>
+          <strong>AppTweak, if you already pay for it.</strong> The server is
+          part of the plan. On Essential it stops after 100 credits and starts
+          again when they reset, 24 hours later.
+        </li>
+        <li>
+          <strong>AppFollow, if the report is about reviews.</strong> It works
+          on the free plan. History goes back seven days there, so do not skip a
+          week.
+        </li>
+        <li>
+          <strong>Appfigures, if the report is about your own sales.</strong>{" "}
+          Reading downloads and revenue of your own apps adds no data cost.
         </li>
       </ul>
-
-      <h2>The free stack that actually works</h2>
       <p>
-        You can run competent ASO for a first app without paying anyone. The
-        pieces exist, they are just scattered:
+        For this job, skip the servers that run on your computer. Astro,
+        ASOMaster, ASO.dev, AppDrift and AppBoard answer only while it is on.
+        And if a fixed summary by email is enough, try the email reports of the
+        tool you have first. You may not need an agent for it.
       </p>
+
+      <h3>Before you connect a server that can publish</h3>
       <ul>
         <li>
-          <strong>App Store Connect</strong> for impressions, product page
-          views, conversion rate and Product Page Optimization tests.
+          Start with read access. Research and reports need nothing more.
         </li>
         <li>
-          <strong>Google Play Console</strong> for acquisition reports and Store
-          Listing Experiments.
+          Look for a preview and an approval step, and keep your assistant set
+          to ask before every call that writes.
         </li>
         <li>
-          <strong>Apple Ads Search Match</strong> as a keyword discovery source:
-          run a small campaign and read which search terms Apple matched you to.
-          This is real Apple data, not a model.
-        </li>
-        <li>
-          <strong>Google Keyword Planner and Google Trends</strong> for
-          directional demand and seasonality.
-        </li>
-        <li>
-          A free editor for the visuals, and a free tier of one tracker for rank
-          history.
+          Reviews are text from strangers. An agent that can publish must not
+          follow instructions it finds in a review.
         </li>
       </ul>
       <p>
-        The gap in that stack is history and speed, not capability. Consoles show
-        you today; they do not show you what your rank did over the last ninety
-        days. That is the moment a paid tracker starts earning its price. Our{" "}
+        This goes for our server too. It has 34 tools, runs on your computer
+        over STDIO, and publishes to both stores as soon as the agent calls the
+        tool. There is no hosted version.
+      </p>
+
+      <h2>How ASO tools charge</h2>
+      <ul>
+        <li>
+          <strong>By apps and keywords</strong>, like most tools here. If every
+          country counts, 100 phrases in five countries are 500 keywords. That
+          is the whole quota of AppTweak Essential, App Radar Essentials,
+          ASOMobile Indie or MobileAction Basic, and the next plan costs two to
+          three and a half times as much.
+        </li>
+        <li>
+          <strong>At a flat price.</strong> Astro, Applyra and ASOMaster set no
+          keyword limit.
+        </li>
+        <li>
+          <strong>Per seat.</strong> ASO.dev charges for each person. The
+          AppTweak plans with a public price include one seat.
+        </li>
+        <li>
+          <strong>By credits.</strong> API and MCP calls often draw on a
+          separate allowance. Look up the price of the calls you would make
+          every week.
+        </li>
+        <li>
+          <strong>By quote.</strong> Sensor Tower, and the enterprise plans of
+          other vendors.
+        </li>
+      </ul>
+      <p>
+        So count your own list first: apps, times countries, times phrases per
+        country. Then price the plan that number lands in, not the first plan on
+        the page.
+      </p>
+
+      <h2 id="without-paying">What you can do without a paid tool</h2>
+      <ul>
+        <li>
+          <a
+            href="https://developer.apple.com/app-store-connect/analytics/"
+            rel="noopener"
+            target="_blank"
+          >
+            Analytics in App Store Connect
+          </a>{" "}
+          shows impressions, downloads and conversion rate by source, App Store
+          search included.{" "}
+          <a
+            href="https://developer.apple.com/app-store/product-page-optimization/"
+            rel="noopener"
+            target="_blank"
+          >
+            Product page optimization
+          </a>{" "}
+          tests up to three alternative versions of your icon, screenshots and
+          previews.
+        </li>
+        <li>
+          <a
+            href="https://support.google.com/googleplay/android-developer/answer/12053285?hl=en"
+            rel="noopener"
+            target="_blank"
+          >
+            Store listing experiments
+          </a>{" "}
+          in Play Console test the icon, feature graphic and screenshots, and
+          the descriptions too.
+        </li>
+        <li>
+          <a
+            href="https://ads.apple.com/app-store/best-practices/keywords"
+            rel="noopener"
+            target="_blank"
+          >
+            Apple Ads
+          </a>{" "}
+          shows how popular a keyword is in App Store search, and Search Match
+          finds search terms for you. You pay for taps, so set a small budget.
+        </li>
+        <li>
+          <a
+            href="https://support.google.com/google-ads/answer/7337243?hl=en"
+            rel="noopener"
+            target="_blank"
+          >
+            Google Keyword Planner
+          </a>{" "}
+          estimates monthly searches on Google, not on Google Play. Treat it as
+          a hint.
+        </li>
+        <li>
+          Our <a href={`${APP_URL}/aso-check`}>free ASO check-up</a> covers the
+          App Store and Google Play in 30 storefronts and gives you a report
+          link to share. Its scores are sent to us.
+        </li>
+        <li>
+          Free plans that track ranks: AppFollow (500 keywords, seven days of
+          history), Asodesk (200, after a 7-day trial), ASOMap (25), ASOMobile
+          (20), Applyra and AppDrift (5 each).
+        </li>
+      </ul>
+      <p>
+        What the consoles do not show is your position for a phrase over time.
+        That is what you pay a tracker for. Our{" "}
         <Link href="/blog/keyword-research-for-apps">
           keyword research workflow for apps
         </Link>{" "}
-        walks through doing this without a $300 subscription.
+        shows how far you get without one.
       </p>
 
-      <h2>The quota trap</h2>
-      <p>
-        Advertised entry prices are almost meaningless because of one number: the
-        keyword quota. A realistic tracking list for one app in five markets is
-        roughly 100 keywords per market, so 500 keywords. That is exactly the cap
-        on AppTweak Essential, App Radar Essentials and ASOMobile Indie. Add a
-        second app or a sixth market and you are on the next tier, which is three
-        to four times the price, not twenty percent more.
-      </p>
-      <p>
-        Before you buy, count your real list: apps, multiplied by markets,
-        multiplied by keywords per market. Then price the tier that number lands
-        in, not the tier on the pricing page hero. Also check whether the vendor
-        requires an annual commitment, because several of the mid-market
-        platforms do, and whether renewal pricing is fixed.
-      </p>
+      <h2>Names that are out of date</h2>
+      <ul>
+        <li>
+          <strong>data.ai</strong>, once called App Annie, belongs to Sensor
+          Tower, which{" "}
+          <a
+            href="https://www.prnewswire.com/news-releases/sensor-tower-acquires-market-intelligence-platform-dataai-302090806.html"
+            rel="noopener"
+            target="_blank"
+          >
+            announced the purchase on March 18, 2024
+          </a>
+          . The data.ai site is now a sign-in page with a notice about the sale.
+        </li>
+        <li>
+          <strong>Checkaso</strong>: its domain, checkaso.io, did not resolve
+          when we checked.
+        </li>
+      </ul>
 
-      <h2>Which one should you buy</h2>
-      <table>
-        <thead>
-          <tr>
-            <th>Your situation</th>
-            <th>Reasonable pick</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>One app, no budget</td>
-            <td>Consoles plus Apple Ads Search Match plus a free tier</td>
-          </tr>
-          <tr>
-            <td>One app, iOS only, macOS user</td>
-            <td>Astro at $9/mo</td>
-          </tr>
-          <tr>
-            <td>Both stores, want editing and publishing in one place</td>
-            <td>App Radar or AppBoard</td>
-          </tr>
-          <tr>
-            <td>Keyword data quality is the purchase</td>
-            <td>AppTweak</td>
-          </tr>
-          <tr>
-            <td>Running Apple Search Ads</td>
-            <td>Mobile Action</td>
-          </tr>
-          <tr>
-            <td>Large portfolio, review load is the pain</td>
-            <td>AppFollow</td>
-          </tr>
-          <tr>
-            <td>You only need screenshots</td>
-            <td>A dedicated editor, not a platform</td>
-          </tr>
-          <tr>
-            <td>You need competitor revenue estimates</td>
-            <td>Sensor Tower, and budget for a sales call</td>
-          </tr>
-        </tbody>
-      </table>
-
-      <h2>Before you subscribe, do this</h2>
+      <h2>Before you subscribe</h2>
       <p>
-        Run one trial at a time and give it a specific job. Pick three keywords
-        you already rank for and check whether the tool&apos;s reported position
-        matches what you see searching manually on a clean device in that
-        storefront. If a vendor&apos;s ranks disagree with reality on keywords
-        you can verify by hand, its volume estimates on keywords you cannot
-        verify are not worth paying for either.
+        Take one trial at a time and test it on something you can check. Pick
+        three phrases you already rank for, search for them on a phone set to
+        that country&apos;s store, and compare the positions. If they are far
+        off, do not pay for the numbers you cannot check.
       </p>
       <p>
-        Then check the boring part: can you export your keyword list, and does
-        the tool cover the specific fields each store gives you? The character
-        limits and field structures differ more than people expect, which we
-        broke down field by field in{" "}
+        Then make sure you can export your keyword list, and that the tool knows
+        the fields of both stores. Apple has a{" "}
+        <a
+          href="https://developer.apple.com/app-store/search/"
+          rel="noopener"
+          target="_blank"
+        >
+          keyword field of 100 characters
+        </a>
+        , Google Play has none. We list the differences in{" "}
         <Link href="/blog/app-store-vs-google-play-metadata">
           App Store vs Google Play metadata
         </Link>
-        . A tool that models only Apple&apos;s keyword field will not help much
-        on Google Play, where there is no keyword field at all.
+        .
+      </p>
+      <p>
+        If nobody on your team will open the dashboard every week, a person may
+        be the better purchase. See{" "}
+        <Link href="/blog/app-store-optimization-services">
+          what ASO services cost
+        </Link>{" "}
+        and when they pay off.
       </p>
 
       <h2>Frequently asked questions</h2>
@@ -457,10 +961,10 @@ export default function Page(): JSX.Element {
       ))}
 
       <p>
-        If you want to see what listing management looks like without a
-        subscription, AppBoard is free while it is in beta and you can{" "}
-        <Link href="/pricing">check the planned pricing</Link> before you invest
-        any time in it.
+        AppBoard is free while it is in beta. The{" "}
+        <Link href="/pricing">pricing page</Link> shows the plans we have in
+        mind, and the <Link href="/docs/research">research guide</Link> lists
+        its limits.
       </p>
     </ArticleLayout>
   );
