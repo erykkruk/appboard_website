@@ -255,6 +255,27 @@ body {
   overflow-wrap: anywhere;
 }
 
+/*
+ * A table that scrolls sideways has the room for whole words, so a tool name
+ * stays readable instead of breaking after a few letters.
+ */
+.prose .overflow-x-auto th,
+.prose .overflow-x-auto td {
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 40rem) {
+  .prose > table {
+    display: block;
+    overflow-x: auto;
+  }
+
+  .prose > table th,
+  .prose > table td {
+    overflow-wrap: break-word;
+  }
+}
+
 .prose th {
   text-align: left;
   font-weight: 600;
