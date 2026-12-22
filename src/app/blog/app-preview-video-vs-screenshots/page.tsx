@@ -34,7 +34,7 @@ const IMAGES = [
 const FAQ: FaqEntry[] = [
   {
     answer:
-      "A/B testing vendors report install conversion lifts of about 16 percent (SplitMetrics) up to 20 to 35 percent (StoreMaven). That is vendor data rather than peer-reviewed research, so treat it as directional. The effect depends heavily on category: games gain the most, while several finance and productivity tests show conversion dropping by 3 to 7 percent, because a video is a slower way to say what one captioned frame says instantly.",
+      "A/B testing vendors report install conversion lifts of about 16 percent on average from optimizing app previews (SplitMetrics), and of 20 percent in the App Store and 35 percent on Google Play from adding a video (StoreMaven). That is vendor data rather than peer-reviewed research, so treat it as directional. The effect depends heavily on category: games gain the most, while some guides advise against video for finance and productivity apps, because a video is a slower way to say what one captioned frame says instantly.",
     question: "Does an app preview video increase installs?",
   },
   {
@@ -87,7 +87,7 @@ export default function Page(): JSX.Element {
         <li>
           In the stores the effect is smaller: roughly{" "}
           <strong>+5% to +30% install conversion</strong>, category dependent.
-          Games gain most, some finance and productivity tests come out negative.
+          Games gain most.
         </li>
         <li>
           An App Store preview autoplays in search results. Google says a Play
@@ -150,8 +150,12 @@ export default function Page(): JSX.Element {
         you installs where a bad ad is merely ignored.
       </p>
       <p>
-        SplitMetrics reports about <strong>+16%</strong> from adding an App Store
-        preview, StoreMaven puts it at <strong>+20% to +35%</strong>. A strong
+        SplitMetrics reports about <strong>+16%</strong>{" "}
+        on average from
+        optimizing app previews. StoreMaven&apos;s tests put adding a video at{" "}
+        <strong>+20%</strong> in the App Store and <strong>+35%</strong>{" "}
+        on Google
+        Play. A strong
         static set is worth a similar amount on its own, so video is additive to
         good screenshots, not a replacement. By category, AppFollow&apos;s
         directional ranges:
@@ -191,8 +195,7 @@ export default function Page(): JSX.Element {
         </tbody>
       </table>
       <p>
-        Several testing shops also report video <em>hurting</em> conversion in
-        finance and productivity by 3 to 7 percent. The rule: video wins when
+        Some ASO guides advise against video for finance and productivity apps. The rule: video wins when
         your app is something to watch, and loses when it is something to use.
       </p>
 
@@ -259,7 +262,7 @@ export default function Page(): JSX.Element {
       <ul>
         <li>Public videos, though playlists can be unlisted.</li>
         <li>Monetization off, embeddable, owned by your app or game.</li>
-        <li>No Shorts, no live videos.</li>
+        <li>No live videos, each video under 30 minutes.</li>
         <li>
           Games: uploaded within 90 days to show on the listing, 21 days for the
           Games tab, 180 days for the Apps tab.
@@ -273,8 +276,8 @@ export default function Page(): JSX.Element {
         </li>
       </ul>
       <p>
-        Play Console then reports viewers, click-through and installs over 28
-        days. A live example:{" "}
+        Play Console then reports unique viewers, unique users who clicked install,
+        update or open, and the click-through rate over the last 28 days. A live example:{" "}
         <a
           href="https://play.google.com/store/apps/details?id=tech.ravenlab.buzzin"
           rel="noopener"

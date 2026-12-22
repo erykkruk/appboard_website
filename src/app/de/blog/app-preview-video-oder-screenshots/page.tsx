@@ -36,7 +36,7 @@ const IMAGES = [
 const FAQ: FaqEntry[] = [
   {
     answer:
-      "Anbieter von A/B-Testing-Plattformen berichten von einem Conversion-Plus von rund 16 Prozent (SplitMetrics) bis 20 bis 35 Prozent (StoreMaven). Das sind Herstellerdaten und keine begutachtete Forschung, also nur als Richtung zu verstehen. Der Effekt hängt stark von der Kategorie ab: Spiele gewinnen am meisten, während mehrere Tests in Finanzen und Produktivität einen Rückgang von 3 bis 7 Prozent zeigen, weil ein Video langsamer erklärt als ein einziger beschrifteter Screenshot.",
+      "Anbieter von A/B-Testing-Plattformen berichten von einem Conversion-Plus von im Schnitt rund 16 Prozent durch optimierte App Previews (SplitMetrics) sowie von 20 Prozent im App Store und 35 Prozent bei Google Play durch ein hinzugefügtes Video (StoreMaven). Das sind Herstellerdaten und keine begutachtete Forschung, also nur als Richtung zu verstehen. Der Effekt hängt stark von der Kategorie ab: Spiele gewinnen am meisten, während manche Ratgeber bei Finanz- und Produktivitäts-Apps von Video abraten, weil ein Video langsamer erklärt als ein einziger beschrifteter Screenshot.",
     question: "Erhöht ein App Preview Video die Installationen?",
   },
   {
@@ -92,8 +92,7 @@ export default function Page(): JSX.Element {
           <li>
             In den Stores ist der Effekt kleiner: etwa{" "}
             <strong>plus 5 bis 30 Prozent Installations-Conversion</strong>, je
-            nach Kategorie. Spiele gewinnen am meisten, manche Tests in Finanzen
-            und Produktivität fallen negativ aus.
+            nach Kategorie. Spiele gewinnen am meisten.
           </li>
           <li>
             Ein App Preview läuft in den Suchergebnissen. Ein Google-Play-Video
@@ -159,8 +158,10 @@ export default function Page(): JSX.Element {
         Installationen, während eine schlechte Anzeige nur ignoriert wird.
       </p>
       <p>
-        SplitMetrics nennt rund <strong>+16%</strong> durch ein App Preview,
-        StoreMaven <strong>+20% bis +35%</strong>. Ein starker statischer Satz ist
+        SplitMetrics nennt im Schnitt rund <strong>+16%</strong> durch die
+        Optimierung von App Previews. Die Tests von StoreMaven ergeben für ein
+        hinzugefügtes Video <strong>+20%</strong> im App Store und{" "}
+        <strong>+35%</strong> bei Google Play. Ein starker statischer Satz ist
         für sich genommen ähnlich viel wert, Video ergänzt also gute Screenshots,
         statt sie zu ersetzen. Nach Kategorien, Richtwerte von AppFollow:
       </p>
@@ -199,8 +200,8 @@ export default function Page(): JSX.Element {
         </tbody>
       </table>
       <p>
-        Mehrere Testanbieter berichten außerdem, dass Video die Conversion in
-        Finanzen und Produktivität um 3 bis 7 Prozent <em>senkt</em>. Die Regel:
+        Manche ASO-Ratgeber raten bei Finanz- und Produktivitäts-Apps von Video
+        ab. Die Regel:
         Video gewinnt, wenn Ihre App etwas zum Zusehen ist, und verliert, wenn
         sie etwas zum Benutzen ist.
       </p>
@@ -275,7 +276,7 @@ export default function Page(): JSX.Element {
           Monetarisierung aus, Einbetten erlaubt, im Besitz Ihrer App oder Ihres
           Spiels.
         </li>
-        <li>Keine Shorts, keine Livevideos.</li>
+        <li>Keine Livevideos, jedes Video kürzer als 30 Minuten.</li>
         <li>
           Spiele: hochgeladen in den letzten 90 Tagen für den Eintrag, 21 Tage
           für den Tab Spiele, 180 Tage für den Tab Apps.
@@ -287,8 +288,9 @@ export default function Page(): JSX.Element {
         <li>Eine Playlist für eine App, mehrere für ein Spiel.</li>
       </ul>
       <p>
-        Die Play Console berichtet dann Zuschauer, Klickrate und Installationen
-        über 28 Tage. Ein Beispiel:{" "}
+        Die Play Console zeigt dann einzelne Zuschauer, einzelne Nutzer mit Klick
+        auf Installieren, Aktualisieren oder Öffnen und die Klickrate der letzten
+        28 Tage. Ein Beispiel:{" "}
         <a
           href="https://play.google.com/store/apps/details?id=tech.ravenlab.buzzin"
           rel="noopener"

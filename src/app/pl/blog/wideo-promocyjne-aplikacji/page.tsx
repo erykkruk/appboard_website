@@ -35,7 +35,7 @@ const IMAGES = [
 const FAQ: FaqEntry[] = [
   {
     answer:
-      "Testy platform A/B mówią o wzroście konwersji na instalację rzędu 16 procent (SplitMetrics) do 20-35 procent (StoreMaven). To dane producentów narzędzi, nie badania recenzowane, więc traktuj je kierunkowo. Efekt bardzo mocno zależy od kategorii: gry zyskują najwięcej, a w finansach i produktywności część testów pokazuje spadek konwersji o 3 do 7 procent, bo wideo jest wolniejszym sposobem powiedzenia tego, co jedna podpisana klatka mówi od razu.",
+      "Testy platform A/B mówią o wzroście konwersji na instalację średnio o około 16 procent po optymalizacji App Preview (SplitMetrics) oraz o 20 procent w App Store i 35 procent w Google Play po dodaniu filmu (StoreMaven). To dane producentów narzędzi, nie badania recenzowane, więc traktuj je kierunkowo. Efekt bardzo mocno zależy od kategorii: gry zyskują najwięcej, a część poradników odradza wideo w finansach i produktywności, bo wideo jest wolniejszym sposobem powiedzenia tego, co jedna podpisana klatka mówi od razu.",
     question: "Czy wideo promocyjne zwiększa liczbę instalacji aplikacji?",
   },
   {
@@ -91,8 +91,7 @@ export default function Page(): JSX.Element {
         <li>
           W sklepach efekt jest mniejszy: mniej więcej{" "}
           <strong>od 5 do 30 procent wzrostu konwersji na instalację</strong>,
-          zależnie od kategorii. Gry zyskują najwięcej, część testów w finansach
-          i produktywności wychodzi na minus.
+          zależnie od kategorii. Gry zyskują najwięcej.
         </li>
         <li>
           App Preview odtwarza się w wynikach wyszukiwania App Store. Film z
@@ -155,8 +154,9 @@ export default function Page(): JSX.Element {
         instalacje, podczas gdy słaba reklama zostaje zignorowana.
       </p>
       <p>
-        SplitMetrics podaje około <strong>+16%</strong> po dodaniu App Preview,
-        StoreMaven <strong>+20% do +35%</strong>. Dobry zestaw statycznych zrzutów
+        SplitMetrics podaje średnio około <strong>+16%</strong> po optymalizacji
+        App Preview. Testy StoreMaven dają po dodaniu filmu <strong>+20%</strong>{" "}
+        w App Store i <strong>+35%</strong> w Google Play. Dobry zestaw statycznych zrzutów
         jest wart podobnie sam z siebie, więc wideo jest dodatkiem do dobrych
         zrzutów, a nie ich zamiennikiem. W rozbiciu na kategorie, kierunkowe
         przedziały AppFollow:
@@ -196,8 +196,7 @@ export default function Page(): JSX.Element {
         </tbody>
       </table>
       <p>
-        Kilka firm testowych raportuje też, że wideo <em>szkodzi</em> konwersji w
-        finansach i produktywności, o 3 do 7 procent. Zasada: wideo wygrywa,
+        Część poradników ASO odradza wideo w finansach i produktywności. Zasada: wideo wygrywa,
         kiedy Twoja aplikacja jest czymś do oglądania, a przegrywa, kiedy jest
         czymś do używania.
       </p>
@@ -271,7 +270,7 @@ export default function Page(): JSX.Element {
           Monetyzacja wyłączona, możliwość osadzania włączona, własność Twojej
           aplikacji lub gry.
         </li>
-        <li>Bez Shorts i bez transmisji na żywo.</li>
+        <li>Bez transmisji na żywo, każdy film krótszy niż 30 minut.</li>
         <li>
           Gry: wgrane w ciągu 90 dni, żeby pokazać się na karcie produktu, 21 dni
           dla zakładki Gry, 180 dni dla zakładki Aplikacje.
@@ -283,8 +282,9 @@ export default function Page(): JSX.Element {
         <li>Jedna playlista dla aplikacji, kilka playlist lub kanałów dla gry.</li>
       </ul>
       <p>
-        Play Console raportuje potem oglądających, klikalność i instalacje w oknie
-        28 dni. Żywy przykład:{" "}
+        Play Console pokazuje potem unikalnych widzów, unikalnych użytkowników,
+        którzy kliknęli Zainstaluj, Aktualizuj lub Otwórz, oraz klikalność z
+        ostatnich 28 dni. Żywy przykład:{" "}
         <a
           href="https://play.google.com/store/apps/details?id=tech.ravenlab.buzzin"
           rel="noopener"

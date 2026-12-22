@@ -36,7 +36,7 @@ const IMAGES = [
 const FAQ: FaqEntry[] = [
   {
     answer:
-      "Las plataformas de tests A/B publican subidas de conversión a instalación de alrededor del 16 por ciento (SplitMetrics) hasta el 20 o 35 por ciento (StoreMaven). Son datos de proveedores, no investigación revisada, así que tómalos como orientación. El efecto depende mucho de la categoría: los juegos son los que más ganan, mientras que varios tests en finanzas y productividad muestran caídas del 3 al 7 por ciento, porque un vídeo tarda más en decir lo que una sola captura con texto dice al instante.",
+      "Las plataformas de tests A/B publican subidas de conversión a instalación de alrededor del 16 por ciento de media al optimizar los vídeos de presentación (SplitMetrics), y del 20 por ciento en App Store y el 35 por ciento en Google Play al añadir un vídeo (StoreMaven). Son datos de proveedores, no investigación revisada, así que tómalos como orientación. El efecto depende mucho de la categoría: los juegos son los que más ganan, mientras que algunas guías desaconsejan el vídeo en apps de finanzas y productividad, porque un vídeo tarda más en decir lo que una sola captura con texto dice al instante.",
     question: "¿Un vídeo de presentación aumenta las instalaciones?",
   },
   {
@@ -92,8 +92,7 @@ export default function Page(): JSX.Element {
           <li>
             En las tiendas el efecto es menor: en torno a{" "}
             <strong>un 5 a 30 por ciento más de conversión a instalación</strong>
-            , según la categoría. Los juegos ganan más, algunos tests en finanzas
-            y productividad salen en negativo.
+            , según la categoría. Los juegos son los que más ganan.
           </li>
           <li>
             El vídeo de presentación se reproduce en los resultados de búsqueda
@@ -159,8 +158,10 @@ export default function Page(): JSX.Element {
         instalaciones mientras que un mal anuncio solo se ignora.
       </p>
       <p>
-        SplitMetrics publica alrededor de <strong>+16%</strong> al añadir un
-        vídeo de presentación, StoreMaven <strong>+20% a +35%</strong>. Un buen
+        SplitMetrics publica una media de alrededor de <strong>+16%</strong> al
+        optimizar los vídeos de presentación. Las pruebas de StoreMaven dan, al
+        añadir un vídeo, <strong>+20%</strong> en App Store y{" "}
+        <strong>+35%</strong> en Google Play. Un buen
         juego de capturas vale algo parecido por sí solo, así que el vídeo suma a
         unas buenas capturas, no las sustituye. Por categoría, los rangos
         orientativos de AppFollow:
@@ -200,9 +201,8 @@ export default function Page(): JSX.Element {
         </tbody>
       </table>
       <p>
-        Varias casas de testing informan además de que el vídeo{" "}
-        <em>perjudica</em> la conversión en finanzas y productividad entre un 3 y
-        un 7 por ciento. La regla: el vídeo gana cuando tu app es algo que se
+        Algunas guías de ASO desaconsejan el vídeo en apps de finanzas y
+        productividad. La regla: el vídeo gana cuando tu app es algo que se
         mira, y pierde cuando es algo que se usa.
       </p>
 
@@ -276,7 +276,7 @@ export default function Page(): JSX.Element {
           Monetización desactivada, inserción permitida, propiedad de tu app o
           juego.
         </li>
-        <li>Nada de Shorts ni de directos.</li>
+        <li>Nada de directos, cada vídeo de menos de 30 minutos.</li>
         <li>
           Juegos: subido en los últimos 90 días para salir en la ficha, 21 días
           para la pestaña Juegos, 180 para Aplicaciones.
@@ -288,8 +288,9 @@ export default function Page(): JSX.Element {
         <li>Una lista para una app, varias para un juego.</li>
       </ul>
       <p>
-        Play Console informa después de espectadores, clics e instalaciones en 28
-        días. Un ejemplo real:{" "}
+        Play Console muestra después los usuarios únicos que vieron los vídeos, los
+        que hicieron clic en instalar, actualizar o abrir y el porcentaje de clics
+        de los últimos 28 días. Un ejemplo real:{" "}
         <a
           href="https://play.google.com/store/apps/details?id=tech.ravenlab.buzzin"
           rel="noopener"
