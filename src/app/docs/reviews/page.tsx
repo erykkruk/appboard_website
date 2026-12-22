@@ -26,14 +26,14 @@ export default function ReviewsPage(): JSX.Element {
       </p>
 
       <ScreenshotFrame
-        alt="AppBoard reviews inbox combining App Store and Google Play with AI Draft reply buttons"
+        alt="AppBoard reviews page of a Google Play app with AI Draft reply buttons"
         src="/images/panel/app-reviews.png"
       />
 
-      <h2>One inbox for both stores</h2>
+      <h2>Both stores in one panel</h2>
       <p>
-        Put the iOS and Android versions of your app in one app group and the
-        reviews from both platforms land in a single list. A rating distribution
+        The App Store and the Google Play version of your app each have their own
+        Reviews page in the same panel. A rating distribution
         summarizes how your app is scoring, and an unreplied counter shows how
         many reviews still need a response so nothing slips through.
       </p>
@@ -42,7 +42,9 @@ export default function ReviewsPage(): JSX.Element {
       <p>
         Reply to a review inline, right from the inbox. Your response is sent back
         to the originating store, so a Play review gets a Play reply and an App
-        Store review gets an App Store reply.
+        Store review gets an App Store reply. You can answer a Google Play review
+        from AppBoard for 7 days after it was written or last changed. Answer older
+        ones in the Play Console.
       </p>
 
       <h2>AI-drafted replies</h2>

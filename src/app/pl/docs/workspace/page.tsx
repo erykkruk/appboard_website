@@ -43,13 +43,6 @@ export default function WorkspacePlPage(): JSX.Element {
         wyłączą.
       </p>
 
-      <h2>Grupy aplikacji</h2>
-      <p>
-        Większość produktów wychodzi na obu platformach. Grupy aplikacji łączą
-        warianty Android i iOS tej samej aplikacji, więc widzisz je i zarządzasz
-        nimi jak jednym produktem, a nie dwoma rozjechanymi listingami.
-      </p>
-
       <h2>Zakupy i subskrypcje</h2>
       <p>
         AppBoard pokazuje przegląd zakupów in-app i subskrypcji obok Twoich

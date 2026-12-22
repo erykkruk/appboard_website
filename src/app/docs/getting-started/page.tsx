@@ -57,8 +57,8 @@ export default function GettingStartedPage(): JSX.Element {
         originals, and from Google Play they are small previews. The import does
         not bring the App Store subtitle, and Apple does not publish the keyword
         field, so fill those in yourself or connect the store API. Not published
-        yet? Choose &quot;Something new&quot; and start from a
-        blank listing.
+        yet? Choose &quot;Add something new - not in a store yet&quot; in the app
+        menu at the top and start from a blank listing.
       </p>
       <p>
         From there the panel walks you through the flow: review the text the

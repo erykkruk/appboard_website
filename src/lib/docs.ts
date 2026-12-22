@@ -14,7 +14,7 @@ export const DOCS_SECTIONS: DocSection[] = [
     pages: [
       {
         description:
-          "Create a workspace, take the guided tour, and add your first app from its store link in about a minute.",
+          "Create a workspace and add your first app from its store link in about a minute, with no API key. Connect App Store Connect or Google Play when you are ready.",
         slug: "getting-started",
         title: "Getting started",
       },
@@ -66,7 +66,7 @@ export const DOCS_SECTIONS: DocSection[] = [
     pages: [
       {
         description:
-          "Read and reply to App Store and Google Play reviews from one inbox, with AI-drafted responses you approve.",
+          "Read and reply to App Store and Google Play reviews from one panel, with AI-drafted responses you approve.",
         slug: "reviews",
         title: "Reviews",
       },
@@ -95,7 +95,7 @@ export const DOCS_SECTIONS: DocSection[] = [
       },
       {
         description:
-          "Your workspace, feature flags, app groups for Android + iOS pairs, and managing in-app purchases and compliance data.",
+          "Your workspace in AppBoard: feature flags, in-app purchases and subscriptions, the App Store age rating, and the settings for AI and store connections.",
         slug: "workspace",
         title: "Workspace & settings",
       },

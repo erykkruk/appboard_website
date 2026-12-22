@@ -8,7 +8,7 @@ export const DOCS_SECTIONS_PL: DocSection[] = [
     pages: [
       {
         description:
-          "Załóż workspace, przejdź przez wprowadzenie i dodaj pierwszą aplikację z linku do sklepu w około minutę.",
+          "Załóż workspace i dodaj pierwszą aplikację z linku do sklepu w około minutę, bez klucza API. App Store Connect lub Google Play podłączysz, kiedy zechcesz.",
         slug: "getting-started",
         title: "Pierwsze kroki",
       },
@@ -60,7 +60,7 @@ export const DOCS_SECTIONS_PL: DocSection[] = [
     pages: [
       {
         description:
-          "Czytaj opinie z App Store i Google Play w jednej skrzynce i odpowiadaj na nie, korzystając z propozycji AI, które sam zatwierdzasz.",
+          "Czytaj opinie z App Store i Google Play w jednym panelu i odpowiadaj na nie, korzystając z propozycji AI, które sam zatwierdzasz.",
         slug: "reviews",
         title: "Opinie",
       },
@@ -89,7 +89,7 @@ export const DOCS_SECTIONS_PL: DocSection[] = [
       },
       {
         description:
-          "Workspace, feature flagi, grupy aplikacji dla par Android + iOS oraz zarządzanie zakupami in-app i danymi compliance.",
+          "Twój workspace w AppBoard: feature flagi, zakupy in-app i subskrypcje, ocena wiekowa w App Store oraz ustawienia AI i połączeń ze sklepami.",
         slug: "workspace",
         title: "Workspace i ustawienia",
       },
@@ -122,7 +122,7 @@ export const DOCS_SECTIONS_DE: DocSection[] = [
     pages: [
       {
         description:
-          "Workspace anlegen, das Onboarding durchlaufen und die erste App per Store-Link in etwa einer Minute aufnehmen.",
+          "Workspace anlegen und die erste App per Store-Link in etwa einer Minute aufnehmen, ohne API-Key.",
         slug: "getting-started",
         title: "Erste Schritte",
       },
@@ -174,7 +174,7 @@ export const DOCS_SECTIONS_DE: DocSection[] = [
     pages: [
       {
         description:
-          "Rezensionen aus App Store und Google Play in einem Posteingang lesen und mit KI-Entwürfen beantworten, die Sie selbst freigeben.",
+          "Rezensionen aus App Store und Google Play in einem Panel lesen und mit KI-Entwürfen beantworten, die Sie selbst freigeben.",
         slug: "reviews",
         title: "Rezensionen",
       },
@@ -203,7 +203,7 @@ export const DOCS_SECTIONS_DE: DocSection[] = [
       },
       {
         description:
-          "Workspace, Feature-Flags, App-Gruppen für Android- und iOS-Paare sowie die Verwaltung von In-App-Käufen und Compliance-Daten.",
+          "Workspace, Feature-Flags, In-App-Käufe und Abos, die Altersfreigabe im App Store und die Einstellungen für KI und Store-Verbindungen.",
         slug: "workspace",
         title: "Workspace und Einstellungen",
       },
@@ -228,7 +228,7 @@ export const DOCS_SECTIONS_ES: DocSection[] = [
     pages: [
       {
         description:
-          "Crea tu espacio de trabajo, completa el onboarding y añade tu primera app con su enlace de la tienda en más o menos un minuto.",
+          "Crea tu espacio de trabajo y añade tu primera app con su enlace de la tienda en más o menos un minuto, sin clave de API.",
         slug: "getting-started",
         title: "Primeros pasos",
       },
@@ -280,7 +280,7 @@ export const DOCS_SECTIONS_ES: DocSection[] = [
     pages: [
       {
         description:
-          "Lee las reseñas de App Store y Google Play en una sola bandeja y respóndelas con borradores de IA que apruebas tú.",
+          "Lee las reseñas de App Store y Google Play en un solo panel y respóndelas con borradores de IA que apruebas tú.",
         slug: "reviews",
         title: "Reseñas",
       },
@@ -309,7 +309,7 @@ export const DOCS_SECTIONS_ES: DocSection[] = [
       },
       {
         description:
-          "Espacio de trabajo, feature flags, grupos de apps para parejas Android e iOS y gestión de compras integradas y datos de cumplimiento.",
+          "Espacio de trabajo, feature flags, compras integradas y suscripciones, la clasificación por edades del App Store y los ajustes de IA y de conexión con las tiendas.",
         slug: "workspace",
         title: "Espacio de trabajo y ajustes",
       },

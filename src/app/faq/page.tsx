@@ -78,7 +78,7 @@ const FAQ_CATEGORIES: FaqCategory[] = [
       },
       {
         answer:
-          "Yes. Your workspace holds all your apps from both stores, and app groups link the Android and iOS versions of the same app so you edit and compare them together.",
+          "Yes. Your workspace holds all your apps from both stores.",
         question: "Can I manage multiple apps?",
       },
     ],

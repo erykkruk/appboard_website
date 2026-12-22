@@ -58,8 +58,9 @@ export default function GettingStartedPlPage(): JSX.Element {
         Zrzuty mogą być mniejsze niż Twoje oryginały, a z Google Play są to małe
         podglądy. Import nie obejmuje podtytułu z App Store, a Apple nie publikuje
         pola słów kluczowych, więc uzupełnij je sam albo podłącz API sklepu.
-        Aplikacja jeszcze nieopublikowana? Wybierz &quot;Something new&quot; i
-        zacznij od pustego listingu.
+        Aplikacja jeszcze nieopublikowana? Wybierz &quot;Add something new -
+        not in a store yet&quot; w menu aplikacji na górze i zacznij od pustego
+        listingu.
       </p>
       <p>
         Dalej panel prowadzi Cię krok po kroku: przejrzyj tekst, który serwuje

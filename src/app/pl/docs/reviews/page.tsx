@@ -28,14 +28,14 @@ export default function ReviewsPlPage(): JSX.Element {
       </p>
 
       <ScreenshotFrame
-        alt="Skrzynka opinii w AppBoard łącząca App Store i Google Play z przyciskami AI Draft do odpowiedzi"
+        alt="Strona opinii aplikacji z Google Play w AppBoard z przyciskami AI Draft do odpowiedzi"
         src="/images/panel/app-reviews.png"
       />
 
-      <h2>Jedna skrzynka dla obu sklepów</h2>
+      <h2>Oba sklepy w jednym panelu</h2>
       <p>
-        Połącz wersje iOS i Android swojej aplikacji w jedną grupę aplikacji, a
-        opinie z obu platform trafią na jedną listę. Rozkład ocen podsumowuje,
+        Wersja z App Store i wersja z Google Play mają w tym samym panelu osobne
+        strony Reviews. Rozkład ocen podsumowuje,
         jak wypada Twoja aplikacja, a licznik nieodpowiedzianych pokazuje, ile
         opinii dalej czeka na reakcję, więc nic nie przepada.
       </p>
@@ -44,7 +44,9 @@ export default function ReviewsPlPage(): JSX.Element {
       <p>
         Na opinię odpowiadasz od razu w skrzynce. Twoja odpowiedź wraca do sklepu,
         z którego pochodzi opinia, więc opinia z Play dostaje odpowiedź w Play, a
-        opinia z App Store odpowiedź w App Store.
+        opinia z App Store odpowiedź w App Store. Na opinię z Google Play odpowiesz
+        w AppBoard przez 7 dni od jej wystawienia lub ostatniej zmiany. Na starsze
+        odpowiadaj w Play Console.
       </p>
 
       <h2>Odpowiedzi przygotowane przez AI</h2>

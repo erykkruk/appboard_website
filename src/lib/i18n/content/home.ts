@@ -220,7 +220,7 @@ const EN: HomeContent = {
       },
       {
         answer:
-          "Both. AppBoard connects to App Store Connect and Google Play Console, and apps from both stores sit side by side in one workspace, including grouped Android and iOS pairs of the same app.",
+          "Both. AppBoard connects to App Store Connect and Google Play Console, and apps from both stores sit side by side in one workspace.",
         question: "Does it support the App Store and Google Play?",
       },
       {
@@ -276,9 +276,9 @@ const EN: HomeContent = {
       },
       {
         description:
-          "Both stores' reviews in one inbox with rating, version and device context, plus AI-drafted replies you approve.",
+          "Both stores' reviews in one panel with the rating and, when the store provides them, app version and device, plus AI-drafted replies you approve.",
         href: "/docs/reviews",
-        title: "Reviews in one inbox",
+        title: "Reviews in one panel",
       },
       {
         description:
@@ -431,7 +431,7 @@ const EN: HomeContent = {
       },
       {
         description:
-          "Keyword positions with every release and text change marked on the chart: App Store checked at 00:00 and 12:00, Google Play once a day. Plus reviews from both stores in one inbox, and a nudge when a draft sits unpublished.",
+          "Keyword positions with every release and text change marked on the chart: App Store checked at 00:00 and 12:00, Google Play once a day. Plus reviews from both stores in one panel, and a nudge when a draft sits unpublished.",
         title: "Track what moved",
       },
     ],
@@ -465,7 +465,7 @@ const EN: HomeContent = {
         docsHref: "/docs/listings",
         docsLabel: "Listings and languages",
         eyebrow: "One editor",
-        lead: "Connect App Store Connect and Google Play once and AppBoard pulls every localization from both stores. From then on the title, subtitle, description, keywords and what's new for every language live in a single editor, as drafts.",
+        lead: "Connect App Store Connect and Google Play once, press Sync All in an app, and AppBoard pulls its texts in every language from the store. From then on the title, subtitle, description, keywords and what's new for every language live in a single editor, as drafts.",
         points: [
           "A character counter on every field as you type",
           "Languages you touched stay marked until you push them",
@@ -619,7 +619,7 @@ const PL: HomeContent = {
       },
       {
         answer:
-          "Oba. AppBoard łączy się z App Store Connect i Google Play Console, a aplikacje z obu sklepów stoją obok siebie w jednym workspace, razem z powiązanymi parami Android i iOS tej samej aplikacji.",
+          "Oba. AppBoard łączy się z App Store Connect i Google Play Console, a aplikacje z obu sklepów stoją obok siebie w jednym workspace.",
         question: "Czy obsługujecie App Store i Google Play?",
       },
       {
@@ -679,10 +679,10 @@ const PL: HomeContent = {
       },
       {
         description:
-          "Opinie z obu sklepów w jednej skrzynce, z oceną, wersją i kontekstem urządzenia, plus odpowiedzi napisane przez AI, które zatwierdzasz.",
+          "Opinie z obu sklepów w jednym panelu, z oceną oraz wersją i urządzeniem, jeśli sklep je podaje, plus odpowiedzi napisane przez AI, które zatwierdzasz.",
         href: "/pl/docs/reviews",
         linkLabel: "Dowiedz się więcej",
-        title: "Opinie w jednej skrzynce",
+        title: "Opinie w jednym panelu",
       },
       {
         description:
@@ -838,7 +838,7 @@ const PL: HomeContent = {
       },
       {
         description:
-          "Pozycje słów kluczowych z każdym wydaniem i zmianą tekstu zaznaczoną na wykresie: App Store sprawdzany o 00:00 i 12:00, Google Play raz dziennie. Do tego opinie z każdego sklepu w jednej skrzynce i przypomnienie, gdy draft leży nieopublikowany.",
+          "Pozycje słów kluczowych z każdym wydaniem i zmianą tekstu zaznaczoną na wykresie: App Store sprawdzany o 00:00 i 12:00, Google Play raz dziennie. Do tego opinie z obu sklepów w jednym panelu i przypomnienie, gdy draft leży nieopublikowany.",
         title: "Śledź, co się ruszyło",
       },
     ],
@@ -872,7 +872,7 @@ const PL: HomeContent = {
         docsHref: "/pl/docs/listings",
         docsLabel: "Listingi i języki",
         eyebrow: "Jeden edytor",
-        lead: "Podłącz App Store Connect i Google Play raz, a AppBoard pobierze wszystkie lokalizacje z obu sklepów. Od tej pory tytuł, podtytuł, opis, słowa kluczowe i nowości dla każdego języka żyją w jednym edytorze, jako wersje robocze.",
+        lead: "Podłącz App Store Connect i Google Play raz, kliknij w aplikacji Sync All, a AppBoard pobierze ze sklepu jej teksty we wszystkich językach. Od tej pory tytuł, podtytuł, opis, słowa kluczowe i nowości dla każdego języka żyją w jednym edytorze, jako wersje robocze.",
         points: [
           "Licznik znaków przy każdym polu, kiedy piszesz",
           "Języki, w których coś zmieniłeś, zostają oznaczone, dopóki ich nie wyślesz",
@@ -1027,7 +1027,7 @@ const DE: HomeContent = {
       },
       {
         answer:
-          "Beide. AppBoard verbindet sich mit App Store Connect und der Google Play Console, und Apps aus beiden Stores liegen nebeneinander in einem Workspace, inklusive gruppierter Android- und iOS-Paare derselben App.",
+          "Beide. AppBoard verbindet sich mit App Store Connect und der Google Play Console, und Apps aus beiden Stores liegen nebeneinander in einem Workspace.",
         question: "Werden App Store und Google Play unterstützt?",
       },
       {
@@ -1086,10 +1086,10 @@ const DE: HomeContent = {
       },
       {
         description:
-          "Rezensionen beider Stores in einem Posteingang, mit Bewertung, Version und Gerät, plus KI-Entwürfe, die Sie freigeben.",
+          "Rezensionen beider Stores in einem Panel, mit Bewertung sowie Version und Gerät, sofern der Store sie liefert, plus KI-Entwürfe, die Sie freigeben.",
         href: "/docs/reviews",
         linkLabel: "Mehr erfahren",
-        title: "Rezensionen in einem Posteingang",
+        title: "Rezensionen in einem Panel",
       },
       {
         description:
@@ -1245,7 +1245,7 @@ const DE: HomeContent = {
       },
       {
         description:
-          "Keyword-Positionen mit jedem Release und jeder Textänderung im Diagramm markiert: App Store um 00:00 und 12:00 Uhr geprüft, Google Play einmal am Tag. Dazu Rezensionen aus beiden Stores in einem Posteingang und ein Hinweis, wenn ein Entwurf unveröffentlicht liegen bleibt.",
+          "Keyword-Positionen mit jedem Release und jeder Textänderung im Diagramm markiert: App Store um 00:00 und 12:00 Uhr geprüft, Google Play einmal am Tag. Dazu Rezensionen aus beiden Stores in einem Panel und ein Hinweis, wenn ein Entwurf unveröffentlicht liegen bleibt.",
         title: "Sehen, was sich bewegt hat",
       },
     ],
@@ -1279,7 +1279,7 @@ const DE: HomeContent = {
         docsHref: "/docs/listings",
         docsLabel: "Einträge und Sprachen",
         eyebrow: "Ein Editor",
-        lead: "App Store Connect und Google Play einmal verbinden, und AppBoard holt jede Lokalisierung aus beiden Stores. Danach liegen Titel, Untertitel, Beschreibung, Keywords und Neuheiten für jede Sprache in einem einzigen Editor, als Entwürfe.",
+        lead: "App Store Connect und Google Play einmal verbinden, in einer App auf Sync All klicken, und AppBoard holt deren Texte in allen Sprachen aus dem Store. Danach liegen Titel, Untertitel, Beschreibung, Keywords und Neuheiten für jede Sprache in einem einzigen Editor, als Entwürfe.",
         points: [
           "Ein Zeichenzähler an jedem Feld beim Tippen",
           "Bearbeitete Sprachen bleiben markiert, bis Sie sie hochschieben",
@@ -1434,7 +1434,7 @@ const ES: HomeContent = {
       },
       {
         answer:
-          "Las dos. AppBoard se conecta con App Store Connect y Google Play Console, y las apps de ambas tiendas quedan una al lado de la otra en un mismo espacio de trabajo, incluidas las parejas Android e iOS agrupadas de la misma app.",
+          "Las dos. AppBoard se conecta con App Store Connect y Google Play Console, y las apps de ambas tiendas quedan una al lado de la otra en un mismo espacio de trabajo.",
         question: "¿Admite App Store y Google Play?",
       },
       {
@@ -1493,10 +1493,10 @@ const ES: HomeContent = {
       },
       {
         description:
-          "Las reseñas de las dos tiendas en una bandeja, con valoración, versión y dispositivo, más borradores de IA que apruebas tú.",
+          "Las reseñas de las dos tiendas en un solo panel, con valoración y, cuando la tienda los facilita, versión y dispositivo, más borradores de IA que apruebas tú.",
         href: "/docs/reviews",
         linkLabel: "Más información",
-        title: "Reseñas en una sola bandeja",
+        title: "Reseñas en un solo panel",
       },
       {
         description:
@@ -1652,7 +1652,7 @@ const ES: HomeContent = {
       },
       {
         description:
-          "Posiciones de keywords con cada versión y cambio de texto marcado en la gráfica: App Store a las 00:00 y a las 12:00, Google Play una vez al día. Además, reseñas de cada tienda en una bandeja y un aviso cuando un borrador se queda sin publicar.",
+          "Posiciones de keywords con cada versión y cambio de texto marcado en la gráfica: App Store a las 00:00 y a las 12:00, Google Play una vez al día. Además, reseñas de las dos tiendas en un solo panel y un aviso cuando un borrador se queda sin publicar.",
         title: "Sigue lo que se movió",
       },
     ],
@@ -1686,7 +1686,7 @@ const ES: HomeContent = {
         docsHref: "/docs/listings",
         docsLabel: "Fichas e idiomas",
         eyebrow: "Un editor",
-        lead: "Conecta App Store Connect y Google Play una vez y AppBoard trae todas las localizaciones de ambas tiendas. A partir de ahí, título, subtítulo, descripción, keywords y novedades de cada idioma viven en un único editor, como borradores.",
+        lead: "Conecta App Store Connect y Google Play una vez, pulsa Sync All en una app y AppBoard trae de la tienda sus textos en todos los idiomas. A partir de ahí, título, subtítulo, descripción, keywords y novedades de cada idioma viven en un único editor, como borradores.",
         points: [
           "Un contador de caracteres en cada campo mientras escribes",
           "Los idiomas que tocaste quedan marcados hasta que los subes",

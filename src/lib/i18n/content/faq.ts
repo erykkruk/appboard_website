@@ -77,7 +77,7 @@ const EN: FaqPageContent = {
         },
         {
           answer:
-            "Yes. Your workspace holds all your apps from both stores, and app groups link the Android and iOS versions of the same app so you edit and compare them together.",
+            "Yes. Your workspace holds all your apps from both stores.",
           question: "Can I manage multiple apps?",
         },
       ],
@@ -246,7 +246,7 @@ const PL: FaqPageContent = {
         },
         {
           answer:
-            "Tak. Twój workspace mieści wszystkie Twoje aplikacje z obu sklepów, a grupy aplikacji łączą wersję Android i iOS tej samej aplikacji, żeby edytować je i porównywać razem.",
+            "Tak. Twój workspace mieści wszystkie Twoje aplikacje z obu sklepów.",
           question: "Czy mogę zarządzać wieloma aplikacjami?",
         },
       ],
@@ -416,7 +416,7 @@ const DE: FaqPageContent = {
         },
         {
           answer:
-            "Ja. Ihr Workspace enthält alle Ihre Apps aus beiden Stores, und App-Gruppen verbinden die Android- und die iOS-Fassung derselben App, sodass Sie beide gemeinsam bearbeiten und vergleichen.",
+            "Ja. Ihr Workspace enthält alle Ihre Apps aus beiden Stores.",
           question: "Kann ich mehrere Apps verwalten?",
         },
       ],
@@ -585,7 +585,7 @@ const ES: FaqPageContent = {
         },
         {
           answer:
-            "Sí. Tu espacio de trabajo reúne todas tus apps de las dos tiendas, y los grupos de apps enlazan la versión Android y la iOS de la misma app para editarlas y compararlas juntas.",
+            "Sí. Tu espacio de trabajo reúne todas tus apps de las dos tiendas.",
           question: "¿Puedo gestionar varias apps?",
         },
       ],

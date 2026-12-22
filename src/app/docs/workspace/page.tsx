@@ -41,13 +41,6 @@ export default function WorkspacePage(): JSX.Element {
         you disable a prerequisite, the features that rely on it switch off too.
       </p>
 
-      <h2>App groups</h2>
-      <p>
-        Most products ship on both platforms. App groups link the Android and iOS
-        variants of the same app so you can see and manage them as one product
-        instead of two disconnected listings.
-      </p>
-
       <h2>Purchases and subscriptions</h2>
       <p>
         AppBoard surfaces an overview of your in-app purchases and subscriptions

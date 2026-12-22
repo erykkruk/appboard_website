@@ -164,7 +164,7 @@ const EN: OpenSourceContent = {
       },
       {
         task: "Answer reviews on both stores",
-        withAppboard: "One inbox, AI-drafted replies you approve",
+        withAppboard: "One panel, AI-drafted replies you approve",
         withoutAppboard: "Two consoles, two reply flows, no overview",
       },
       {
@@ -381,7 +381,7 @@ const PL: OpenSourceContent = {
       },
       {
         task: "Odpowiadanie na opinie w obu sklepach",
-        withAppboard: "Jedna skrzynka, odpowiedzi od AI, które zatwierdzasz",
+        withAppboard: "Jeden panel, odpowiedzi od AI, które zatwierdzasz",
         withoutAppboard: "Dwie konsole, dwa sposoby odpowiadania, zero ogólnego obrazu",
       },
       {
@@ -599,7 +599,7 @@ const DE: OpenSourceContent = {
       },
       {
         task: "Rezensionen in beiden Stores beantworten",
-        withAppboard: "Ein Posteingang, KI-Entwürfe, die Sie freigeben",
+        withAppboard: "Ein Panel, KI-Entwürfe, die Sie freigeben",
         withoutAppboard: "Zwei Konsolen, zwei Antwortwege, kein Überblick",
       },
       {
@@ -817,7 +817,7 @@ const ES: OpenSourceContent = {
       },
       {
         task: "Responder reseñas en las dos tiendas",
-        withAppboard: "Una bandeja, borradores de IA que apruebas tú",
+        withAppboard: "Un solo panel, borradores de IA que apruebas tú",
         withoutAppboard: "Dos consolas, dos flujos de respuesta, ninguna visión de conjunto",
       },
       {
