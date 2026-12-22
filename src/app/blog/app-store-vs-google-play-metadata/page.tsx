@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import { ArticleLayout } from "@/components/layout/article-layout";
@@ -181,8 +182,18 @@ export default function Page(): JSX.Element {
           </tr>
           <tr>
             <td>Phone size</td>
-            <td>6.7&Prime; = 1290&times;2796</td>
-            <td>Min 1080px on short side</td>
+            <td>
+              6.9&Prime;: 1260&times;2736, 1290&times;2796 or 1320&times;2868
+            </td>
+            <td>320 to 3840px per side, long side up to 2.3&times; the short</td>
+          </tr>
+          <tr>
+            <td>Foldable phones</td>
+            <td>
+              iPhone Duo: 1398&times;2034 and 2007&times;2853, required starting
+              in April 2027
+            </td>
+            <td>Own section, 3 to 8 screenshots</td>
           </tr>
           <tr>
             <td>Feature graphic</td>
@@ -198,10 +209,18 @@ export default function Page(): JSX.Element {
       </table>
       <p>
         Google&apos;s feature graphic has no App Store analogue and is easy to
-        forget - it appears at the top of your Play listing and in promotional
-        placements, so a missing or ugly one is very visible. Both stores let you
-        localize screenshots, and both will show whatever language you uploaded,
-        even if it is wrong for the viewer.
+        forget. You cannot publish a store listing without it, and{" "}
+        <a href="https://support.google.com/googleplay/android-developer/answer/9866151?hl=en">
+          Google shows it
+        </a>{" "}
+        in recommendations, in ads and as the cover of your preview video. Both
+        stores let you localize screenshots, and both will show whatever language
+        you uploaded, even if it is wrong for the viewer. The sizes for iPad,
+        tablets and watches are in our{" "}
+        <Link href="/blog/app-store-screenshot-sizes">
+          list of screenshot sizes for both stores
+        </Link>
+        .
       </p>
 
       <h2>Reviews and replies</h2>

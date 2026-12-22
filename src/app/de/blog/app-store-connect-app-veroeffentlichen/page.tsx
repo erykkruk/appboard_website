@@ -43,7 +43,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Für das 6,9-Zoll-iPhone akzeptiert Apple im Hochformat drei Größen: 1260 x 2736, 1290 x 2796 und 1320 x 2868 Pixel. Für das 13-Zoll-iPad sind es 2064 x 2752 und 2048 x 2732 Pixel. Screenshots dürfen keinen Alphakanal enthalten, und pro Lokalisierung sind ein bis zehn Screenshots möglich.",
+      "Für das 6,9-Zoll-iPhone akzeptiert Apple im Hochformat drei Größen: 1260 x 2736, 1290 x 2796 und 1320 x 2868 Pixel. Für das 13-Zoll-iPad sind es 2064 x 2752 und 2048 x 2732 Pixel. Das iPhone Duo hat eigene Größen: 1398 x 2034 Pixel für das äußere und 2007 x 2853 Pixel für das innere Display. Sie werden ab April 2027 Pflicht. Screenshots dürfen keinen Alphakanal enthalten, und pro Lokalisierung sind ein bis zehn Screenshots möglich.",
     question: "Welche Screenshot-Größen verlangt der App Store 2026?",
   },
   {
@@ -254,6 +254,14 @@ export default function Page(): JSX.Element {
             </td>
           </tr>
           <tr>
+            <td>iPhone Duo, äußeres Display</td>
+            <td>1398 &times; 2034</td>
+          </tr>
+          <tr>
+            <td>iPhone Duo, inneres Display</td>
+            <td>2007 &times; 2853</td>
+          </tr>
+          <tr>
             <td>iPad, 13 Zoll</td>
             <td>2064 &times; 2752 und 2048 &times; 2732</td>
           </tr>
@@ -268,11 +276,26 @@ export default function Page(): JSX.Element {
         keine Fläche transparent ist.
       </p>
       <p>
+        Beim iPhone Duo teilen sich beide Displays ein Set von bis zu zehn
+        Screenshots pro Sprache. Apple kündigt an, dass{" "}
+        <a href="https://developer.apple.com/news/?id=kkphp5qo">
+          Screenshots für das iPhone Duo ab April 2027 Pflicht sind
+        </a>
+        , nennt aber keinen Tag. Wie man sie aufnimmt und hochlädt, steht auf
+        Englisch im Leitfaden zu{" "}
+        <Link href="/blog/iphone-duo-app-store-screenshots">
+          Screenshots für das iPhone Duo
+        </Link>
+        .
+      </p>
+      <p>
         Wer beide Stores bedient, pflegt schnell ein Dutzend Exportvarianten pro
         Sprache. Der{" "}
         <a href={`${APP_URL}/editor`}>Screenshot-Editor von AppBoard</a>{" "}
-        exportiert direkt in den akzeptierten Größen und ist in der Beta
-        kostenlos.
+        ist in der Beta kostenlos und exportiert unter anderem 1290 &times; 2796
+        für das iPhone, 2048 &times; 2732 für das iPad und beide Größen des
+        iPhone Duo. Die heruntergeladene PNG-Datei hat einen Alphakanal, der vor
+        dem eigenen Upload entfernt werden muss.
       </p>
 
       <h2>Review: die Zahl, die deutsche Seiten falsch angeben</h2>
@@ -408,7 +431,8 @@ export default function Page(): JSX.Element {
       </p>
       <p>
         Alle Angaben wurden im August 2026 gegen die Dokumentation von Apple
-        geprüft. Screenshot-Größen und Metadatenlimits ändern sich schneller als
+        geprüft, die Screenshot-Größen erneut am 22. Dezember 2026.
+        Screenshot-Größen und Metadatenlimits ändern sich schneller als
         der Rest des Prozesses, deshalb vor jedem größeren Release kurz
         gegenprüfen.
       </p>

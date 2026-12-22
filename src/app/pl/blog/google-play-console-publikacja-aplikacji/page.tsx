@@ -47,7 +47,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Ikona 512 na 512 pikseli, 32-bitowy PNG z kanałem alfa, maksymalnie 1024 KB. Grafika promocyjna 1024 na 500 pikseli, JPEG albo 24-bitowy PNG bez kanału alfa. Zrzuty ekranu: minimum 2 z różnych typów urządzeń, maksymalnie 8 na typ urządzenia, każdy bok od 320 do 3840 pikseli, przy czym dłuższy bok nie może być większy niż dwukrotność krótszego.",
+      "Ikona 512 na 512 pikseli, 32-bitowy PNG z kanałem alfa, maksymalnie 1024 KB. Grafika promocyjna 1024 na 500 pikseli, JPEG albo 24-bitowy PNG bez kanału alfa. Zrzuty ekranu: minimum 2 z różnych typów urządzeń, maksymalnie 8 na typ urządzenia, każdy bok od 320 do 3840 pikseli, przy czym dłuższy bok może mieć najwyżej 2,3 długości krótszego. Tak podaje angielska strona Google, polska wciąż mówi o dwukrotności, więc proporcje do 2:1 są bezpieczne w obu wersjach.",
     question: "Jakie grafiki są wymagane w Google Play?",
   },
   {
@@ -296,7 +296,8 @@ export default function Page(): JSX.Element {
           <tr>
             <td>Zrzuty ekranu, telefon</td>
             <td>
-              Każdy bok 320 do 3840 px, dłuższy bok maks. 2x krótszy, bez alfy
+              Każdy bok 320 do 3840 px, dłuższy bok maks. 2,3x krótszy (w polskiej
+              wersji strony Google wciąż 2x), bez alfy
             </td>
             <td>Min. 2 z różnych typów urządzeń, maks. 8 na typ</td>
           </tr>
@@ -378,8 +379,8 @@ export default function Page(): JSX.Element {
           <strong>Grafiki z kanałem alfa</strong> tam, gdzie jest zabroniony.
         </li>
         <li>
-          <strong>Zrzuty ekranu niezgodne z zasadą podwójności boków.</strong>{" "}
-          Bardzo wąski panoramiczny kadr przekracza limit 2x.
+          <strong>Zrzuty ekranu o zbyt wydłużonych proporcjach.</strong>{" "}
+          Bardzo wąski panoramiczny kadr przekracza limit 2,3x.
         </li>
       </ol>
 
@@ -431,7 +432,8 @@ export default function Page(): JSX.Element {
 
       <p>
         Wszystkie liczby w tym tekście pochodzą z polskiej dokumentacji Google
-        Play i zostały sprawdzone w sierpniu 2026 roku. Google zmienia zasady
+        Play i zostały sprawdzone w sierpniu 2026 roku, a proporcje zrzutów
+        ekranu ponownie 22 grudnia 2026 roku. Google zmienia zasady
         rejestracji i testów częściej niż raz do roku, więc przy publikacji
         znacznie później niż ta data warto zweryfikować wymóg testerów i terminy
         weryfikacji tożsamości.

@@ -113,12 +113,12 @@ const FAQ_CATEGORIES: FaqCategory[] = [
     entries: [
       {
         answer:
-          "No. Everything you change is a draft, you get a per-field diff preview of exactly what will change before you publish, and every published change is kept in history with one-click rollback.",
+          "Not by itself. Text you edit stays a draft until you publish it, and you see a per-field diff of what will change first. Screenshots are different: they go to the store as soon as you upload them, on the App Store into the version you are editing and on Google Play into your store listing.",
         question: "Can AppBoard break my live listing?",
       },
       {
         answer:
-          "Every published change, per field and per language, shown as a red/green diff. You can see what changed, when, and roll any field back.",
+          "Text changes you publish from the Text & keywords page, per field and per language, shown as a red/green diff. You can see what changed and when, and bring an old value back as a draft. Screenshots are not part of the history.",
         question: "What's tracked in history?",
       },
       {
@@ -133,7 +133,7 @@ const FAQ_CATEGORIES: FaqCategory[] = [
       },
       {
         answer:
-          "Upload one wide panorama and AppBoard splits it into 2-10 consecutive screenshots for the panoramic store-listing effect. And if an image has the wrong size, the crop tool locks to per-device presets - from iPhone 3.5\" to iPad Pro 12.9\" to Android tablets - so the store accepts the upload on the first try.",
+          "Upload one wide panorama and AppBoard splits it into 2-10 consecutive screenshots for the panoramic store-listing effect. If an image has the wrong size, the crop tool warns you and, for the App Store, turns it into a size Apple accepts for iPhone, iPhone Duo or iPad.",
         question: "What about panoramas and wrong-sized images?",
       },
     ],

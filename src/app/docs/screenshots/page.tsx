@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 import { DocsLayout } from "@/components/layout/docs-layout";
 import { ScreenshotFrame } from "@/components/ui";
 import { getDocPage } from "@/lib/docs";
@@ -21,10 +23,10 @@ export default function ScreenshotsPage(): JSX.Element {
   return (
     <DocsLayout slug={SLUG}>
       <p>
-        Store screenshots are organized by device type and language, and each
-        store is strict about exact pixel dimensions. AppBoard shows the
-        requirements inline and includes an editor that exports at the right
-        size.
+        Store screenshots are organized by device type and language. The App
+        Store takes only exact pixel sizes, Google Play accepts a range. AppBoard
+        shows the requirements inline and includes an editor that exports at the
+        right size.
       </p>
 
       <ScreenshotFrame
@@ -36,8 +38,9 @@ export default function ScreenshotsPage(): JSX.Element {
       <p>
         Screenshots are grouped per device and per language. On Google Play that
         means phone plus 7-inch and 10-inch tablet sets; on the App Store it
-        means the iPhone and iPad display sizes Apple requires, such as the 6.7-
-        inch iPhone. Switch language to manage localized screenshot sets
+        means iPhone (6.5-inch), iPhone Duo and iPad (12.9 and 13-inch). The
+        outer and the inner display of iPhone Duo share one set of up to 10
+        screenshots. Switch language to manage localized screenshot sets
         independently.
       </p>
 
@@ -55,7 +58,7 @@ export default function ScreenshotsPage(): JSX.Element {
         </thead>
         <tbody>
           <tr>
-            <td>App icon</td>
+            <td>Google Play app icon</td>
             <td>512 × 512</td>
           </tr>
           <tr>
@@ -73,10 +76,16 @@ export default function ScreenshotsPage(): JSX.Element {
       <p>
         The screenshot editor composes full store graphics in the browser: pick a
         background (solid or gradient), drop your app screenshot into a device
-        frame - iPhone or Android - position and rotate it, and add headline
-        text on top. Scenes are saved per language and device, and export
-        happens at the exact canonical dimensions for the selected device type,
-        so the store won&apos;t bounce your upload for a size mismatch.
+        frame - iPhone, iPhone Duo, iPad or Android - position and rotate it, and
+        add headline text on top. Scenes are saved per language and device, and
+        export happens at the exact canonical dimensions for the selected device
+        type, so the store won&apos;t bounce your upload for a size mismatch.
+      </p>
+      <p>
+        A PNG you download from the editor has an alpha channel, although every
+        pixel in it is opaque. When you upload through AppBoard, the panel removes
+        the channel for you. Remove it yourself if you upload the file in App
+        Store Connect or the Play Console.
       </p>
 
       <ScreenshotFrame
@@ -106,12 +115,11 @@ export default function ScreenshotsPage(): JSX.Element {
 
       <h2>Pixel-perfect crop</h2>
       <p>
-        Upload an image that doesn&apos;t match the slot and the crop tool opens
-        automatically, locked to the target device&apos;s aspect ratio in
-        portrait or landscape. Zoom and position, and the export lands at the
-        exact pixel target - for example 1242 × 2688 for a 6.5-inch iPhone -
-        across every preset from the 3.5-inch iPhone to the 12.9-inch iPad Pro
-        and Android tablets.
+        The crop tool opens for the images you upload, locked to the target
+        device&apos;s aspect ratio in portrait or landscape, and warns you when
+        an image doesn&apos;t match the slot. Zoom and position, and for the App
+        Store the upload lands at one of the exact sizes Apple accepts for that
+        device: iPhone (6.5-inch), both displays of iPhone Duo, or iPad.
       </p>
 
       <ScreenshotFrame
@@ -121,18 +129,24 @@ export default function ScreenshotsPage(): JSX.Element {
 
       <blockquote>
         <p>
-          <strong>Heads up:</strong> stores reject screenshot sets that
-          don&apos;t match the required dimensions exactly. Use the shown size for
-          each slot, or export from the editor or crop tool - both already
-          target the exact pixels.
+          <strong>Heads up:</strong> the App Store rejects screenshots that
+          don&apos;t match one of its sizes exactly. Use a size shown for the
+          slot, or export from the editor - it already targets the exact pixels.
+          All accepted sizes are in our{" "}
+          <Link href="/blog/app-store-screenshot-sizes">
+            list of screenshot sizes for both stores
+          </Link>
+          .
         </p>
       </blockquote>
 
       <h2>Publishing screenshots</h2>
       <p>
-        Screenshots follow the same draft-then-publish flow as text. Prepare your
-        sets per device and language, then push them from the{" "}
-        <a href="/docs/publishing">publish page</a> when they&apos;re ready.
+        Screenshots are not drafts. An upload, a new order, a copy or a delete
+        goes to the store right away: on the App Store into the version you are
+        editing, on Google Play into your store listing. Text works differently
+        and waits as a draft until you{" "}
+        <a href="/docs/publishing">publish it</a>.
       </p>
     </DocsLayout>
   );

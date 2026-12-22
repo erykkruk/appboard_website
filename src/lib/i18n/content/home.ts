@@ -215,7 +215,7 @@ const EN: HomeContent = {
       },
       {
         answer:
-          "No. Everything you edit is a draft until you explicitly publish it. Before publishing you see a per-field, per-language diff of what will change, and every published change is recorded in history with one-click rollback.",
+          "Not by itself. Text you edit is a draft until you explicitly publish it, and before that you see a per-field, per-language diff of what will change. Screenshots go to the store as soon as you upload them.",
         question: "Can AppBoard break my live store listing?",
       },
       {
@@ -614,7 +614,7 @@ const PL: HomeContent = {
       },
       {
         answer:
-          "Nie. Wszystko, co edytujesz, jest wersją roboczą, dopóki świadomie tego nie opublikujesz. Przed publikacją widzisz diff pole po polu i język po języku, a każda opublikowana zmiana trafia do historii z rollbackiem na jedno kliknięcie.",
+          "Sam z siebie nie. Edytowane teksty są wersją roboczą, dopóki świadomie ich nie opublikujesz, a przed publikacją widzisz diff pole po polu i język po języku. Screenshoty trafiają do sklepu od razu po wgraniu.",
         question: "Czy AppBoard może zepsuć mój listing w sklepie?",
       },
       {
@@ -1022,7 +1022,7 @@ const DE: HomeContent = {
       },
       {
         answer:
-          "Nein. Alles, was Sie bearbeiten, ist ein Entwurf, bis Sie es ausdrücklich veröffentlichen. Vorher sehen Sie einen Diff pro Feld und pro Sprache, und jede veröffentlichte Änderung landet im Verlauf, mit Rollback per Klick.",
+          "Nicht von selbst. Texte bleiben ein Entwurf, bis Sie sie ausdrücklich veröffentlichen, und vorher sehen Sie einen Diff pro Feld und pro Sprache. Screenshots gehen an den Store, sobald Sie sie hochladen.",
         question: "Kann AppBoard meinen laufenden Store-Eintrag beschädigen?",
       },
       {
@@ -1429,7 +1429,7 @@ const ES: HomeContent = {
       },
       {
         answer:
-          "No. Todo lo que editas es un borrador hasta que lo publicas de forma explícita. Antes de publicar ves un diff por campo y por idioma de lo que va a cambiar, y cada cambio publicado queda en el historial con reversión en un clic.",
+          "Por sí solo, no. Los textos que editas son un borrador hasta que los publicas de forma explícita, y antes ves un diff por campo y por idioma de lo que va a cambiar. Las capturas llegan a la tienda en cuanto las subes.",
         question: "¿Puede AppBoard romper mi ficha publicada?",
       },
       {

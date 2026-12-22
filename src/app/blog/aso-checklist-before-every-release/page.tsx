@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import { ArticleLayout } from "@/components/layout/article-layout";
@@ -128,13 +129,31 @@ export default function Page(): JSX.Element {
       </p>
       <ul>
         <li>
-          <strong>App Store:</strong> up to 10 screenshots per device. The 6.7&Prime;
-          iPhone reference size is 1290&times;2796.
+          <strong>App Store:</strong> 1 to 10 screenshots per device, each in
+          exactly one of{" "}
+          <a href="https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications">
+            the sizes Apple lists
+          </a>
+          . For the 6.9&Prime; iPhone that is 1260&times;2736, 1290&times;2796 or
+          1320&times;2868.
         </li>
         <li>
-          <strong>Google Play:</strong> up to 8 screenshots per type, phone
-          screenshots at least 1080px on the short side, feature graphic exactly
-          1024&times;500, icon 512&times;512.
+          <strong>iPhone Duo:</strong> a set of its own, 1398&times;2034 for the
+          outer and 2007&times;2853 for the inner display. Apple requires it
+          starting in April 2027.{" "}
+          <Link href="/blog/iphone-duo-app-store-screenshots">
+            How to capture and upload Duo screenshots
+          </Link>
+          .
+        </li>
+        <li>
+          <strong>Google Play:</strong> 2 to 8 screenshots per device type. Phone
+          screenshots need 320 to 3840px per side, but{" "}
+          <a href="https://support.google.com/googleplay/android-developer/answer/9866151?hl=en">
+            Google asks for at least 1080px
+          </a>{" "}
+          to show your app in larger formats. The feature graphic is exactly
+          1024&times;500, the icon 512&times;512.
         </li>
         <li>
           <strong>First two frames:</strong> assume most people never scroll.

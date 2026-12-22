@@ -48,7 +48,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "El icono es un PNG de 32 bits con canal alfa de 512 por 512 píxeles y un máximo de 1024 KB. El gráfico de funciones es de 1024 por 500 píxeles, en JPEG o PNG de 24 bits, sin canal alfa. Las capturas van de 320 a 3840 píxeles y el lado largo no puede superar el doble del lado corto.",
+      "El icono es un PNG de 32 bits con canal alfa de 512 por 512 píxeles y un máximo de 1024 KB. El gráfico de funciones es de 1024 por 500 píxeles, en JPEG o PNG de 24 bits, sin canal alfa. Las capturas van de 320 a 3840 píxeles y el lado largo puede medir como máximo 2,3 veces el lado corto. Así lo indica la página de Google en inglés; la versión en español todavía habla del doble, así que con 2:1 o menos cumples las dos.",
     question: "¿Qué medidas tienen el icono y el gráfico de funciones?",
   },
   {
@@ -302,8 +302,8 @@ export default function Page(): JSX.Element {
           <tr>
             <td>Capturas de pantalla</td>
             <td>
-              Entre 320 y 3840 px, con el lado largo nunca superior al doble del
-              lado corto
+              Entre 320 y 3840 px, con el lado largo de 2,3 veces el lado corto
+              como máximo (el doble, según la página de Google en español)
             </td>
           </tr>
           <tr>
@@ -320,8 +320,8 @@ export default function Page(): JSX.Element {
         Dos detalles que provocan rechazos evitables. El primero:{" "}
         <strong>el icono lleva canal alfa y el gráfico de funciones no</strong>.
         Exportar los dos con el mismo ajuste falla siempre en uno de ellos. El
-        segundo: la regla del doble. Una captura de 1080 &times; 2400 pasa
-        (2400 es menos del doble de 1080), pero un recorte panorámico muy
+        segundo: la proporción. Una captura de 1080 &times; 2400 mide 2,22 veces
+        su ancho y pasa con el límite de 2,3, pero un recorte panorámico muy
         alargado no.
       </p>
       <p>
@@ -407,7 +407,7 @@ export default function Page(): JSX.Element {
         </li>
         <li>
           <strong>Icono con alfa, gráfico de funciones sin alfa</strong>, y
-          capturas dentro de la regla del doble.
+          capturas dentro del límite de proporción.
         </li>
         <li>
           <strong>Mínimo 2 capturas por tipo de dispositivo</strong> y 4 si
@@ -478,7 +478,8 @@ export default function Page(): JSX.Element {
 
       <p>
         Cifras, límites y requisitos verificados en la documentación de Google y
-        de Apple en agosto de 2026. Si lees esto mucho después, comprueba el
+        de Apple en agosto de 2026, y la proporción de las capturas de nuevo el
+        22 de diciembre de 2026. Si lees esto mucho después, comprueba el
         límite de caracteres del título y los requisitos de la prueba cerrada
         antes de fijar una fecha de lanzamiento: son las dos cosas que Google
         cambia con más frecuencia.

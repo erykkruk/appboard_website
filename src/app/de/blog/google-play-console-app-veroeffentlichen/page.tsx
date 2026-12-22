@@ -48,7 +48,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Pro Gerätetyp sind mindestens zwei und höchstens acht Screenshots möglich, für große Bildschirme verlangt Google mindestens vier. Jede Kantenlänge liegt zwischen 320 und 3840 Pixeln, und die lange Seite darf höchstens doppelt so lang sein wie die kurze. Feste Pixelziele für 7-Zoll- und 10-Zoll-Tablets veröffentlicht Google nicht, anders als es viele Vorlagen im Netz suggerieren.",
+      "Pro Gerätetyp sind mindestens zwei und höchstens acht Screenshots möglich, für große Bildschirme verlangt Google mindestens vier. Jede Kantenlänge liegt zwischen 320 und 3840 Pixeln, und die lange Seite darf höchstens 2,3-mal so lang sein wie die kurze. So steht es auf der englischen Seite von Google, die deutsche nennt noch das Doppelte. Mit höchstens 2:1 erfüllen Sie beide Angaben. Feste Pixelziele für 7-Zoll- und 10-Zoll-Tablets veröffentlicht Google nicht, anders als es viele Vorlagen im Netz suggerieren.",
     question: "Wie viele Screenshots verlangt Google Play?",
   },
   {
@@ -289,7 +289,8 @@ export default function Page(): JSX.Element {
           <tr>
             <td>Screenshots, Seitenverhältnis</td>
             <td>
-              Die lange Seite höchstens doppelt so lang wie die kurze Seite
+              Die lange Seite höchstens 2,3-mal so lang wie die kurze Seite (auf
+              der deutschen Google-Seite noch das Doppelte)
             </td>
           </tr>
           <tr>
@@ -452,7 +453,7 @@ export default function Page(): JSX.Element {
       </p>
       <p>
         Alle Vorgaben wurden im August 2026 gegen die Dokumentation von Google
-        geprüft. Grafikmaße, Limits und Kontoregeln ändern sich häufiger als der
+        geprüft, das Seitenverhältnis erneut am 22. Dezember 2026. Grafikmaße, Limits und Kontoregeln ändern sich häufiger als der
         Rest, deshalb vor jedem größeren Release kurz gegenprüfen.
       </p>
     </ArticleLayout>

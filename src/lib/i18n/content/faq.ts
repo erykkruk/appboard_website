@@ -112,12 +112,12 @@ const EN: FaqPageContent = {
       entries: [
         {
           answer:
-            "No. Everything you change is a draft, you get a per-field diff preview of exactly what will change before you publish, and every published change is kept in history with one-click rollback.",
+            "Not by itself. Text you edit stays a draft until you publish it, and you see a per-field diff of what will change first. Screenshots are different: they go to the store as soon as you upload them, on the App Store into the version you are editing and on Google Play into your store listing.",
           question: "Can AppBoard break my live listing?",
         },
         {
           answer:
-            "Every published change, per field and per language, shown as a red/green diff. You can see what changed, when, and roll any field back.",
+            "Text changes you publish from the Text & keywords page, per field and per language, shown as a red/green diff. You can see what changed and when, and bring an old value back as a draft. Screenshots are not part of the history.",
           question: "What's tracked in history?",
         },
         {
@@ -132,7 +132,7 @@ const EN: FaqPageContent = {
         },
         {
           answer:
-            'Upload one wide panorama and AppBoard splits it into 2-10 consecutive screenshots for the panoramic store-listing effect. And if an image has the wrong size, the crop tool locks to per-device presets - from iPhone 3.5" to iPad Pro 12.9" to Android tablets - so the store accepts the upload on the first try.',
+            "Upload one wide panorama and AppBoard splits it into 2-10 consecutive screenshots for the panoramic store-listing effect. If an image has the wrong size, the crop tool warns you and, for the App Store, turns it into a size Apple accepts for iPhone, iPhone Duo or iPad.",
           question: "What about panoramas and wrong-sized images?",
         },
       ],
@@ -281,12 +281,12 @@ const PL: FaqPageContent = {
       entries: [
         {
           answer:
-            "Nie. Wszystko, co zmieniasz, jest wersją roboczą, przed publikacją dostajesz podgląd diffa pole po polu z dokładną listą zmian, a każda opublikowana zmiana zostaje w historii z rollbackiem na jedno kliknięcie.",
+            "Sam z siebie nie. Edytowane teksty pozostają wersją roboczą, dopóki ich nie opublikujesz, a przed publikacją widzisz diff pole po polu. Ze screenshotami jest inaczej: trafiają do sklepu od razu po wgraniu, w App Store do wersji, którą edytujesz, a w Google Play do Twojego listingu.",
           question: "Czy AppBoard może zepsuć mój listing w sklepie?",
         },
         {
           answer:
-            "Każda opublikowana zmiana, per pole i per język, pokazana jako czerwono-zielony diff. Widzisz, co się zmieniło i kiedy, a każde pole możesz cofnąć.",
+            "Zmiany tekstów opublikowane ze strony Text & keywords, per pole i per język, pokazane jako czerwono-zielony diff. Widzisz, co się zmieniło i kiedy, a starą wartość możesz przywrócić jako wersję roboczą. Screenshoty nie trafiają do historii.",
           question: "Co trafia do historii?",
         },
         {
@@ -301,7 +301,7 @@ const PL: FaqPageContent = {
         },
         {
           answer:
-            'Wrzucasz jedną szeroką panoramę, a AppBoard tnie ją na od 2 do 10 kolejnych screenshotów, żeby uzyskać panoramiczny efekt w listingu. A jeśli obraz ma zły rozmiar, narzędzie do kadrowania trzyma się presetów per urządzenie, od iPhone 3.5" przez iPad Pro 12.9" po tablety z Androidem, więc sklep przyjmuje plik za pierwszym razem.',
+            "Wrzucasz jedną szeroką panoramę, a AppBoard tnie ją na od 2 do 10 kolejnych screenshotów, żeby uzyskać panoramiczny efekt w listingu. Jeśli obraz ma zły rozmiar, narzędzie do kadrowania ostrzega Cię i w przypadku App Store zamienia go na rozmiar, który Apple akceptuje dla iPhone, iPhone Duo albo iPad.",
           question: "A co z panoramami i obrazami w złym rozmiarze?",
         },
       ],
@@ -451,12 +451,12 @@ const DE: FaqPageContent = {
       entries: [
         {
           answer:
-            "Nein. Alles, was Sie ändern, ist zunächst ein Entwurf, Sie sehen vor dem Veröffentlichen eine Diff-Vorschau pro Feld, und jede veröffentlichte Änderung bleibt im Verlauf mit Rollback per Klick.",
+            "Nicht von selbst. Texte bleiben ein Entwurf, bis Sie sie veröffentlichen, und vorher sehen Sie einen Diff pro Feld. Bei Screenshots ist das anders: Sie gehen sofort nach dem Hochladen an den Store, im App Store in die Version, die Sie gerade bearbeiten, bei Google Play in Ihren Store-Eintrag.",
           question: "Kann AppBoard meinen laufenden Eintrag beschädigen?",
         },
         {
           answer:
-            "Jede veröffentlichte Änderung, pro Feld und pro Sprache, dargestellt als rot-grüner Diff. Sie sehen, was sich wann geändert hat, und können jedes Feld zurückrollen.",
+            "Textänderungen, die Sie auf der Seite Text & keywords veröffentlichen, pro Feld und pro Sprache, dargestellt als rot-grüner Diff. Sie sehen, was sich wann geändert hat, und können einen alten Wert als Entwurf zurückholen. Screenshots gehören nicht zum Verlauf.",
           question: "Was wird im Verlauf festgehalten?",
         },
         {
@@ -471,7 +471,7 @@ const DE: FaqPageContent = {
         },
         {
           answer:
-            "Laden Sie ein breites Panorama hoch, und AppBoard teilt es in 2 bis 10 aufeinanderfolgende Screenshots für den Panorama-Effekt im Store-Eintrag. Und wenn ein Bild die falsche Größe hat, rastet das Zuschneiden auf Geräte-Presets ein, vom iPhone 3,5 Zoll über das iPad Pro 12,9 Zoll bis zu Android-Tablets, sodass der Store den Upload beim ersten Versuch annimmt.",
+            "Laden Sie ein breites Panorama hoch, und AppBoard teilt es in 2 bis 10 aufeinanderfolgende Screenshots für den Panorama-Effekt im Store-Eintrag. Wenn ein Bild die falsche Größe hat, warnt Sie das Zuschneidewerkzeug und bringt es für den App Store auf eine Größe, die Apple für iPhone, iPhone Duo oder iPad akzeptiert.",
           question: "Was ist mit Panoramen und Bildern in falscher Größe?",
         },
       ],
@@ -620,12 +620,12 @@ const ES: FaqPageContent = {
       entries: [
         {
           answer:
-            "No. Todo lo que cambias es un borrador, antes de publicar ves una vista previa del diff campo por campo, y cada cambio publicado queda en el historial con reversión en un clic.",
+            "Por sí solo, no. Los textos que editas son un borrador hasta que los publicas, y antes ves un diff campo por campo. Con las capturas es distinto: llegan a la tienda en cuanto las subes, en el App Store a la versión que estás editando y en Google Play a tu ficha.",
           question: "¿Puede AppBoard romper mi ficha publicada?",
         },
         {
           answer:
-            "Cada cambio publicado, por campo y por idioma, mostrado como un diff en rojo y verde. Ves qué cambió y cuándo, y puedes revertir cualquier campo.",
+            "Los cambios de texto que publicas desde la página Text & keywords, por campo y por idioma, mostrados como un diff en rojo y verde. Ves qué cambió y cuándo, y puedes recuperar un valor anterior como borrador. Las capturas no forman parte del historial.",
           question: "¿Qué queda registrado en el historial?",
         },
         {
@@ -640,7 +640,7 @@ const ES: FaqPageContent = {
         },
         {
           answer:
-            "Sube un panorama ancho y AppBoard lo parte en 2 a 10 capturas consecutivas para el efecto panorámico en la ficha. Y si una imagen tiene el tamaño equivocado, el recorte se ajusta a preajustes por dispositivo, del iPhone de 3,5 pulgadas al iPad Pro de 12,9 y a las tabletas Android, para que la tienda acepte la subida al primer intento.",
+            "Sube un panorama ancho y AppBoard lo parte en 2 a 10 capturas consecutivas para el efecto panorámico en la ficha. Si una imagen tiene el tamaño equivocado, la herramienta de recorte te avisa y, para el App Store, la convierte a un tamaño que Apple acepta para iPhone, iPhone Duo o iPad.",
           question: "¿Y los panoramas y las imágenes con tamaño incorrecto?",
         },
       ],

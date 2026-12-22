@@ -22,9 +22,9 @@ export default function ScreenshotsPlPage(): JSX.Element {
   return (
     <DocsLayout locale="pl" slug={SLUG}>
       <p>
-        Screenshoty w sklepie są uporządkowane według typu urządzenia i języka, a
-        każdy sklep jest bardzo restrykcyjny co do dokładnych wymiarów w
-        pikselach. AppBoard pokazuje wymagania od razu przy slocie i ma wbudowany
+        Screenshoty w sklepie są uporządkowane według typu urządzenia i języka.
+        App Store przyjmuje tylko dokładne wymiary w pikselach, Google Play cały
+        zakres. AppBoard pokazuje wymagania od razu przy slocie i ma wbudowany
         edytor, który eksportuje w odpowiednim rozmiarze.
       </p>
 
@@ -37,8 +37,9 @@ export default function ScreenshotsPlPage(): JSX.Element {
       <p>
         Screenshoty są grupowane per urządzenie i per język. W Google Play oznacza
         to zestaw na telefon plus zestawy na tablety 7 cali i 10 cali, a w App
-        Store rozmiary ekranów iPhone i iPad wymagane przez Apple, na przykład
-        iPhone 6.7 cala. Przełącz język, aby zarządzać zlokalizowanymi zestawami
+        Store zestawy iPhone (6,5 cala), iPhone Duo i iPad (12,9 i 13 cali).
+        Ekran zewnętrzny i wewnętrzny iPhone Duo mają jeden wspólny zestaw, do 10
+        screenshotów. Przełącz język, aby zarządzać zlokalizowanymi zestawami
         screenshotów niezależnie od siebie.
       </p>
 
@@ -56,7 +57,7 @@ export default function ScreenshotsPlPage(): JSX.Element {
         </thead>
         <tbody>
           <tr>
-            <td>Ikona aplikacji</td>
+            <td>Ikona aplikacji w Google Play</td>
             <td>512 × 512</td>
           </tr>
           <tr>
@@ -74,10 +75,17 @@ export default function ScreenshotsPlPage(): JSX.Element {
       <p>
         Edytor screenshotów składa pełne grafiki sklepowe w przeglądarce: wybierasz
         tło (jednolite albo gradient), wrzucasz screenshot swojej aplikacji w ramkę
-        urządzenia, iPhone albo Android, ustawiasz go i obracasz, a na wierzchu
-        dodajesz tekst nagłówka. Sceny zapisują się per język i urządzenie, a
-        eksport wychodzi dokładnie w kanonicznych wymiarach dla wybranego typu
-        urządzenia, więc sklep nie odbije Ci uploadu przez niezgodny rozmiar.
+        urządzenia, iPhone, iPhone Duo, iPad albo Android, ustawiasz go i
+        obracasz, a na wierzchu dodajesz tekst nagłówka. Sceny zapisują się per
+        język i urządzenie, a eksport wychodzi dokładnie w kanonicznych wymiarach
+        dla wybranego typu urządzenia, więc sklep nie odbije Ci uploadu przez
+        niezgodny rozmiar.
+      </p>
+      <p>
+        PNG pobrany z edytora ma kanał alfa, chociaż każdy piksel jest w pełni
+        kryjący. Gdy wgrywasz go przez AppBoard, panel sam usuwa ten kanał. Jeśli
+        wgrywasz plik ręcznie w App Store Connect albo Play Console, usuń go
+        wcześniej.
       </p>
 
       <ScreenshotFrame
@@ -108,12 +116,12 @@ export default function ScreenshotsPlPage(): JSX.Element {
 
       <h2>Kadrowanie co do piksela</h2>
       <p>
-        Wgraj obraz, który nie pasuje do slotu, a narzędzie do kadrowania otworzy
-        się automatycznie, zablokowane na proporcjach docelowego urządzenia w
-        orientacji pionowej albo poziomej. Przybliżasz i pozycjonujesz, a eksport
-        wychodzi w dokładnym rozmiarze w pikselach, na przykład 1242 × 2688 dla
-        iPhone 6.5 cala, dla każdego presetu od iPhone 3.5 cala po iPad Pro 12.9
-        cala i tablety z Androidem.
+        Narzędzie do kadrowania otwiera się dla wgrywanych obrazów, zablokowane na
+        proporcjach docelowego urządzenia w orientacji pionowej albo poziomej, i
+        ostrzega, gdy obraz nie pasuje do slotu. Przybliżasz i pozycjonujesz, a w
+        App Store obraz trafia w jeden z dokładnych rozmiarów, które Apple
+        akceptuje dla danego urządzenia: iPhone (6,5 cala), oba ekrany iPhone Duo
+        albo iPad.
       </p>
 
       <ScreenshotFrame
@@ -123,18 +131,20 @@ export default function ScreenshotsPlPage(): JSX.Element {
 
       <blockquote>
         <p>
-          <strong>Uwaga:</strong> sklepy odrzucają zestawy screenshotów, które nie
-          trafiają dokładnie w wymagane wymiary. Korzystaj z rozmiaru pokazanego
-          przy każdym slocie albo eksportuj z edytora lub narzędzia do kadrowania,
-          bo oba od razu celują w dokładne piksele.
+          <strong>Uwaga:</strong> App Store odrzuca screenshoty, które nie mają
+          dokładnie jednego z jego rozmiarów. Korzystaj z rozmiaru pokazanego przy
+          slocie albo eksportuj z edytora, który od razu celuje w dokładne
+          piksele.
         </p>
       </blockquote>
 
       <h2>Publikowanie screenshotów</h2>
       <p>
-        Screenshoty przechodzą przez ten sam proces draft, a potem publikacja, co
-        teksty. Przygotuj zestawy per urządzenie i język, a potem wyślij je ze{" "}
-        <a href="/pl/docs/publishing">strony publikacji</a>, gdy będą gotowe.
+        Screenshoty nie są draftami. Wgranie, zmiana kolejności, kopiowanie i
+        usunięcie trafiają do sklepu od razu: w App Store do wersji, którą
+        edytujesz, w Google Play do Twojego listingu. Teksty działają inaczej i
+        czekają jako draft, dopóki ich nie{" "}
+        <a href="/pl/docs/publishing">opublikujesz</a>.
       </p>
     </DocsLayout>
   );

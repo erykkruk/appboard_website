@@ -47,7 +47,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Jeśli aplikacja działa na iPhonie, wymagany jest zestaw dla ekranu 6,9 cala. Apple akceptuje trzy rozmiary w pionie: 1260 na 2736, 1290 na 2796 oraz 1320 na 2868 pikseli. Jeśli aplikacja działa na iPadzie, wymagany jest zestaw 13 cali: 2064 na 2752 albo 2048 na 2732 piksele. Wszystkie mniejsze rozmiary Apple skaluje automatycznie. Obrazy nie mogą mieć kanału alfa ani przezroczystości.",
+      "Dla iPhone'a przygotuj zestaw 6,9 cala w pionie: 1260 na 2736, 1290 na 2796 albo 1320 na 2868 pikseli. Jeśli aplikacja działa na iPadzie, wymagany jest zestaw 13 cali: 2064 na 2752 albo 2048 na 2732 piksele. Dla mniejszych ekranów Apple skaluje te zestawy samo. Wyjątkiem jest iPhone Duo, który ma własne rozmiary: 1398 na 2034 piksele dla ekranu zewnętrznego i 2007 na 2853 dla wewnętrznego, wymagane od kwietnia 2027 roku. Obrazy nie mogą mieć kanału alfa ani przezroczystości.",
     question: "Jakie rozmiary zrzutów ekranu są wymagane w 2026 roku?",
   },
   {
@@ -292,12 +292,21 @@ export default function Page(): JSX.Element {
           <tr>
             <td>iPhone 6,9 cala</td>
             <td>1260 x 2736, 1290 x 2796, 1320 x 2868</td>
-            <td>Tak, jeśli aplikacja działa na iPhonie</td>
+            <td>Tak, chyba że dodasz zestaw 6,5 cala</td>
           </tr>
           <tr>
             <td>iPhone 6,5 cala</td>
             <td>1284 x 2778, 1242 x 2688</td>
             <td>Tylko jeśli pominiesz 6,9 cala</td>
+          </tr>
+          <tr>
+            <td>iPhone Duo, ekran zewnętrzny</td>
+            <td>1398 x 2034</td>
+            <td rowSpan={2}>Od kwietnia 2027 roku</td>
+          </tr>
+          <tr>
+            <td>iPhone Duo, ekran wewnętrzny</td>
+            <td>2007 x 2853</td>
           </tr>
           <tr>
             <td>iPad 13 cali</td>
@@ -306,7 +315,9 @@ export default function Page(): JSX.Element {
           </tr>
           <tr>
             <td>iPad 11 cali</td>
-            <td>1488 x 2266, 1668 x 2420, 1668 x 2388, 1640 x 2360</td>
+            <td>
+              1488 x 2266, 1512 x 2316, 1668 x 2420, 1668 x 2388, 1640 x 2360
+            </td>
             <td>Opcjonalne</td>
           </tr>
         </tbody>
@@ -314,20 +325,44 @@ export default function Page(): JSX.Element {
       <p>
         Zasady wspólne: od 1 do 10 zrzutów na każdą lokalizację, formaty PNG albo
         JPEG,{" "}
-        <strong>bez kanału alfa i bez przezroczystości</strong>. Jeśli nie
-        dostarczysz żadnego z wymaganych rozmiarów, Apple użyje przeskalowanych
-        zrzutów dla ekranu 6,9 cala. Wszystkie mniejsze klasy powstają
-        automatycznie ze skalowania największego dostarczonego zestawu, więc w
-        praktyce wystarczy jeden zestaw iPhone i, jeśli trzeba, jeden zestaw
-        iPad.
+        <strong>bez kanału alfa i bez przezroczystości</strong>. Mniejsze modele
+        iPhone
+        dostają przeskalowany zestaw 6,9 cala, a mniejsze iPady przeskalowany
+        zestaw 13 cali, więc na dziś zwykle wystarczy jeden zestaw iPhone i,
+        jeśli trzeba, jeden zestaw iPad.
       </p>
       <p>
-        Zrzuty na wszystkie te rozmiary i języki możesz złożyć w{" "}
+        Strona Apple nie jest tu w pełni spójna. Tabela wymaga jednego z dużych
+        zestawów, 6,9 albo 6,5 cala, a{" "}
+        <a href="https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications">
+          lista wymaganych rozmiarów na tej samej stronie
+        </a>{" "}
+        prosi o co najmniej jeden zrzut dla klasy 6,3 cala. Jeden dodatkowy zrzut
+        1206 x 2622 spełnia oba zapisy.
+      </p>
+      <p>
+        Dla iPhone Duo Apple nie wymienia żadnego skalowanego zamiennika.
+        Zapowiada za to, że{" "}
+        <a href="https://developer.apple.com/news/?id=kkphp5qo">
+          od kwietnia 2027 roku zrzuty dla iPhone Duo będą wymagane
+        </a>
+        , ale nie podaje dnia. Oba ekrany mają jeden wspólny zestaw, do 10
+        zrzutów na język. Jak je zrobić i wgrać, opisujemy po angielsku w tekście
+        o{" "}
+        <Link href="/blog/iphone-duo-app-store-screenshots">
+          zrzutach ekranu dla iPhone Duo
+        </Link>
+        .
+      </p>
+      <p>
+        Takie zrzuty możesz złożyć w{" "}
         <a href={`${APP_URL}/editor`}>
           darmowym edytorze zrzutów ekranu AppBoard
         </a>
-        , który eksportuje dokładnie w powyższych wymiarach i działa w
-        przeglądarce, bez konta i bez instalacji.
+        , który działa w przeglądarce na komputerze, bez konta i bez instalacji.
+        Z rozmiarów w tabeli eksportuje 1290 x 2796, 1242 x 2688, 2048 x 2732 i
+        oba rozmiary iPhone Duo. Pobrany PNG ma kanał alfa, więc usuń go, zanim
+        sam wgrasz plik do App Store Connect.
       </p>
 
       <h2>Weryfikacja: ile to naprawdę trwa</h2>
@@ -359,7 +394,7 @@ export default function Page(): JSX.Element {
         <li>Uzupełnij informacje o aplikacji: kategorie, klasyfikacja wiekowa, prawa autorskie.</li>
         <li>Wypełnij ankietę prywatności. Musi zgadzać się z tym, co realnie zbiera kod.</li>
         <li>Dodaj metadane wersji: podtytuł, słowa kluczowe liczone w bajtach, opis, nowości.</li>
-        <li>Wgraj zrzuty ekranu 6,9 cala i, jeśli trzeba, 13 cali.</li>
+        <li>Wgraj zrzuty ekranu 6,9 cala i, jeśli trzeba, 13 cali. Od kwietnia 2027 roku także zestaw dla iPhone Duo.</li>
         <li>Prześlij build, przetestuj go w TestFlight, dodaj dane testowe dla recenzenta.</li>
         <li>Wyślij do weryfikacji i zdecyduj o sposobie publikacji po zatwierdzeniu.</li>
       </ol>
@@ -396,9 +431,10 @@ export default function Page(): JSX.Element {
 
       <p>
         Wszystkie liczby pochodzą z dokumentacji Apple dla deweloperów i zostały
-        sprawdzone w sierpniu 2026 roku. Apple dodaje nowe klasy ekranów przy
-        każdej generacji iPhone, więc przed wydaniem znacznie późniejszym niż ta
-        data warto zweryfikować wymagane rozmiary zrzutów.
+        sprawdzone w sierpniu 2026 roku, a rozmiary zrzutów ponownie 22 grudnia
+        2026 roku. Apple dodaje nowe klasy ekranów przy każdej generacji iPhone,
+        więc przed wydaniem znacznie późniejszym niż ta data warto zweryfikować
+        wymagane rozmiary zrzutów.
       </p>
     </ArticleLayout>
   );

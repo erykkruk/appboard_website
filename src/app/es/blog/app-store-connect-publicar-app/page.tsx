@@ -48,7 +48,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "El iPhone de 6,9 pulgadas acepta tres tamaños en vertical: 1260 por 2736, 1290 por 2796 y 1320 por 2868 píxeles. El iPad de 13 pulgadas acepta 2064 por 2752 y 2048 por 2732. Las capturas no pueden llevar canal alfa y se admiten entre 1 y 10 por localización.",
+      "El iPhone de 6,9 pulgadas acepta tres tamaños en vertical: 1260 por 2736, 1290 por 2796 y 1320 por 2868 píxeles. El iPad de 13 pulgadas acepta 2064 por 2752 y 2048 por 2732. El iPhone Duo tiene tamaños propios: 1398 por 2034 para la pantalla exterior y 2007 por 2853 para la interior, obligatorios a partir de abril de 2027. Las capturas no pueden llevar canal alfa y se admiten entre 1 y 10 por localización.",
     question: "¿Qué tamaños de captura acepta App Store Connect en 2026?",
   },
   {
@@ -258,6 +258,14 @@ export default function Page(): JSX.Element {
             </td>
           </tr>
           <tr>
+            <td>iPhone Duo, pantalla exterior</td>
+            <td>1398 &times; 2034 px</td>
+          </tr>
+          <tr>
+            <td>iPhone Duo, pantalla interior</td>
+            <td>2007 &times; 2853 px</td>
+          </tr>
+          <tr>
             <td>iPad de 13 pulgadas</td>
             <td>2064 &times; 2752 y 2048 &times; 2732 px</td>
           </tr>
@@ -274,14 +282,32 @@ export default function Page(): JSX.Element {
           puede tener su propio set.
         </li>
         <li>
-          <strong>Las dos primeras hacen el trabajo.</strong> Son las que se ven
-          en resultados de búsqueda sin que nadie abra la ficha.
+          <strong>Las primeras hacen el trabajo.</strong> Según la orientación,
+          hasta tres se ven en los resultados de búsqueda sin que nadie abra la
+          ficha.
         </li>
       </ul>
       <p>
+        En el iPhone Duo, las dos pantallas comparten un solo set de hasta 10
+        capturas por idioma. Apple anuncia que{" "}
+        <a href="https://developer.apple.com/news/?id=kkphp5qo">
+          las capturas para el iPhone Duo serán obligatorias a partir de abril de
+          2027
+        </a>
+        , sin indicar el día. Cómo hacerlas y subirlas está explicado, en inglés,
+        en la guía de{" "}
+        <Link href="/blog/iphone-duo-app-store-screenshots">
+          capturas para el iPhone Duo
+        </Link>
+        .
+      </p>
+      <p>
         Si tienes que generar el set completo para iPhone e iPad, y además para
-        Google Play, puedes exportarlo en las medidas exactas con nuestro{" "}
-        <a href={`${APP_URL}/editor`}>editor de capturas</a> gratuito.
+        Google Play, puedes hacerlo con nuestro{" "}
+        <a href={`${APP_URL}/editor`}>editor de capturas</a> gratuito. Exporta,
+        entre otras, 1290 &times; 2796 para el iPhone, 2048 &times; 2732 para el
+        iPad y las dos medidas del iPhone Duo. El PNG descargado lleva canal
+        alfa, así que quítalo antes de subir el archivo por tu cuenta.
       </p>
 
       <h2>Idiomas del escaparate español</h2>
@@ -445,9 +471,10 @@ export default function Page(): JSX.Element {
 
       <p>
         Límites de metadatos, tamaños de captura y plazos verificados en la
-        documentación de Apple en agosto de 2026. Los tamaños de captura son lo
-        que Apple cambia con más frecuencia, así que confírmalos antes de generar
-        un set completo si lees esto bastante después.
+        documentación de Apple en agosto de 2026. Los tamaños de captura,
+        comprobados de nuevo el 22 de diciembre de 2026, son lo que Apple cambia
+        con más frecuencia, así que confírmalos antes de generar un set completo
+        si lees esto bastante después.
       </p>
     </ArticleLayout>
   );

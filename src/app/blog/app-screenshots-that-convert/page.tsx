@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import { ArticleLayout } from "@/components/layout/article-layout";
@@ -53,9 +54,19 @@ export default function Page(): JSX.Element {
             <td>8 per type</td>
           </tr>
           <tr>
-            <td>Phone reference size</td>
-            <td>6.7&Prime; = 1290&times;2796</td>
-            <td>Min 1080px on short side</td>
+            <td>Phone size, portrait</td>
+            <td>
+              6.9&Prime;: 1260&times;2736, 1290&times;2796 or 1320&times;2868
+            </td>
+            <td>320 to 3840px per side, long side up to 2.3&times; the short</td>
+          </tr>
+          <tr>
+            <td>Foldable phones</td>
+            <td>
+              iPhone Duo: 1398&times;2034 and 2007&times;2853, required starting
+              in April 2027
+            </td>
+            <td>Own section, 3 to 8 screenshots</td>
           </tr>
           <tr>
             <td>Feature graphic</td>
@@ -75,13 +86,28 @@ export default function Page(): JSX.Element {
         </tbody>
       </table>
       <p>
-        A few things people trip on. The App Store 6.7&Prime; size at
-        1290&times;2796 is the current iPhone reference - upload at exactly that
-        resolution to avoid resampling artifacts. Google Play&apos;s feature
-        graphic is mandatory and has no App Store equivalent, so it is easy to
-        forget; it appears at the top of your listing, so a blank or ugly one is
-        very visible. Both stores accept fewer than the maximum, but giving them
-        only two or three when competitors show eight looks thin.
+        A few things people trip on. The App Store takes only the exact pixel
+        sizes on{" "}
+        <a href="https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications">
+          Apple&apos;s list
+        </a>
+        , and it scales the 6.9&Prime; set down for smaller iPhones. iPhone Duo
+        needs its own set. Google Play&apos;s{" "}
+        <a href="https://support.google.com/googleplay/android-developer/answer/9866151?hl=en">
+          feature graphic is mandatory
+        </a>{" "}
+        and has no App Store equivalent, so it is easy to forget. Google also
+        shows it in app recommendations and ads, and as the cover of your preview
+        video. All other devices are in our{" "}
+        <Link href="/blog/app-store-screenshot-sizes">
+          list of screenshot sizes for both stores
+        </Link>
+        , and the foldable has{" "}
+        <Link href="/blog/iphone-duo-app-store-screenshots">its own guide</Link>.
+      </p>
+      <p>
+        Both stores accept fewer than the maximum, but giving them only two or
+        three when competitors show eight looks thin.
       </p>
 
       <h2>The first two frames are the ad</h2>
