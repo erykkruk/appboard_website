@@ -68,7 +68,7 @@ export default function Page(): JSX.Element {
           <tr>
             <td>Reviewer notified</td>
             <td>Yes</td>
-            <td>Yes</td>
+            <td>Yes, but not about an edited reply</td>
           </tr>
         </tbody>
       </table>
@@ -168,11 +168,13 @@ export default function Page(): JSX.Element {
       </p>
       <ol>
         <li>
-          <strong>One inbox.</strong>{" "}
-          Pull both stores&apos; reviews into a
-          single list so you are not logging into two consoles. In AppBoard you
-          group the iOS and the Android version of an app, and{" "}
-          <Link href="/docs/reviews">their reviews share one inbox</Link>.
+          <strong>One place.</strong>{" "}
+          Work through both stores&apos; reviews in one tool so you are not
+          logging into two consoles. In AppBoard you{" "}
+          <Link href="/docs/reviews">
+            read and answer the reviews of both stores in one panel
+          </Link>
+          , with a page for each app.
         </li>
         <li>
           <strong>A fixed cadence.</strong> Ten minutes, twice a week, beats a
@@ -186,7 +188,9 @@ export default function Page(): JSX.Element {
         </li>
         <li>
           <strong>Close loops on fixes.</strong> Keep a note of reviewers who hit
-          a bug, and when you ship the fix, go back and tell them.
+          a bug, and when you ship the fix, update your reply. Google Play
+          notifies the reviewer about your first reply, but not about an edit
+          unless they have changed the review since.
         </li>
       </ol>
       <p>

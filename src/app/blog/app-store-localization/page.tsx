@@ -218,9 +218,13 @@ export default function Page(): JSX.Element {
         The practical consequence: filling in additional locales multiplies your
         indexable keyword budget in a storefront you already sell in, without
         translating a single screenshot. That is a real and underused tactic. Two
-        caveats keep it honest. First, this indexing behaviour has been observed
-        by practitioners through controlled testing rather than documented by
-        Apple, so it can change. Second, repeating the same word across your
+        caveats keep it honest. First, Apple documents that people{" "}
+        <a href="https://developer.apple.com/help/app-store-connect/manage-app-information/localize-app-information">
+          can find your app by its localized keywords
+        </a>{" "}
+        wherever the App Store supports that language, but not that words from two
+        localizations do not combine. That rule comes from controlled testing by
+        practitioners, so it can change. Second, repeating the same word across your
         title, subtitle and keyword field, or across a primary and secondary
         locale, wastes budget; the union is what gets indexed, so every duplicate
         is a character you spent twice.
