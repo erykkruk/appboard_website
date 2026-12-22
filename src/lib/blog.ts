@@ -32,6 +32,16 @@ export interface BlogArticle {
 
 export const BLOG_ARTICLES: BlogArticle[] = [
   {
+    date: "2026-12-22",
+    description:
+      "The four accepted sizes, what Apple says about April 2027, the simulator commands that work, and how to upload both displays in one set.",
+    readingMinutes: 8,
+    slug: "iphone-duo-app-store-screenshots",
+    tag: "How-to",
+    title: "iPhone Duo App Store screenshots: sizes, capture and upload",
+    topic: "creatives",
+  },
+  {
     date: "2026-08-30",
     description:
       "Video outperforms static creative almost everywhere else, so what does it do in a store listing? The real numbers, how Apple and Google ship video differently, and the landscape trap that can leave your search result blank.",
@@ -64,12 +74,13 @@ export const BLOG_ARTICLES: BlogArticle[] = [
   {
     date: "2026-08-03",
     description:
-      "Every App Store and Google Play screenshot size required in 2026, verified against Apple and Google documentation, plus how to generate the whole set fast.",
+      "App Store and Google Play screenshot sizes for every device, iPhone Duo included, checked on Apple's and Google's own pages, and what each store does with sizes you leave out.",
     readingMinutes: 10,
     slug: "app-store-screenshot-sizes",
     tag: "Reference",
     title: "App Store screenshot sizes and dimensions (2026 guide)",
     topic: "creatives",
+    updated: "2026-12-22",
   },
   {
     date: "2026-08-01",
@@ -91,6 +102,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     tag: "Workflow",
     title: "The ASO checklist to run before every release",
     topic: "publishing",
+    updated: "2026-12-22",
   },
   {
     date: "2026-06-29",
@@ -101,6 +113,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     tag: "Reference",
     title: "App Store vs Google Play metadata: every field compared",
     topic: "metadata",
+    updated: "2026-12-22",
   },
   {
     date: "2026-06-22",
@@ -131,6 +144,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     tag: "Design",
     title: "App screenshots that convert: sizes, order, and message",
     topic: "creatives",
+    updated: "2026-12-22",
   },
   {
     date: "2026-06-01",
@@ -184,6 +198,7 @@ export const BLOG_ARTICLES_PL: BlogArticle[] = [
     tag: "App Store",
     title: "App Store Connect: publikacja aplikacji krok po kroku (2026)",
     topic: "publishing",
+    updated: "2026-12-22",
   },
   {
     date: "2026-08-03",
@@ -194,6 +209,7 @@ export const BLOG_ARTICLES_PL: BlogArticle[] = [
     tag: "Google Play",
     title: "Google Play Console: publikacja aplikacji krok po kroku (2026)",
     topic: "publishing",
+    updated: "2026-12-22",
   },
 ];
 
@@ -217,6 +233,7 @@ export const BLOG_ARTICLES_DE: BlogArticle[] = [
     tag: "Google Play",
     title: "Google Play Console: App veröffentlichen (Leitfaden 2026)",
     topic: "publishing",
+    updated: "2026-12-22",
   },
   {
     date: "2026-08-10",
@@ -227,6 +244,7 @@ export const BLOG_ARTICLES_DE: BlogArticle[] = [
     tag: "App Store",
     title: "App Store Connect: App veröffentlichen (Leitfaden 2026)",
     topic: "publishing",
+    updated: "2026-12-22",
   },
   {
     date: "2026-08-09",
@@ -270,6 +288,7 @@ export const BLOG_ARTICLES_ES: BlogArticle[] = [
     tag: "Google Play",
     title: "Google Play Console: cómo publicar una app (guía 2026)",
     topic: "publishing",
+    updated: "2026-12-22",
   },
   {
     date: "2026-08-10",
@@ -280,6 +299,7 @@ export const BLOG_ARTICLES_ES: BlogArticle[] = [
     tag: "App Store",
     title: "App Store Connect: cómo publicar una app (guía 2026)",
     topic: "publishing",
+    updated: "2026-12-22",
   },
   {
     date: "2026-08-09",
