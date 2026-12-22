@@ -83,7 +83,7 @@ const PRICES: PriceRow[] = [
     href: "https://www.mobileaction.co/pricing/",
     keywords500: "$69 (Basic: 8 apps, 500 keywords)",
     tool: "MobileAction",
-    withoutPaying: "7-day trial",
+    withoutPaying: "7-day trial, card required",
   },
   {
     entryPlan:
@@ -91,7 +91,7 @@ const PRICES: PriceRow[] = [
     href: "https://asomaster.app/",
     keywords500: "EUR 15.99",
     tool: "ASOMaster",
-    withoutPaying: "3-day trial",
+    withoutPaying: "3-day trial, card required",
   },
   {
     entryPlan: "Console, $19 per seat: listing editing, no keyword tracking",
@@ -112,7 +112,7 @@ const PRICES: PriceRow[] = [
     href: "https://trysonar.app/#pricing",
     keywords500: "$29",
     tool: "Sonar",
-    withoutPaying: "7-day trial",
+    withoutPaying: "7-day trial, card required",
   },
   {
     entryPlan: "Indie, $59: 5 apps, 500 keywords",
@@ -127,21 +127,21 @@ const PRICES: PriceRow[] = [
     href: "https://asodesk.com/pricing",
     keywords500: "$59",
     tool: "Asodesk",
-    withoutPaying: "1 app, 200 keywords, after a 7-day trial",
+    withoutPaying: "1 app, 200 keywords, after a 7-day trial that needs a card",
   },
   {
     entryPlan: "Essentials, EUR 69: 2 apps, 500 keywords",
     href: "https://appradar.com/pricing",
     keywords500: "EUR 69",
     tool: "App Radar",
-    withoutPaying: "7-day trial",
+    withoutPaying: "7-day trial, card required",
   },
   {
     entryPlan: "Essential, $99: 5 apps, 500 keywords",
     href: "https://www.apptweak.com/en/pricing",
     keywords500: "$99",
     tool: "AppTweak",
-    withoutPaying: "7-day trial; free plan for estimates only",
+    withoutPaying: "7-day trial, card required; free plan for estimates only",
   },
   {
     entryPlan: "By quote",
@@ -251,7 +251,7 @@ const MCP_SERVERS: McpRow[] = [
     writes: "Review replies on the App Store",
   },
   {
-    cost: "In every plan, also the free one, with 500 credits a month; most reads cost 12",
+    cost: "In every plan, also the free one, with 500 credits a month; most reads cost 12. The price table lists keyword research from Essential, $179, and your tracked keywords only from Team, $599",
     href: "https://appfollow.io/mcp",
     runs: "Hosted",
     tool: "AppFollow",
@@ -276,11 +276,11 @@ const MCP_SERVERS: McpRow[] = [
   },
   {
     cost: "From Pro, $29",
-    href: "https://asomap.com/",
+    href: "https://asomap.com/mcp-docs",
     runs: "Hosted",
     tool: "ASOMap",
     writes:
-      "Listings, screenshots, releases and review replies, after a preview and your yes",
+      "Listings, screenshots, releases and review replies; whether the assistant asks before it writes depends on its settings",
   },
   {
     cost: "From Console, $19 per seat",
@@ -330,12 +330,12 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Yes. App Store Connect and Google Play Console come with your developer accounts. Free plans that track keywords: AppFollow (500 keywords, seven days of history), Asodesk (200 keywords, one app), ASOMap (25 keywords, one app), ASOMobile (20 keywords, two apps), Applyra and AppDrift (five keywords, one app). AsoBeast is free if you host it yourself, and AppBoard is free while it is in beta.",
+      "Yes. App Store Connect and Google Play Console come with your developer accounts. Free plans that track keywords: AppFollow (500 keywords, seven days of history), Asodesk (200 keywords, one app, after a 7-day trial that needs a card), ASOMap (25 keywords, one app), ASOMobile (20 keywords, two apps), Applyra and AppDrift (five keywords, one app). AsoBeast is free if you host it yourself, and AppBoard is free while it is in beta.",
     question: "Are there free ASO tools?",
   },
   {
     answer:
-      "The cheapest paid plans in this comparison cost between $9 and $99 a month. Tracking 500 keywords costs from $9 a month with Astro, billed yearly, to $149.99 with Appfigures, and AppFollow includes 500 in its free plan. Sensor Tower is sold by quote.",
+      "The cheapest paid plans in this comparison cost between $9 and $99 a month. On monthly billing, tracking 500 keywords costs from $9.99 with Applyra to $149.99 with Appfigures. Billed yearly, ASOMaster is the cheapest at EUR 49 a year, about EUR 4 a month. AppFollow includes 500 keywords in its free plan. Sensor Tower is sold by quote.",
     question: "How much does ASO software cost?",
   },
   {
@@ -765,7 +765,8 @@ export default function Page(): JSX.Element {
         >
           a hosted, read-only server in beta
         </a>{" "}
-        for Apple Ads data.
+        for Apple Ads data. The announcement offers it to Full Access customers,
+        and the pricing page does not list it for the free Starter plan.
       </p>
 
       <h3 id="mcp-weekly-reports">
@@ -935,12 +936,13 @@ export default function Page(): JSX.Element {
         <li>
           Our <a href={`${APP_URL}/aso-check`}>free ASO check-up</a> covers the
           App Store and Google Play in 30 storefronts and gives you a report
-          link that we keep for 365 days. Its scores are sent to us.
+          link that we keep for 365 days. You get two check-ups a day without an
+          account. Its scores are sent to us.
         </li>
         <li>
           Free plans that track ranks: AppFollow (500 keywords, seven days of
-          history), Asodesk (200, after a 7-day trial), ASOMap (25), ASOMobile
-          (20), Applyra and AppDrift (5 each).
+          history), Asodesk (200, after a 7-day trial that needs a card), ASOMap
+          (25), ASOMobile (20), Applyra and AppDrift (5 each).
         </li>
       </ul>
       <p>
@@ -987,8 +989,16 @@ export default function Page(): JSX.Element {
           target="_blank"
         >
           keyword field of 100 characters
-        </a>
-        , Google Play has none. We list the differences in{" "}
+        </a>{" "}
+        (its{" "}
+        <a
+          href="https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information"
+          rel="noopener"
+          target="_blank"
+        >
+          App Store Connect reference
+        </a>{" "}
+        says 100 bytes), Google Play has none. We list the differences in{" "}
         <Link href="/blog/app-store-vs-google-play-metadata">
           App Store vs Google Play metadata
         </Link>

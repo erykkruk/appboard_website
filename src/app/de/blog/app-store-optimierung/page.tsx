@@ -48,7 +48,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Der Einstieg liegt je nach Anbieter zwischen rund 10 und 80 US-Dollar im Monat: Appfigures ab 9,99 USD pro Monat, Mobile Action ab 15 USD pro Monat, AppTweak ab 79 USD pro Monat, App Radar ab 69 EUR pro Monat, AppBoard ist in der Beta kostenlos. Auffällig ist, dass keine der deutschen ASO-Seiten Tools überhaupt mit Preisen nennt.",
+      "Der Einstieg liegt je nach Anbieter zwischen rund 10 und 100 US-Dollar im Monat: Appfigures ab 9,99 USD pro Monat, Mobile Action ab 15 USD pro Monat, AppTweak ab 99 USD pro Monat (79 USD bei jährlicher Zahlung), App Radar ab 69 EUR pro Monat, AppBoard ist in der Beta kostenlos. Auffällig ist, dass keine der deutschen ASO-Seiten Tools überhaupt mit Preisen nennt.",
     question: "Was kosten ASO Tools?",
   },
   {
@@ -189,7 +189,12 @@ export default function Page(): JSX.Element {
         normaler lateinischer Buchstabe belegt in UTF-8 ein Byte, ä, ö, ü und ß
         belegen jeweils zwei. &quot;Größe&quot; sind 5 Zeichen und 7 Bytes,
         &quot;Ernährungstagebuch&quot; sind 18 Zeichen und 19 Bytes. Ein
-        Zeichenzähler im Editor führt hier systematisch in die Irre.
+        Zeichenzähler im Editor führt hier systematisch in die Irre.{" "}
+        <a href="https://developer.apple.com/app-store/search/">
+          Apples Seite zur App-Store-Suche
+        </a>{" "}
+        nennt dagegen 100 Zeichen. Mit höchstens 100 Bytes halten Sie beide
+        Angaben ein.
       </p>
       <p>
         <strong>Zweitens die Komposita.</strong>{" "}
@@ -301,7 +306,8 @@ export default function Page(): JSX.Element {
       <h2>ASO Tools mit Preisen</h2>
       <p>
         Deutsche Ratgeber nennen Tools ohne Preise, was die Auswahl unmöglich
-        macht. Die folgenden Einstiegspreise stammen von den Anbieterseiten.
+        macht. Die folgenden Einstiegspreise stammen von den Anbieterseiten und
+        gelten bei monatlicher Zahlung.
       </p>
       <table>
         <thead>
@@ -324,7 +330,7 @@ export default function Page(): JSX.Element {
           </tr>
           <tr>
             <td>AppTweak</td>
-            <td>ab 79 USD pro Monat</td>
+            <td>ab 99 USD pro Monat</td>
             <td>Tiefste Keyword-Daten für beide Stores</td>
           </tr>
           <tr>
@@ -353,7 +359,7 @@ export default function Page(): JSX.Element {
         Apple-Ads-Kampagne liefert echte Suchbegriffe aus dem deutschen
         Storefront. Wer Metadaten, Historie und Screenshots an einer Stelle führen
         will, findet die Konditionen auf der{" "}
-        <Link href="/pricing">Preisseite von AppBoard</Link>.
+        <Link href="/de/pricing">Preisseite von AppBoard</Link>.
       </p>
 
       <h2>Plan für die ersten 30 Tage</h2>

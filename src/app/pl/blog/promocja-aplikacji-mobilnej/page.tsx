@@ -17,7 +17,7 @@ const article = getArticlePl(SLUG);
 
 export const metadata: Metadata = buildPageMetadata({
   description:
-    "Ile kosztuje promocja aplikacji mobilnej w Polsce: stawki agencji w złotówkach, benchmarki CPI, kanały które działają i moment, w którym warto zlecić to na zewnątrz.",
+    "Ile kosztuje promocja aplikacji mobilnej w Polsce: stawki agencji w złotówkach, benchmarki CPI, kanały, które działają, i kiedy zlecić to na zewnątrz.",
   languages: buildBlogAlternates(EN_SLUG),
   locale: "pl_PL",
   path: `/pl/blog/${SLUG}`,
@@ -380,13 +380,14 @@ export default function Page(): JSX.Element {
           zamknięcie konta dewelopera.
         </li>
         <li>
-          <strong>Efekty obiecane w dni.</strong> Zaindeksowanie nowych metadanych
-          zajmuje tygodnie.
+          <strong>Efekty obiecane w dni.</strong> Pierwsze ruchy pozycji widać
+          zwykle dopiero po 2 do 4 tygodniach od zaindeksowania nowych
+          metadanych.
         </li>
         <li>
           <strong>Brak odpowiedzi na pytanie, skąd pochodzą dane o słowach
           kluczowych.</strong> Jeśli nie potrafią wymienić narzędzia, odsprzedają
-          Ci subskrypcję za 79 USD.
+          Ci subskrypcję za 99 USD.
         </li>
         <li>
           <strong>Case study bez metodologii.</strong> Wykres z pionową kreską i
@@ -429,7 +430,7 @@ export default function Page(): JSX.Element {
         potrzebujesz kogoś z zewnątrz, i brief, z którym da się rozmawiać. Do
         prowadzenia tego wszystkiego w jednym miejscu, z historią zmian i
         podglądem różnic między wersją roboczą a opublikowaną, robimy{" "}
-        <Link href="/pricing">AppBoard, darmowy w wersji beta</Link>.
+        <Link href="/pl/pricing">AppBoard, darmowy w wersji beta</Link>.
       </p>
 
       <h2>Najczęściej zadawane pytania</h2>

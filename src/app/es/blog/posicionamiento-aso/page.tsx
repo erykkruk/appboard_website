@@ -174,7 +174,11 @@ export default function Page(): JSX.Element {
         <strong>100 bytes</strong>. En UTF-8, una letra latina sin acento ocupa
         un byte, pero <strong>á, é, í, ó, ú y ñ ocupan dos</strong>. El contador
         de caracteres de tu editor no te está diciendo la verdad sobre el espacio
-        que te queda.
+        que te queda.{" "}
+        <a href="https://developer.apple.com/app-store/search/">
+          La página de Apple sobre la búsqueda
+        </a>{" "}
+        habla de 100 caracteres. Con 100 bytes como máximo cumples las dos.
       </p>
       <table>
         <thead>
@@ -329,7 +333,8 @@ export default function Page(): JSX.Element {
       </ul>
       <p>
         No es una anécdota: si una guía recomienda herramientas muertas, sus
-        límites de caracteres y sus tácticas vienen de la misma época.
+        límites de caracteres y sus tácticas vienen de la misma época. Los
+        precios de esta tabla son con pago mensual.
       </p>
       <table>
         <thead>
@@ -352,7 +357,7 @@ export default function Page(): JSX.Element {
           </tr>
           <tr>
             <td>AppTweak</td>
-            <td>Desde 79 USD/mes</td>
+            <td>Desde 99 USD/mes</td>
             <td>Los datos de keywords más profundos en ambas tiendas</td>
           </tr>
           <tr>
@@ -439,7 +444,7 @@ export default function Page(): JSX.Element {
         El trabajo se dispersa entre dos consolas, varios idiomas y ningún
         historial. A los tres meses nadie recuerda qué se cambió, cuándo, ni cómo
         era la descripción antes del retoque que hundió la conversión. Por eso
-        hacemos <Link href="/pricing">AppBoard, gratis en beta</Link>: las dos
+        hacemos <Link href="/es/pricing">AppBoard, gratis en beta</Link>: las dos
         tiendas en un panel, metadatos por idioma, historial con diferencias y
         reversión, y un editor de capturas que exporta en las medidas exactas.
       </p>

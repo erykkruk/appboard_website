@@ -284,7 +284,7 @@ export default function Page(): JSX.Element {
         <strong>unos 800 a 1.200 EUR de coste de oportunidad</strong> y el
         mantenimiento <strong>entre 160 y 320 EUR al mes</strong>. Súmale la
         herramienta si contratas una: desde 9,99 USD al mes en la gama de
-        entrada, hasta 79 USD o 69 EUR al mes en las profesionales.
+        entrada, hasta 99 USD o 69 EUR al mes en las profesionales.
       </p>
       <p>
         El punto de equilibrio queda claro: una agencia que te pida 350 EUR por
@@ -447,7 +447,7 @@ export default function Page(): JSX.Element {
       </p>
       <p>
         Para el trabajo del día a día hacemos{" "}
-        <Link href="/pricing">AppBoard, gratis en beta</Link>: las dos tiendas en
+        <Link href="/es/pricing">AppBoard, gratis en beta</Link>: las dos tiendas en
         un panel, metadatos por idioma, historial de cambios con diferencias y
         reversión, y un{" "}
         <a href={`${APP_URL}/editor`}>editor de capturas</a> que exporta en las

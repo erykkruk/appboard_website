@@ -179,12 +179,13 @@ export const BLOG_ARTICLES_PL: BlogArticle[] = [
   {
     date: "2026-08-09",
     description:
-      "Ile realnie kosztuje promocja aplikacji mobilnej w Polsce: stawki agencji w złotówkach, benchmarki CPI, kanały które działają i moment, w którym warto zlecić to na zewnątrz.",
+      "Ile realnie kosztuje promocja aplikacji mobilnej w Polsce: stawki agencji w złotówkach, benchmarki CPI, kanały, które działają, i moment, w którym warto zlecić to na zewnątrz.",
     readingMinutes: 12,
     slug: "promocja-aplikacji-mobilnej",
     tag: "Marketing",
     title: "Promocja aplikacji mobilnej: ile to kosztuje i co naprawdę działa",
     topic: "strategy",
+    updated: "2026-12-22",
   },
   {
     date: "2026-08-07",
@@ -195,6 +196,7 @@ export const BLOG_ARTICLES_PL: BlogArticle[] = [
     tag: "ASO",
     title: "Pozycjonowanie aplikacji mobilnych (ASO): przewodnik na 2026",
     topic: "metadata",
+    updated: "2026-12-22",
   },
   {
     date: "2026-08-05",
@@ -263,6 +265,7 @@ export const BLOG_ARTICLES_DE: BlogArticle[] = [
     tag: "ASO",
     title: "App Store Optimierung (ASO): der Leitfaden für 2026",
     topic: "metadata",
+    updated: "2026-12-22",
   },
   {
     date: "2026-08-08",
@@ -273,6 +276,7 @@ export const BLOG_ARTICLES_DE: BlogArticle[] = [
     tag: "Marketing",
     title: "Was kostet ASO? Agentur, Tools oder selbst machen (2026)",
     topic: "strategy",
+    updated: "2026-12-22",
   },
 ];
 
@@ -319,6 +323,7 @@ export const BLOG_ARTICLES_ES: BlogArticle[] = [
     tag: "ASO",
     title: "Posicionamiento ASO: la guía completa de 2026",
     topic: "metadata",
+    updated: "2026-12-22",
   },
   {
     date: "2026-08-08",
@@ -329,6 +334,7 @@ export const BLOG_ARTICLES_ES: BlogArticle[] = [
     tag: "Marketing",
     title: "Agencia ASO: precios reales y cuándo merece la pena (2026)",
     topic: "strategy",
+    updated: "2026-12-22",
   },
 ];
 

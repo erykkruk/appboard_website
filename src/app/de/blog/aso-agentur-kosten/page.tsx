@@ -259,7 +259,7 @@ export default function Page(): JSX.Element {
         Für die Entscheidung reicht eine ehrliche Rechnung mit den eigenen
         Zahlen. Die veröffentlichten Agenturpreise stehen oben, die
         Tool-Einstiegspreise liegen bei den gängigen Anbietern zwischen rund 10
-        und 80 US-Dollar im Monat, aufgeschlüsselt im Beitrag zur{" "}
+        und 100 US-Dollar im Monat, aufgeschlüsselt im Beitrag zur{" "}
         <Link href="/de/blog/app-store-optimierung">App Store Optimierung</Link>.
         Die dritte Größe, die interne Stelle, lässt sich nicht pauschal beziffern:
         Sie besteht aus Bruttogehalt, Arbeitgeberanteilen, Tools und
@@ -418,7 +418,7 @@ export default function Page(): JSX.Element {
           App Store Connect
         </Link>
         . Für Metadaten, Änderungshistorie und Screenshots an einer Stelle: die{" "}
-        <Link href="/pricing">Konditionen von AppBoard</Link>, in der Beta
+        <Link href="/de/pricing">Konditionen von AppBoard</Link>, in der Beta
         kostenlos.
       </p>
       <p>

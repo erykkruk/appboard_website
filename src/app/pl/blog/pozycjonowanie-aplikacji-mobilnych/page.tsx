@@ -162,10 +162,15 @@ export default function Page(): JSX.Element {
         ma limit <strong>100 bajtów, nie 100 znaków</strong>. W UTF-8 zwykła
         łacińska litera zajmuje jeden bajt, ale{" "}
         <strong>polskie znaki diakrytyczne zajmują po dwa</strong>. Wyraz
-        &quot;ćwiczenia&quot; to dziesięć znaków i jedenaście bajtów.
-        &quot;żółć&quot; to cztery znaki i siedem bajtów. Zestaw słów z
+        &quot;ćwiczenia&quot; to dziewięć znaków i dziesięć bajtów.
+        &quot;żółć&quot; to cztery znaki i osiem bajtów. Zestaw słów z
         ogonkami wyczerpie limit szybciej, niż pokazuje licznik znaków w
-        zwykłym edytorze.
+        zwykłym edytorze.{" "}
+        <a href="https://developer.apple.com/app-store/search/">
+          Strona Apple o wyszukiwaniu
+        </a>{" "}
+        podaje 100 znaków. Jeśli zmieścisz się w 100 bajtach, spełniasz oba
+        warunki.
       </p>
       <p>
         Do tego dochodzi odmiana. Polski rzeczownik ma siedem przypadków w dwóch
@@ -287,10 +292,10 @@ export default function Page(): JSX.Element {
 
       <h2>Narzędzia: co jeszcze istnieje</h2>
       <p>
-        Ważna uwaga zanim wymienię: <strong>nie ma polskiego narzędzia
+        Ważna uwaga, zanim wymienię: <strong>nie ma polskiego narzędzia
         ASO</strong>. Wszystkie produkty polecane w polskich poradnikach są
         zagraniczne, a polski rynek jest dla nich marginalny, co widać w jakości
-        danych.
+        danych. Ceny w tabeli dotyczą płatności co miesiąc.
       </p>
       <table>
         <thead>
@@ -313,7 +318,7 @@ export default function Page(): JSX.Element {
           </tr>
           <tr>
             <td>AppTweak</td>
-            <td>79 USD/mies.</td>
+            <td>99 USD/mies.</td>
             <td>Najgłębsze dane o słowach kluczowych w obu sklepach</td>
           </tr>
           <tr>
@@ -406,7 +411,7 @@ export default function Page(): JSX.Element {
         historii zmian. Po trzech miesiącach nikt już nie pamięta, co i kiedy
         zmieniono ani jak wyglądał opis przed poprawką, która zbiła konwersję.
         Dlatego robimy{" "}
-        <Link href="/pricing">AppBoard, darmowy w wersji beta</Link>: oba sklepy
+        <Link href="/pl/pricing">AppBoard, darmowy w wersji beta</Link>: oba sklepy
         w jednym panelu, metadane per język, historia zmian z podglądem różnic i
         możliwością cofnięcia oraz edytor zrzutów ekranu eksportujący w
         dokładnych wymiarach sklepów.
