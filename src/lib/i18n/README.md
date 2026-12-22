@@ -1,6 +1,6 @@
 # Internationalization
 
-The site ships English and Polish. English lives at the root (`/pricing`), every
+The site ships English, Polish, German and Spanish. English lives at the root (`/pricing`), every
 other locale lives under its prefix (`/pl/pricing`). English URLs are indexed and
 must never move or redirect.
 
@@ -40,11 +40,11 @@ is the first one alone. Marketing content and marketing components are keyed by
 docs or legal translation. Shared chrome, the article layout and the globally
 mounted feedback widget are keyed by `Locale` and must cover every market.
 
-Current state: `en` and `pl` are `site`; `de` and `es` are `blog`.
+Current state: `en`, `pl`, `de` and `es` are all `site`. No locale is `blog`.
 
 A `blog` locale is filtered out of `localesForPath`, so it never reaches the
 sitemap, the `hreflang` alternates or the language switcher on a marketing page.
-There is no way to emit a link to `/de/pricing` when German is blog-scoped. On
+There is no way to emit a link to `/fr/pricing` when French is blog-scoped. On
 blog pages it behaves like any other locale, and `localeHome` sends it to its
 blog index rather than a marketing homepage it does not have.
 
@@ -65,26 +65,26 @@ files and fails until both are there.
 
 ## Adding a locale
 
-Say you are adding German as a **blog-only** locale, which is the plan for German
-and Spanish.
+Say you are adding French as a **blog-only** locale.
 
-1. **Registry.** Add `"de"` to `LOCALES` in `locales.ts` and a `de` entry to
-   `LOCALE_CONFIG` with `scope: "blog"` (`hreflang: "de-DE"`, `ogLocale: "de_DE"`,
-   `pathPrefix: "/de"`, `label: "Deutsch"`). The switcher, `buildAlternates` and
+1. **Registry.** Add `"fr"` to `BLOG_ONLY_LOCALES` in `locales.ts`, join both lists
+   in `LOCALES`, and add a `fr` entry to `LOCALE_CONFIG` with `scope: "blog"`
+   (`hreflang: "fr-FR"`, `ogLocale: "fr_FR"`, `pathPrefix: "/fr"`,
+   `label: "Français"`). The switcher, `buildAlternates` and
    the sitemap pick it up automatically and confine it to the blog.
-2. **Dictionary.** Add a `DE` object in `dictionaries.ts` and register it in the
+2. **Dictionary.** Add a `FR` object in `dictionaries.ts` and register it in the
    `CHROME` map. Only the blog nav entries matter for a blog-only locale, but the
    type requires the full object.
-3. **Content.** Add `BLOG_ARTICLES_DE` and register it in `BLOG_ARTICLES_BY_LOCALE`
-   in `src/lib/blog.ts`, then create `src/app/de/blog/page.tsx` and one page per
+3. **Content.** Add `BLOG_ARTICLES_FR` and register it in `BLOG_ARTICLES_BY_LOCALE`
+   in `src/lib/blog.ts`, then create `src/app/fr/blog/page.tsx` and one page per
    article. The registry test fails until every registered path has a page, so
    you cannot half-ship a locale.
-4. **Translated slugs.** Add a `de` path to the `TRANSLATED_PATHS` entry of each
-   article that has a German counterpart. Articles without one simply advertise no
-   German alternate.
+4. **Translated slugs.** Add a `fr` path to the `TRANSLATED_PATHS` entry of each
+   article that has a French counterpart. Articles without one simply advertise no
+   French alternate.
 
-For a **full-site** locale, use `scope: "site"` and additionally add a `de` key to
-each `content/*.ts` file plus the page files under `src/app/de/...` mirroring the
+For a **full-site** locale, use `scope: "site"` and additionally add a `fr` key to
+each `content/*.ts` file plus the page files under `src/app/fr/...` mirroring the
 English routes.
 
 No other file needs changing. The sitemap, `hreflang` alternates, the switcher

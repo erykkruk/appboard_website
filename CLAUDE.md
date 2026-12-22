@@ -33,14 +33,14 @@ src/
 │   ├── layout.tsx                # Root layout with metadata & structured data
 │   ├── page.tsx                  # Homepage/landing page
 │   ├── globals.css               # Global styles + Tailwind
-│   ├── features/                 # Features page
 │   ├── pricing/                  # Pricing page
 │   ├── blog/                     # Blog section
 │   ├── docs/                     # Documentation section
-│   ├── contact/                  # Contact page
-│   ├── sitemap.xml/              # Dynamic sitemap
-│   ├── robots.txt/               # Robots configuration
-│   └── api/                      # API routes
+│   ├── aso-check/                # Free ASO check-up (also keyword-check/, screenshot-editor/)
+│   ├── de/, es/, pl/             # The same pages in German, Spanish and Polish
+│   ├── llms.txt/                 # Page list for AI crawlers
+│   ├── sitemap.ts                # Dynamic sitemap
+│   └── robots.ts                 # Robots configuration
 ├── components/
 │   ├── layout/                   # Layout components (Header, Footer, Navigation)
 │   │   └── index.ts             # Barrel exports
@@ -67,28 +67,32 @@ public/
 
 ## Internationalization
 
-The site ships English and Polish and is built for more locales. English stays at
-the root (`/pricing`) and is indexed — never move or redirect an English URL.
+The site ships English, Polish, German and Spanish, every page in all four
+languages. Only the blog differs: each language has its own articles. English
+stays at the root (`/pricing`) and is indexed — never move or redirect an English URL.
 Other locales live under a prefix (`/pl/pricing`).
 
 Everything derives from `src/lib/i18n/`: `locales.ts` (registry), `routes.ts`
-(EN/PL route pairs, `buildAlternates`), `dictionaries.ts` (shared header/footer
+(route pairs, `buildAlternates`), `dictionaries.ts` (shared header/footer
 chrome), and `content/*.ts` (per-surface copy keyed by locale). The sitemap, the
 `hreflang` tags, the language switcher and the route-pairing test all read from
 `ROUTE_PAIRS`, so the registry cannot drift from the filesystem.
 
 Each locale declares a **scope**: `site` (every page) or `blog` (the blog only,
-for markets where we publish articles but do not translate the product). A
+for markets where we publish articles but do not translate the product). All four
+locales are `site` today; the `blog` scope is kept for a future market. A
 blog-scoped locale is filtered out of the sitemap, the `hreflang` alternates and
-the language switcher on every non-blog page, so it can never produce a dead link
-like `/de/pricing`. EN and PL are `site`; DE and ES are `blog`. The split is enforced by types: marketing surfaces are keyed by `SiteLocale`, shared chrome by `Locale`.
+the language switcher on every non-blog page, so it can never produce a dead link.
+The split is enforced by types: marketing surfaces are keyed by `SiteLocale`,
+shared chrome by `Locale`.
 
 **Adding a locale** = registry entry + dictionary + per-page content files and
 routes. Nothing else. Full instructions in `src/lib/i18n/README.md`.
 
 Rules: pages pass `locale` explicitly to `Header`, `Footer` and sections (default
 `DEFAULT_LOCALE`); non-default locales set `lang` on their main element; canonical
-points at itself and `x-default` at English; product terms (App Store, Google
+points at itself; `x-default` points at the English page and is left out when a
+page has no English version; product terms (App Store, Google
 Play, ASO, listing, open source, self-hosting) stay English in every locale.
 
 ## Architecture Pattern
@@ -258,7 +262,7 @@ This project uses a specialized agent system for code quality and consistency. *
 This is a public-facing marketing website — SEO is paramount.
 
 1. **Every new page** MUST have unique metadata (title 50-60 chars, description 150-160 chars, canonical URL, OG image)
-2. **Every new page** MUST be added to `sitemap.xml/route.ts`
+2. **Every new page** MUST be added to `src/lib/site-pages.ts` (docs: `src/lib/docs.ts`, articles: `src/lib/blog.ts`). `src/app/sitemap.ts` and `llms.txt` are built from these lists
 3. **Schema markup** on every page where relevant (use `src/lib/schema.ts` generators)
 4. **AI-friendly content** — definition blocks, standalone fragments, FAQ sections, comparison tables
 5. **NEVER block AI bots** in robots.txt (GPTBot, PerplexityBot, ClaudeBot, Google-Extended)
@@ -273,7 +277,7 @@ This is a public-facing marketing website — SEO is paramount.
 
 ### Key Features to Showcase
 - **App Store Optimization** — keyword research, metadata optimization
-- **Keyword Tracking** — real-time rankings for App Store and Google Play
+- **Keyword Tracking** — rankings for App Store (00:00 and 12:00) and Google Play (once a day)
 - **Listing Management** — manage app metadata across stores
 - **Screenshot Tools** — visual optimization for store listings
 - **AI-Powered Metadata** — AI generation for titles, descriptions, keywords
@@ -284,8 +288,32 @@ This is a public-facing marketing website — SEO is paramount.
 - **ASO Made Simple** — powerful tools, easy interface
 - **AI-Powered Optimization** — metadata generation, keyword suggestions
 - **Multi-Store Support** — App Store + Google Play in one place
-- **Real-Time Analytics** — keyword rankings, download tracking
-- **Team Collaboration** — workspace-based multi-user access
+
+### Facts Texts Must Not Get Wrong
+Check a claim about AppBoard against the code of the panel and the backend, and a
+claim about a store or another tool against its own page, on the day you write it.
+
+- One account has one workspace. There are no teams, invites or roles.
+- Up to 80 tracked keywords per market and app. App Store positions are checked at
+  00:00 and 12:00, Google Play once a day.
+- Store credentials are encrypted at rest with a server key. The end-to-end
+  encrypted vault is optional.
+- The change history holds texts published from the Text & keywords page. Restoring
+  an old value creates a draft.
+- Screenshots go to the store when you upload, reorder or delete them. They are not
+  drafts. App previews (video) are not supported.
+- The free screenshot editor keeps everything in the browser. The free ASO check-up
+  sends its scores to AppBoard and keeps a report for 365 days. It covers 30
+  storefronts.
+- The MCP server runs on the user's computer over STDIO. There is no hosted one.
+- The code is source-available under PolyForm Noncommercial 1.0.0. Do not write
+  "open source" in new text.
+
+### Dates on Articles
+`updated` in `src/lib/blog.ts` is the day of the last change a reader would notice.
+It is shown on the page and sent as `dateModified` and as `lastmod` in the sitemap.
+Set it when facts change, not for typo fixes. When an article says "checked on" a
+date, move that date only after you read the sources again.
 
 ### Design Direction
 - Modern SaaS landing page
