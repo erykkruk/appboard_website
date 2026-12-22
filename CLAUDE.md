@@ -69,7 +69,8 @@ public/
 
 The site ships English, Polish, German and Spanish. All four have the marketing
 pages, the docs index and a blog with articles of their own. The docs guides, the
-policy and the terms exist in English and Polish only. English stays at the root (`/pricing`) and is indexed — never move or redirect an English URL.
+policy and the terms exist in English and Polish only. English stays at the root
+(`/pricing`) and is indexed. Never move or redirect an English URL.
 Other locales live under a prefix (`/pl/pricing`).
 
 Everything derives from `src/lib/i18n/`: `locales.ts` (registry), `routes.ts`
@@ -277,7 +278,7 @@ This is a public-facing marketing website — SEO is paramount.
 
 ### Key Features to Showcase
 - **App Store Optimization** — keyword research, metadata optimization
-- **Keyword Tracking** — rankings for App Store (00:00 and 12:00) and Google Play (once a day)
+- **Keyword Tracking** - rankings for App Store (00:00 and 12:00) and Google Play (once a day)
 - **Listing Management** — manage app metadata across stores
 - **Screenshot Tools** — visual optimization for store listings
 - **AI-Powered Metadata** — AI generation for titles, descriptions, keywords
