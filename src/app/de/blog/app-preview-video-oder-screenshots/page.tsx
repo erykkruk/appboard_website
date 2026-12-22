@@ -41,7 +41,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Der App Store erlaubt bis zu 3 App Previews pro Lokalisierung, jeweils 15 bis 30 Sekunden, als Datei hochgeladen (M4V, MP4 oder MOV, bis 500 MB). Google Play nimmt ein Promo-Video pro Store-Eintrag, und zwar ausschließlich als URL eines einzelnen YouTube-Videos, nicht als Playlist und nicht als Kanal.",
+      "Der App Store erlaubt bis zu 3 App Previews pro Gerätegröße und Sprache, jeweils 15 bis 30 Sekunden, als Datei hochgeladen (M4V, MP4 oder MOV, bis 500 MB). Google Play nimmt ein Promo-Video pro Store-Eintrag, und zwar ausschließlich als URL eines einzelnen YouTube-Videos, nicht als Playlist und nicht als Kanal.",
     question: "Wie viele Videos sind im App Store und bei Google Play möglich?",
   },
   {
@@ -57,7 +57,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Ja, in beiden Stores. Im App Store sind Videos pro Lokalisierung hinterlegt. Bei Google Play werden die Grafiken des Store-Eintrags inklusive Video pro Sprache lokalisiert. Zusätzlich hat Play eine eigene, selten genutzte Fläche: unter Nutzer gewinnen, Store-Präsenz, YouTube-Videos hinterlegen Sie Kanäle oder Playlists mit gesetzter Sprache, eine Sprache pro Kanal.",
+      "Ja, in beiden Stores. Im App Store sind Videos pro Lokalisierung hinterlegt. Bei Google Play werden die Grafiken des Store-Eintrags inklusive Video pro Sprache lokalisiert. Zusätzlich hat Play eine eigene, selten genutzte Fläche: unter Mehr Nutzer gewinnen, App-Präsenz im Play Store, YouTube-Videos hinterlegen Sie Kanäle oder Playlists mit gesetzter Sprache, eine Sprache pro Kanal.",
     question: "Lässt sich pro Sprache ein eigenes Video hinterlegen?",
   },
 ];
@@ -217,7 +217,7 @@ export default function Page(): JSX.Element {
         <tbody>
           <tr>
             <td>Videos pro Eintrag</td>
-            <td>Bis zu 3 pro Lokalisierung</td>
+            <td>Bis zu 3 pro Gerätegröße und Sprache</td>
             <td>1 Promo-Video pro Store-Eintrag</td>
           </tr>
           <tr>
@@ -261,7 +261,10 @@ export default function Page(): JSX.Element {
 
       <h2>Play: YouTube-Kanäle pro Sprache</h2>
       <p>
-        Unter <strong>Nutzer gewinnen, Store-Präsenz, YouTube-Videos</strong>{" "}
+        Unter{" "}
+        <strong>
+          Mehr Nutzer gewinnen, App-Präsenz im Play Store, YouTube-Videos
+        </strong>{" "}
         hinterlegen Sie dem Eintrag Kanäle oder Playlists mit gesetzter Sprache,
         eine Sprache pro Kanal. Ein Eintrag in vier Sprachen kann so vier
         Videoflächen tragen statt einer. Sehr wenige tun das. Die Regeln:
@@ -278,8 +281,8 @@ export default function Page(): JSX.Element {
           für den Tab Spiele, 180 Tage für den Tab Apps.
         </li>
         <li>
-          Erforderlich sind Premium growth tools und das Recht zur Verwaltung der
-          Store-Präsenz.
+          Erforderlich sind Premium growth tools und das Recht &quot;App-Präsenz
+          im Play Store verwalten&quot;.
         </li>
         <li>Eine Playlist für eine App, mehrere für ein Spiel.</li>
       </ul>

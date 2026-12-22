@@ -26,7 +26,7 @@ export const metadata: Metadata = buildPageMetadata({
 const FAQ: FaqEntry[] = [
   {
     answer:
-      "App Store Connect supports 50 languages and locales for app metadata. Google lists 86 for store listing translations. Both counts include regional variants, such as English for India or French for Canada. We counted both lists on December 22, 2026. Older articles give other figures, so check the lists themselves before you plan around a number.",
+      "App Store Connect supports 50 languages and locales for app metadata. Google lists 86 for store listing translations. Both counts include regional variants, such as English for Canada or French for Canada. We counted both lists on December 22, 2026. Older articles give other figures, so check the lists themselves before you plan around a number.",
     question: "How many languages do the App Store and Google Play support?",
   },
   {

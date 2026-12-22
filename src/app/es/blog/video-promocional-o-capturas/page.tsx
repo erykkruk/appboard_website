@@ -41,7 +41,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "App Store permite hasta 3 vídeos de presentación por localización, de 15 a 30 segundos, subidos como archivo (M4V, MP4 o MOV, hasta 500 MB). Google Play acepta un vídeo promocional por ficha de Play Store, y solo como URL de un vídeo concreto de YouTube, no de una lista de reproducción ni de un canal.",
+      "App Store permite hasta 3 vídeos de presentación por tamaño de dispositivo e idioma, de 15 a 30 segundos, subidos como archivo (M4V, MP4 o MOV, hasta 500 MB). Google Play acepta un vídeo promocional por ficha de Play Store, y solo como URL de un vídeo concreto de YouTube, no de una lista de reproducción ni de un canal.",
     question: "¿Cuántos vídeos se pueden añadir en App Store y Google Play?",
   },
   {
@@ -57,7 +57,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Sí, en las dos tiendas. En App Store los vídeos van por localización. En Google Play los gráficos de la ficha, vídeo incluido, se localizan por idioma. Además Play tiene una superficie aparte y poco usada: en Aumentar usuarios, Presencia en Play Store, Vídeos de YouTube se enlazan canales o listas de reproducción con un idioma asignado, un idioma por canal.",
+      "Sí, en las dos tiendas. En App Store los vídeos van por localización. En Google Play los gráficos de la ficha, vídeo incluido, se localizan por idioma. Además Play tiene una superficie aparte y poco usada: en Aumentar usuarios, Presencia en Google Play Store, Vídeos de YouTube se enlazan canales o listas de reproducción con un idioma asignado, un idioma por canal.",
     question: "¿Se puede poner un vídeo distinto para cada idioma?",
   },
 ];
@@ -218,7 +218,7 @@ export default function Page(): JSX.Element {
         <tbody>
           <tr>
             <td>Vídeos por ficha</td>
-            <td>Hasta 3 por localización</td>
+            <td>Hasta 3 por tamaño de dispositivo e idioma</td>
             <td>1 vídeo promocional por ficha</td>
           </tr>
           <tr>
@@ -264,7 +264,7 @@ export default function Page(): JSX.Element {
       <p>
         En{" "}
         <strong>
-          Aumentar usuarios, Presencia en Play Store, Vídeos de YouTube
+          Aumentar usuarios, Presencia en Google Play Store, Vídeos de YouTube
         </strong>{" "}
         enlazas a la ficha canales o listas con un idioma asignado, un idioma por
         canal. Una ficha en cuatro idiomas puede llevar cuatro superficies de

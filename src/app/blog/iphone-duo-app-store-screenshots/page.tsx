@@ -182,8 +182,14 @@ export default function Page(): JSX.Element {
       <h3>Is one display enough?</h3>
       <p>
         Apple puts all four sizes in one group, and we found no Apple sentence
-        that demands both displays. We also found none that says one is enough.
-        Add at least one of each and the question goes away.
+        that demands both displays. Its{" "}
+        <a href="https://developer.apple.com/help/app-review/guideline-reference/2-3-3-screenshots">
+          help page on guideline 2.3.3
+        </a>{" "}
+        says that &quot;one screenshot for a device is sufficient as long as it
+        shows your app in use&quot;, without naming iPhone Duo. We recommend at
+        least one of each anyway, because your app looks different on the two
+        displays.
       </p>
 
       <h2>Capture both displays in the simulator</h2>
@@ -509,9 +515,12 @@ export default function Page(): JSX.Element {
         By default, both tools use the older screenshot sets with a display type{" "}
         <code>APP_IPHONE_DUO</code>{" "}
         that Apple&apos;s documentation does not
-        list. Since version 6.3.0, asc can use the App Asset Library instead. It
-        then needs the ID of the language version, adds to the screenshots
-        already there and cannot replace them:
+        list. Since version 6.3.0, the upload command of asc can use the App Asset
+        Library instead. With <code>--asset-library</code> it adds to the
+        screenshots already there and cannot be combined with{" "}
+        <code>--replace</code>. To remove old ones, use the separate command{" "}
+        <code>asc asset-library placements delete</code>. The upload needs the ID
+        of the language version:
       </p>
       <pre>
         <code>{ASC_LIBRARY}</code>

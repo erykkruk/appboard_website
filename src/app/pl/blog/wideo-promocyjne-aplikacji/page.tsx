@@ -40,7 +40,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "App Store pozwala na maksymalnie 3 filmy App Preview na każdą lokalizację, długości 15 do 30 sekund, wgrywane jako plik (M4V, MP4 lub MOV, do 500 MB). Google Play przyjmuje jeden film promocyjny na kartę produktu i tylko jako adres URL pojedynczego filmu w YouTube, nie playlisty i nie kanału.",
+      "App Store pozwala na maksymalnie 3 filmy App Preview na każdy rozmiar urządzenia i język, długości 15 do 30 sekund, wgrywane jako plik (M4V, MP4 lub MOV, do 500 MB). Google Play przyjmuje jeden film promocyjny na kartę produktu i tylko jako adres URL pojedynczego filmu w YouTube, nie playlisty i nie kanału.",
     question: "Ile filmów można dodać w App Store i Google Play?",
   },
   {
@@ -56,7 +56,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Tak, w obu sklepach. W App Store filmy są per lokalizacja. W Google Play grafiki karty produktu, razem z filmem, są lokalizowane per język. Dodatkowo Play ma osobną, rzadko używaną funkcję: w sekcji Rozwijaj odbiorców, Obecność w sklepie, Filmy w YouTube podpinasz kanały lub playlisty z ustawionym językiem, po jednym języku na kanał.",
+      "Tak, w obu sklepach. W App Store filmy są per lokalizacja. W Google Play grafiki karty produktu, razem z filmem, są lokalizowane per język. Dodatkowo Play ma osobną, rzadko używaną funkcję: w sekcji Zwiększaj liczbę użytkowników, Obecność w sklepie, Filmy w YouTube podpinasz kanały lub playlisty z ustawionym językiem, po jednym języku na kanał.",
     question: "Czy da się dodać osobne wideo dla każdego języka?",
   },
 ];
@@ -214,7 +214,7 @@ export default function Page(): JSX.Element {
         <tbody>
           <tr>
             <td>Liczba filmów</td>
-            <td>Do 3 na lokalizację</td>
+            <td>Do 3 na rozmiar urządzenia i język</td>
             <td>1 film promocyjny na kartę produktu</td>
           </tr>
           <tr>
@@ -258,7 +258,9 @@ export default function Page(): JSX.Element {
       <h2>Play: kanały YouTube per język</h2>
       <p>
         W sekcji{" "}
-        <strong>Rozwijaj odbiorców, Obecność w sklepie, Filmy w YouTube</strong>{" "}
+        <strong>
+          Zwiększaj liczbę użytkowników, Obecność w sklepie, Filmy w YouTube
+        </strong>{" "}
         podpinasz do listingu kanały lub playlisty z ustawionym językiem, po
         jednym języku na kanał. Listing w czterech językach może mieć cztery
         powierzchnie wideo zamiast jednej. Bardzo mało kart to robi. Zasady:

@@ -39,7 +39,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "The App Store allows up to 3 app previews per localization, 15 to 30 seconds each, uploaded as a file (M4V, MP4 or MOV, up to 500 MB). Google Play takes one promo video per store listing, and only as the URL of a single YouTube video, not a playlist and not a channel.",
+      "The App Store allows up to 3 app previews per device size and language, 15 to 30 seconds each, uploaded as a file (M4V, MP4 or MOV, up to 500 MB). Google Play takes one promo video per store listing, and only as the URL of a single YouTube video, not a playlist and not a channel.",
     question: "How many videos can you add on the App Store and Google Play?",
   },
   {
@@ -208,7 +208,7 @@ export default function Page(): JSX.Element {
         <tbody>
           <tr>
             <td>Videos per listing</td>
-            <td>Up to 3 per localization</td>
+            <td>Up to 3 per device size and language</td>
             <td>1 promo video per store listing</td>
           </tr>
           <tr>
