@@ -156,8 +156,8 @@ export default function Page(): JSX.Element {
         </tbody>
       </table>
       <p>
-        Cztery ostatnie wiersze pochodzą z zestawienia stawek agencji
-        marketingowych w Polsce i <strong>nie są stawkami za ASO</strong>. Podaję
+        Pięć ostatnich wierszy pochodzi z zestawienia stawek agencji
+        marketingowych w Polsce i <strong>nie są to stawki za ASO</strong>. Podaję
         je, bo to jedyna zakotwiczona w rzeczywistości skala, do której możesz
         przyłożyć ofertę, którą dostaniesz. Jeśli agencja policzy Ci 8000 zł
         miesięcznie za samo ASO jednej aplikacji na jednym rynku, wiesz, że to
@@ -205,8 +205,11 @@ export default function Page(): JSX.Element {
       </p>
       <p>
         Praktyczny wniosek z tej tabeli jest ważniejszy niż same liczby:{" "}
-        <strong>instalacja na iOS kosztuje w Polsce mniej więcej cztery razy
-        więcej niż na Androidzie</strong>. Jeśli monetyzujesz reklamami i
+        <strong>
+          instalacja na iOS kosztuje w Polsce od około dwóch do czterech razy
+          więcej niż na Androidzie, zależnie od typu aplikacji
+        </strong>
+        . Jeśli monetyzujesz reklamami i
         potrzebujesz skali, budżet idzie na Androida. Jeśli monetyzujesz
         subskrypcją, droższa instalacja na iOS może i tak wychodzić lepiej, bo
         różnica w skłonności do płacenia jest realna. Policz to na własnych

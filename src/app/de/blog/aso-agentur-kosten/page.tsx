@@ -33,12 +33,12 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Ja, in zwei Fällen. BlueBranch nennt eine einmalige Setup-Gebühr von 990 EUR und eine Mindestlaufzeit von sechs Monaten, dazu ein ASO-Audit für einmalig 1.490 EUR. App Marketing Hub gibt an, keine Setup-Gebühr zu erheben. Bei einem Sechsmonatsvertrag über ASO-Wachstum bei BlueBranch ergibt sich damit eine Mindestbindung von 6.390 EUR, also 5.400 EUR Honorar plus 990 EUR Setup.",
+      "Ja, bei einem der genannten Anbieter. BlueBranch nennt eine einmalige Setup-Gebühr von 990 EUR und eine Mindestlaufzeit von sechs Monaten, dazu ein ASO-Audit für regulär 1.490 EUR, am 22. Dezember 2026 als kurzfristiges Angebot für 390 EUR. App Marketing Hub, eine Marke der BlueBranch GmbH, nennt auf der Preisseite keine Setup-Gebühr. Bei einem Sechsmonatsvertrag über ASO-Wachstum bei BlueBranch ergibt sich damit eine Mindestbindung von 6.390 EUR, also 5.400 EUR Honorar plus 990 EUR Setup.",
     question: "Gibt es zusätzlich Einrichtungsgebühren?",
   },
   {
     answer:
-      "Ein einmaliges Audit liefert eine Bestandsaufnahme mit Empfehlungen, ändert aber nichts an den Listings. BlueBranch veröffentlicht dafür 1.490 EUR einmalig. Sinnvoll ist das, wenn intern Kapazität für die Umsetzung besteht und nur die Richtung fehlt. Fehlt die Umsetzungskapazität, bleibt das Audit ein PDF ohne Wirkung.",
+      "Ein einmaliges Audit liefert eine Bestandsaufnahme mit Empfehlungen, ändert aber nichts an den Listings. BlueBranch veröffentlicht dafür regulär 1.490 EUR einmalig. Sinnvoll ist das, wenn intern Kapazität für die Umsetzung besteht und nur die Richtung fehlt. Fehlt die Umsetzungskapazität, bleibt das Audit ein PDF ohne Wirkung.",
     question: "Lohnt sich ein einmaliges ASO-Audit?",
   },
   {
@@ -102,7 +102,10 @@ export default function Page(): JSX.Element {
           <tr>
             <td>BlueBranch GmbH</td>
             <td>ASO-Audit</td>
-            <td>1.490 EUR einmalig</td>
+            <td>
+              1.490 EUR einmalig, am 22. Dezember 2026 als kurzfristiges Angebot
+              390 EUR
+            </td>
           </tr>
           <tr>
             <td>BlueBranch GmbH</td>
@@ -132,7 +135,7 @@ export default function Page(): JSX.Element {
           <tr>
             <td>App Marketing Hub</td>
             <td>ASO Ultimate</td>
-            <td>Auf Anfrage, keine Setup-Gebühr</td>
+            <td>Auf Anfrage</td>
           </tr>
           <tr>
             <td>Die App Agentur</td>
@@ -152,17 +155,18 @@ export default function Page(): JSX.Element {
         </tbody>
       </table>
       <p>
-        Zwei Dinge fallen auf. Erstens liegen die mittleren Pakete zweier
-        unabhängiger Anbieter bei identischen 900 EUR und 1.800 EUR pro Monat, es
-        gibt also so etwas wie einen Marktpreis. Zweitens machen Setup-Gebühr und
+        Zwei Dinge fallen auf. Erstens verlangen BlueBranch und App Marketing Hub
+        dieselben 900 EUR und 1.800 EUR pro Monat. Ein Marktpreis lässt sich
+        daraus nicht ableiten, denn App Marketing Hub ist eine Marke der
+        BlueBranch GmbH. Zweitens machen Setup-Gebühr und
         Mindestlaufzeit den Unterschied:{" "}
         <strong>
           Ein Sechsmonatsvertrag über ASO-Wachstum bei BlueBranch bindet 6.390
           EUR
         </strong>
         , nämlich 5.400 EUR Honorar plus 990 EUR Setup. Bei ASO-Skalierung sind es
-        11.790 EUR. App Marketing Hub gibt an, keine Setup-Gebühr zu erheben, und
-        weist die Preise netto aus. Wer vergleicht, vergleicht deshalb nicht den
+        11.790 EUR. App Marketing Hub nennt auf der Preisseite keine Setup-Gebühr
+        und weist die Preise netto aus. Wer vergleicht, vergleicht deshalb nicht den
         Monatspreis, sondern die Summe über die Mindestlaufzeit.
       </p>
 
@@ -422,8 +426,10 @@ export default function Page(): JSX.Element {
         kostenlos.
       </p>
       <p>
-        Alle Preisangaben wurden im August 2026 von den genannten Anbieterseiten
-        übernommen und sind Anbieterangaben. Preise und Vertragsbedingungen können
+        Die Agenturpreise wurden im August 2026 von den genannten Anbieterseiten
+        übernommen, die Preise von BlueBranch und App Marketing Hub und die
+        Toolpreise am 22. Dezember 2026 erneut geprüft. Alle Zahlen sind
+        Anbieterangaben. Preise und Vertragsbedingungen können
         sich ändern, vor einer Beauftragung lohnt der Blick auf die aktuelle
         Seite des Anbieters.
       </p>

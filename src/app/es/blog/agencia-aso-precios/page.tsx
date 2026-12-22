@@ -48,7 +48,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Una puesta a punto inicial seria en las dos tiendas ronda las 20 a 30 horas, y el mantenimiento entre 4 y 8 horas al mes. Con una tarifa interna de 40 EUR la hora eso son unos 800 a 1.200 EUR de arranque y entre 160 y 320 EUR mensuales de coste de oportunidad. Compara esa cifra con el presupuesto de la agencia antes de decidir.",
+      "Una puesta a punto inicial seria en las dos tiendas ronda las 20 a 30 horas, y el mantenimiento entre 5 y 8 horas al mes. Con una tarifa interna de 40 EUR la hora eso son unos 800 a 1.200 EUR de arranque y entre 200 y 320 EUR mensuales de coste de oportunidad. Compara esa cifra con el presupuesto de la agencia antes de decidir.",
     question: "¿Cuántas horas cuesta hacer el ASO por mi cuenta?",
   },
   {
@@ -273,7 +273,7 @@ export default function Page(): JSX.Element {
               <strong>20 a 30</strong>
             </td>
             <td>
-              <strong>4 a 8</strong>
+              <strong>5 a 8</strong>
             </td>
           </tr>
         </tbody>
@@ -282,7 +282,7 @@ export default function Page(): JSX.Element {
         Traducido a dinero con una tarifa interna de referencia de 40 EUR la
         hora: el arranque son{" "}
         <strong>unos 800 a 1.200 EUR de coste de oportunidad</strong> y el
-        mantenimiento <strong>entre 160 y 320 EUR al mes</strong>. Súmale la
+        mantenimiento <strong>entre 200 y 320 EUR al mes</strong>. Súmale la
         herramienta si contratas una: desde 9,99 USD al mes en la gama de
         entrada, hasta 99 USD o 69 EUR al mes en las profesionales.
       </p>
@@ -450,8 +450,9 @@ export default function Page(): JSX.Element {
         <Link href="/es/pricing">AppBoard, gratis en beta</Link>: las dos tiendas en
         un panel, metadatos por idioma, historial de cambios con diferencias y
         reversión, y un{" "}
-        <a href={`${APP_URL}/editor`}>editor de capturas</a> que exporta en las
-        medidas exactas de cada tienda. La mayor parte de lo que factura una
+        <a href={`${APP_URL}/editor`}>editor de capturas</a> que exporta medidas
+        que Apple acepta para iPhone, iPhone Duo y iPad, y 1080 x 1920 para
+        teléfonos Android. La mayor parte de lo que factura una
         agencia por horas es exactamente ese trabajo repetitivo.
       </p>
 

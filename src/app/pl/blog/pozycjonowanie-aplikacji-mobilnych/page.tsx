@@ -52,12 +52,12 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Nie polecaj się narzędziami, które już nie istnieją. App Annie zostało przemianowane na data.ai, a następnie wchłonięte przez Sensor Tower po przejęciu w marcu 2024. Firebase App Indexing jest wycofane. Jeśli polski poradnik odsyła Cię do App Annie albo do Google AdWords Keyword Planner pod starą nazwą, to znak, że nie był aktualizowany od lat.",
+      "Części narzędzi polecanych w polskich poradnikach już nie ma. App Annie zostało przemianowane na data.ai, a następnie wchłonięte przez Sensor Tower po przejęciu w marcu 2024. Firebase App Indexing jest wycofane. Jeśli polski poradnik odsyła Cię do App Annie albo do Google AdWords Keyword Planner pod starą nazwą, to znak, że nie był aktualizowany od lat.",
     question: "Które narzędzia ASO polecane w polskich poradnikach już nie działają?",
   },
   {
     answer:
-      "Pierwsze ruchy pozycji na słowach kluczowych zwykle widać po 2 do 4 tygodni od zaindeksowania nowych metadanych. Realny wpływ na instalacje to 2 do 3 miesięcy, a pełna ocena zwrotu z pracy nad ASO wymaga zwykle kwartału. Ktokolwiek obiecuje pierwsze miejsce w dwa tygodnie, mówi o kupionych instalacjach, a nie o optymalizacji.",
+      "Pierwsze ruchy pozycji na słowach kluczowych zwykle widać w ciągu 2 do 4 tygodni od zaindeksowania nowych metadanych. Realny wpływ na instalacje to 2 do 3 miesięcy, a pełna ocena zwrotu z pracy nad ASO wymaga zwykle kwartału. Ktokolwiek obiecuje pierwsze miejsce w dwa tygodnie, mówi o kupionych instalacjach, a nie o optymalizacji.",
     question: "Jak długo trwa, zanim ASO przyniesie efekty?",
   },
 ];
@@ -136,7 +136,7 @@ export default function Page(): JSX.Element {
           </tr>
           <tr>
             <td>Zrzuty ekranu</td>
-            <td>Od 1 do 10 na lokalizację</td>
+            <td>Od 1 do 10 na rozmiar urządzenia i język</td>
             <td>Min. 2, maks. 8 na typ urządzenia</td>
           </tr>
         </tbody>
@@ -309,7 +309,7 @@ export default function Page(): JSX.Element {
           <tr>
             <td>Appfigures</td>
             <td>9,99 USD/mies.</td>
-            <td>Najtańsze sensowne wejście, przychody i pozycje razem</td>
+            <td>Własne przychody i rankingi, pozycje słów od 44,99 USD</td>
           </tr>
           <tr>
             <td>Mobile Action</td>
@@ -413,8 +413,8 @@ export default function Page(): JSX.Element {
         Dlatego robimy{" "}
         <Link href="/pl/pricing">AppBoard, darmowy w wersji beta</Link>: oba sklepy
         w jednym panelu, metadane per język, historia zmian z podglądem różnic i
-        możliwością cofnięcia oraz edytor zrzutów ekranu eksportujący w
-        dokładnych wymiarach sklepów.
+        możliwością cofnięcia oraz edytor zrzutów ekranu z gotowymi wymiarami dla
+        iPhone&apos;a, iPhone Duo, iPada i telefonów z Androidem.
       </p>
       <p>
         Techniczne szczegóły obu konsol opisałem osobno: w tekście o{" "}

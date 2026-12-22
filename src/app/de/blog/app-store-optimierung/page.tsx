@@ -48,12 +48,12 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Der Einstieg liegt je nach Anbieter zwischen rund 10 und 100 US-Dollar im Monat: Appfigures ab 9,99 USD pro Monat, Mobile Action ab 15 USD pro Monat, AppTweak ab 99 USD pro Monat (79 USD bei jährlicher Zahlung), App Radar ab 69 EUR pro Monat, AppBoard ist in der Beta kostenlos. Auffällig ist, dass keine der deutschen ASO-Seiten Tools überhaupt mit Preisen nennt.",
+      "Der Einstieg liegt je nach Anbieter zwischen rund 10 und 100 US-Dollar im Monat: Appfigures ab 9,99 USD pro Monat (mit Keyword-Rankings ab 44,99 USD), Mobile Action ab 15 USD pro Monat, AppTweak ab 99 USD pro Monat (79 USD bei jährlicher Zahlung), App Radar ab 69 EUR pro Monat, AppBoard ist in der Beta kostenlos. Auffällig ist, dass keine der deutschen ASO-Seiten Tools überhaupt mit Preisen nennt.",
     question: "Was kosten ASO Tools?",
   },
   {
     answer:
-      "App Annie wurde in data.ai umbenannt und nach der Übernahme im März 2024 in Sensor Tower integriert, existiert also nicht mehr als eigenes Produkt. Appsee wurde 2021 eingestellt. Wenn ein Ratgeber diese Werkzeuge noch als aktuelle Empfehlung führt, sind die übrigen Zahlen darin mit hoher Wahrscheinlichkeit ebenfalls veraltet.",
+      "App Annie wurde in data.ai umbenannt und nach der Übernahme im März 2024 in Sensor Tower integriert, existiert also nicht mehr als eigenes Produkt. Appsee wurde nach der im Mai 2019 angekündigten Übernahme durch ServiceNow eingestellt. Wenn ein Ratgeber diese Werkzeuge noch als aktuelle Empfehlung führt, sind die übrigen Zahlen darin mit hoher Wahrscheinlichkeit ebenfalls veraltet.",
     question: "Welche bekannten ASO Tools gibt es nicht mehr?",
   },
   {
@@ -163,7 +163,7 @@ export default function Page(): JSX.Element {
           </tr>
           <tr>
             <td>Screenshots</td>
-            <td>1 bis 10 pro Lokalisierung</td>
+            <td>1 bis 10 pro Gerätegröße und Sprache</td>
             <td>Mindestens 2, höchstens 8 je Gerätetyp</td>
           </tr>
         </tbody>
@@ -321,7 +321,7 @@ export default function Page(): JSX.Element {
           <tr>
             <td>Appfigures</td>
             <td>ab 9,99 USD pro Monat</td>
-            <td>Günstigster sinnvoller Einstieg, Umsätze und Rankings zusammen</td>
+            <td>Eigene Umsätze und Charts, Keyword-Rankings ab 44,99 USD</td>
           </tr>
           <tr>
             <td>Mobile Action</td>
@@ -349,8 +349,8 @@ export default function Page(): JSX.Element {
         Ebenso wichtig sind die Namen, die weiterhin empfohlen werden, obwohl es
         die Produkte nicht mehr gibt: <strong>App Annie</strong> wurde in data.ai
         umbenannt und nach der Übernahme im März 2024 in Sensor Tower integriert.{" "}
-        <strong>Appsee</strong> wurde 2021 eingestellt. Wenn ein Beitrag eines
-        davon als aktuelle Empfehlung führt, stammen seine übrigen Zahlen
+        <strong>Appsee</strong> wurde nach der im Mai 2019 angekündigten Übernahme
+        durch ServiceNow eingestellt. Wenn ein Beitrag eines davon als aktuelle Empfehlung führt, stammen seine übrigen Zahlen
         vermutlich aus derselben Zeit.
       </p>
       <p>

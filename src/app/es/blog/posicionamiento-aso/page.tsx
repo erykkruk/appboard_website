@@ -53,7 +53,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "App Annie ya no existe: pasó a llamarse data.ai y quedó absorbida por Sensor Tower tras la adquisición de marzo de 2024. Aun así la siguen recomendando bloo.media, aulacm.com y comunicare.es. Appsee cerró en 2021 y bloo.media también la sigue recomendando. Si una guía te manda a esas herramientas, el resto de sus datos probablemente también sea antiguo.",
+      "App Annie ya no existe: pasó a llamarse data.ai y quedó absorbida por Sensor Tower tras la adquisición de marzo de 2024. Aun así la siguen recomendando bloo.media, aulacm.com y comunicare.es. Appsee cerró tras su compra por ServiceNow, anunciada en mayo de 2019, y bloo.media también la sigue recomendando. Si una guía te manda a esas herramientas, el resto de sus datos probablemente también sea antiguo.",
     question: "¿Qué herramientas ASO recomendadas en español ya no existen?",
   },
   {
@@ -143,7 +143,7 @@ export default function Page(): JSX.Element {
           </tr>
           <tr>
             <td>Capturas</td>
-            <td>De 1 a 10 por localización</td>
+            <td>De 1 a 10 por tamaño de dispositivo e idioma</td>
             <td>Mínimo 2, máximo 8 por tipo de dispositivo</td>
           </tr>
         </tbody>
@@ -327,8 +327,8 @@ export default function Page(): JSX.Element {
           recomendando bloo.media, aulacm.com y comunicare.es.
         </li>
         <li>
-          <strong>Appsee.</strong> Cerró en 2021. bloo.media la sigue
-          recomendando.
+          <strong>Appsee.</strong> Cerró tras su compra por ServiceNow, anunciada
+          en mayo de 2019. bloo.media la sigue recomendando.
         </li>
       </ul>
       <p>
@@ -348,7 +348,7 @@ export default function Page(): JSX.Element {
           <tr>
             <td>Appfigures</td>
             <td>Desde 9,99 USD/mes</td>
-            <td>La entrada más barata que es útil: ingresos y posiciones juntos</td>
+            <td>Tus ingresos y rankings, posiciones por keyword desde 44,99 USD</td>
           </tr>
           <tr>
             <td>Mobile Action</td>
@@ -400,8 +400,9 @@ export default function Page(): JSX.Element {
         <li>
           <strong>Semana 2.</strong> Cambia las dos primeras capturas. Ahí se
           juega la mayor parte de la conversión. El{" "}
-          <a href={`${APP_URL}/editor`}>editor de capturas</a> exporta las
-          medidas exactas de cada tienda.
+          <a href={`${APP_URL}/editor`}>editor de capturas</a> exporta medidas
+          que Apple acepta para iPhone, iPhone Duo y iPad, y 1080 x 1920 para
+          teléfonos Android.
         </li>
         <li>
           <strong>Semana 3.</strong> Arranca un test: Product Page Optimization o
@@ -446,7 +447,7 @@ export default function Page(): JSX.Element {
         era la descripción antes del retoque que hundió la conversión. Por eso
         hacemos <Link href="/es/pricing">AppBoard, gratis en beta</Link>: las dos
         tiendas en un panel, metadatos por idioma, historial con diferencias y
-        reversión, y un editor de capturas que exporta en las medidas exactas.
+        reversión, y un editor de capturas con medidas de tienda integradas.
       </p>
       <p>
         La parte técnica de cada consola está desarrollada aparte: en la guía de{" "}
@@ -471,9 +472,9 @@ export default function Page(): JSX.Element {
       ))}
 
       <p>
-        Límites de caracteres, requisitos y precios verificados en la
-        documentación de Apple y Google y en las páginas de cada proveedor en
-        agosto de 2026. Si lees esto bastante después, comprueba el límite del
+        Límites de caracteres y requisitos verificados en la documentación de
+        Apple y Google en agosto de 2026. Precios de las herramientas comprobados
+        en las páginas de cada proveedor el 22 de diciembre de 2026. Si lees esto bastante después, comprueba el límite del
         título y los tamaños de captura antes de publicar: son lo que cambia con
         más frecuencia.
       </p>
