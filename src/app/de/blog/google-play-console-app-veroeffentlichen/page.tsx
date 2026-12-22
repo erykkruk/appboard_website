@@ -33,12 +33,12 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Nach dem geschlossenen Test wird der Antrag auf Produktionszugang von Google geprüft. Google nennt dafür einen Zeitraum von sieben Tagen oder weniger. Diese Prüfung ist unabhängig von der eigentlichen App-Review und kommt zeitlich obendrauf, weshalb ein realistischer Releaseplan für ein neues privates Konto mindestens drei Wochen einplanen sollte.",
+      "Nach dem geschlossenen Test wird der Antrag auf Produktionszugang von Google geprüft. Laut Google dauert das in der Regel höchstens sieben Tage, in bestimmten Fällen auch länger. Diese Prüfung ist unabhängig von der eigentlichen App-Review und kommt zeitlich obendrauf, weshalb ein realistischer Releaseplan für ein neues privates Konto mindestens drei Wochen einplanen sollte.",
     question: "Wie lange dauert die Freigabe des Produktionszugangs?",
   },
   {
     answer:
-      "Für ein Organisationskonto verlangt Google eine D-U-N-S-Nummer zur Verifizierung der Organisation. Diese Anforderung wird auf vielen deutschen Seiten fälschlich als reines Apple-Thema dargestellt. Die D-U-N-S-Nummer wird von Dun and Bradstreet vergeben und ist kostenlos, die Bearbeitung kann aber mehrere Werktage dauern. Wer ein Organisationskonto plant, beantragt sie deshalb vor allem anderen.",
+      "Für ein Organisationskonto verlangt Google eine D-U-N-S-Nummer zur Verifizierung der Organisation. Diese Anforderung wird auf vielen deutschen Seiten fälschlich als reines Apple-Thema dargestellt. Die D-U-N-S-Nummer wird von Dun and Bradstreet vergeben und ist kostenlos, die Bearbeitung kann laut Google aber bis zu 30 Tage dauern. Wer ein Organisationskonto plant, beantragt sie deshalb vor allem anderen.",
     question: "Brauche ich eine D-U-N-S-Nummer für Google Play?",
   },
   {
@@ -133,8 +133,8 @@ export default function Page(): JSX.Element {
           die D-U-N-S-Nummer ist keine reine Apple-Anforderung, Google verlangt
           sie ebenfalls für Organisationskonten.
         </strong>{" "}
-        Sie wird von Dun and Bradstreet vergeben, kostet nichts und braucht in
-        der Praxis mehrere Werktage. Wer als GmbH, UG oder eingetragener Verein
+        Sie wird von Dun and Bradstreet vergeben und kostet nichts, die
+        Beantragung kann laut Google aber bis zu 30 Tage dauern. Wer als GmbH, UG oder eingetragener Verein
         veröffentlicht, beantragt sie deshalb als allerersten Schritt, parallel
         zu allem anderen.
       </p>
@@ -166,11 +166,12 @@ export default function Page(): JSX.Element {
         </li>
       </ol>
       <p>
-        Nach Ablauf der 14 Tage wird der Produktionszugang beantragt. Google gibt
-        für diese Prüfung sieben Tage oder weniger an. Sie ist unabhängig von der
+        Nach Ablauf der 14 Tage wird der Produktionszugang beantragt. Laut Google
+        dauert diese Prüfung in der Regel höchstens sieben Tage, in bestimmten
+        Fällen auch länger. Sie ist unabhängig von der
         späteren App-Review und kommt zeitlich obendrauf. Ein realistischer Plan
-        für ein frisches privates Konto lautet also: 14 Tage Test, bis zu 7 Tage
-        Prüfung, danach erst Review und Rollout.
+        für ein frisches privates Konto lautet also: 14 Tage Test, in der Regel
+        bis zu 7 Tage Prüfung, danach erst Review und Rollout.
       </p>
       <p>
         Praktische Konsequenz: Die Tester werden nicht am Tag der Fertigstellung
@@ -391,8 +392,9 @@ export default function Page(): JSX.Element {
         <li>
           <strong>App anlegen und Deklarationen ausfüllen.</strong>{" "}
           Datensicherheitsformular, Zielgruppe, Inhaltsbewertung, Werbe-ID und
-          Datenschutzerklärung. Unvollständige Deklarationen blockieren jeden
-          Track.
+          Datenschutzerklärung. Unvollständige Deklarationen blockieren den
+          geschlossenen Test und alles danach, nur der interne Test lässt sich
+          schon vorher starten.
         </li>
         <li>
           <strong>Internen Test starten.</strong> Bis zu 100 Tester, sofortige
@@ -403,8 +405,8 @@ export default function Page(): JSX.Element {
           mindestens 12 Testern über 14 zusammenhängende Tage, ohne Austritte.
         </li>
         <li>
-          <strong>Produktionszugang beantragen.</strong> Prüfung durch Google in
-          sieben Tagen oder weniger.
+          <strong>Produktionszugang beantragen.</strong> Die Prüfung durch
+          Google dauert in der Regel höchstens sieben Tage, manchmal länger.
         </li>
         <li>
           <strong>Store-Listing finalisieren.</strong> 30 Zeichen Titel, 80
@@ -469,8 +471,9 @@ export default function Page(): JSX.Element {
       </p>
       <p>
         Alle Vorgaben wurden im August 2026 gegen die Dokumentation von Google
-        geprüft, Größen und Seitenverhältnis der Screenshots sowie die Testlisten
-        erneut am 22. Dezember 2026. Grafikmaße, Limits und Kontoregeln ändern
+        geprüft, Größen und Seitenverhältnis der Screenshots, die Testlisten, die
+        Dauer der Prüfungen und die Angabe zum Händlerstatus zuletzt am 22.
+        Dezember 2026. Grafikmaße, Limits und Kontoregeln ändern
         sich häufiger als der Rest, deshalb vor jedem größeren Release kurz
         gegenprüfen.
       </p>

@@ -83,7 +83,7 @@ export default function Page(): JSX.Element {
         <strong>
           el tipo de cuenta que eliges, la prueba cerrada obligatoria de 12
           testers durante 14 días continuos y unos requisitos gráficos que
-          Google rechaza sin margen
+          Google aplica sin margen
         </strong>
         . Esta guía va directa a esos tres puntos, con las cifras verificadas en
         la documentación de Google.
@@ -352,7 +352,8 @@ export default function Page(): JSX.Element {
         <a href={`${APP_URL}/editor`}>editor de capturas</a>, que es gratuito:
         exporta medidas que Apple acepta para iPhone, iPhone Duo y iPad, y 1080 x
         1920 para teléfonos Android. El lienzo de tablet Android mide 2048 x 2732,
-        es decir 3:4, no el 9:16 que Google pide para pantallas grandes. El PNG descargado lleva canal alfa: quítalo antes de subir el archivo por tu
+        es decir 3:4, no el 9:16 que Google pide para pantallas grandes. El PNG
+        descargado lleva canal alfa: quítalo antes de subir el archivo por tu
         cuenta.
       </p>
 
@@ -360,7 +361,8 @@ export default function Page(): JSX.Element {
       <p>
         Ninguna de las páginas españolas mejor posicionadas para esta consulta
         cubre este punto, ni siquiera la que se titula &laquo;requisitos en
-        España&raquo;. Y afecta a cualquiera que distribuya en la Unión Europea.
+        España&raquo;. Y las dos tiendas piden la
+        declaración aunque no distribuyas en la Unión Europea.
       </p>
       <p>
         <strong>Apple.</strong> El estatus de comerciante es obligatorio para
@@ -496,9 +498,9 @@ export default function Page(): JSX.Element {
 
       <p>
         Cifras, límites y requisitos verificados en la documentación de Google y
-        de Apple en agosto de 2026. El tamaño y la proporción de las capturas y
-        las listas de testers, de nuevo el 22 de diciembre de 2026. Si lees esto mucho después, comprueba el
-        límite de caracteres del título y los requisitos de la prueba cerrada
+        de Apple en agosto de 2026. El tamaño y la proporción de las capturas, las
+        listas de testers y la declaración del estado de operador, por última vez
+        el 22 de diciembre de 2026. Si lees esto mucho después, comprueba el límite de caracteres del título y los requisitos de la prueba cerrada
         antes de fijar una fecha de lanzamiento: son las dos cosas que Google
         cambia con más frecuencia.
       </p>

@@ -37,7 +37,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Numer D-U-N-S jest wymagany do założenia konta organizacji w Google Play. To nie jest już tylko wymóg Apple, jak podaje wiele polskich poradników. Numer jest darmowy, wydaje go Dun and Bradstreet, a oczekiwanie zajmuje zwykle kilka dni roboczych.",
+      "Numer D-U-N-S jest wymagany do założenia konta organizacji w Google Play. To nie jest już tylko wymóg Apple, jak podaje wiele polskich poradników. Numer jest darmowy, wydaje go Dun and Bradstreet, a oczekiwanie może według Google potrwać do 30 dni.",
     question: "Czy potrzebuję numeru D-U-N-S do Google Play?",
   },
   {
@@ -133,10 +133,10 @@ export default function Page(): JSX.Element {
       </table>
       <p>
         Uwaga dla polskich zespołów: <strong>D-U-N-S nie jest już wymogiem
-        wyłącznie Apple</strong>. Google wymaga go do konta organizacji od końca
-        2023 roku, a większość polskich poradników opisuje D-U-N-S tylko przy
+        wyłącznie Apple</strong>. Google wymaga go przy zakładaniu konta
+        organizacji od 31 sierpnia 2023 roku, a większość polskich poradników opisuje D-U-N-S tylko przy
         App Store, bo powstała wcześniej. Numer jest darmowy, wydaje go Dun and
-        Bradstreet, a na jego otrzymanie trzeba zarezerwować kilka dni roboczych.
+        Bradstreet, a oczekiwanie może według Google potrwać do 30 dni.
         Jeśli planujesz aplikację fintechową albo zdrowotną, konto osobiste
         odpada od razu i warto uruchomić procedurę D-U-N-S, zanim zaczniesz
         pisać kod.
@@ -191,9 +191,9 @@ export default function Page(): JSX.Element {
         Trzy pułapki, o których warto wiedzieć zawczasu. Po pierwsze, jeśli
         tester wypisze się z programu i zapisze ponownie, jego wcześniejsze dni
         nie liczą się do puli. Po drugie, do czasu spełnienia wymogu zablokowana
-        jest nie tylko produkcja, ale też rejestracja wstępna. Po trzecie, po
-        złożeniu wniosku o dostęp do produkcji Google deklaruje rozpatrzenie w
-        siedem dni lub mniej, więc realny bufor między startem testów a premierą
+        jest nie tylko produkcja, ale też rejestracja wstępna. Po trzecie,
+        rozpatrzenie wniosku o dostęp do produkcji trwa według Google zwykle do
+        siedmiu dni, a czasem dłużej, więc realny bufor między startem testów a premierą
         to około trzech tygodni, a nie dwóch.
       </p>
       <p>
@@ -409,7 +409,7 @@ export default function Page(): JSX.Element {
         <li>Zbierz listę 12 testerów, zanim zbudujesz finalny plik AAB.</li>
         <li>Wypuść test zamknięty i licz 14 dni.</li>
         <li>W trakcie tych 14 dni przygotuj kartę produktu, grafiki i tłumaczenia.</li>
-        <li>Złóż wniosek o dostęp do produkcji i zarezerwuj do 7 dni na decyzję.</li>
+        <li>Złóż wniosek o dostęp do produkcji i zarezerwuj co najmniej 7 dni na decyzję.</li>
         <li>Publikuj.</li>
       </ol>
       <p>
@@ -451,8 +451,10 @@ export default function Page(): JSX.Element {
       <p>
         Liczby w tym tekście pochodzą z polskiej dokumentacji Google Play i
         zostały sprawdzone w sierpniu 2026 roku. Wyjątkiem są proporcje zrzutów
-        ekranu, które podajemy za angielską wersją strony, i liczba języków: oba
-        punkty sprawdziliśmy 22 grudnia 2026 roku. Google zmienia zasady
+        ekranu, które podajemy za angielską wersją strony, liczba języków, limity
+        list testerów, czas oczekiwania na D-U-N-S i na decyzję oraz termin
+        deklaracji statusu przedsiębiorcy: te punkty sprawdziliśmy 22 grudnia 2026
+        roku. Google zmienia zasady
         rejestracji i testów częściej niż raz do roku, więc przy publikacji
         znacznie później niż ta data warto zweryfikować wymóg testerów i terminy
         weryfikacji tożsamości.

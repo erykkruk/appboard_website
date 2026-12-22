@@ -53,7 +53,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Sí, si distribuyes en la Unión Europea. Apple exige el estatus de comerciante bajo la Ley de Servicios Digitales y, una vez verificado, publica el nombre, la dirección, el teléfono y el correo en la ficha del App Store en los 27 territorios de la UE. Las personas físicas pueden facilitar una dirección o un apartado de correos.",
+      "Sí. Apple te pide declarar si eres comerciante o no, aunque no distribuyas en la Unión Europea. Si lo eres y distribuyes allí, verifica tus datos según la Ley de Servicios Digitales y publica el nombre, la dirección, el teléfono y el correo en la ficha del App Store en los 27 territorios de la UE. Las personas físicas pueden facilitar una dirección o un apartado de correos.",
     question: "¿Tengo que declarar el estatus de comerciante en el App Store?",
   },
   {
@@ -433,8 +433,8 @@ export default function Page(): JSX.Element {
           por defecto, catalán e inglés (Reino Unido) disponibles.
         </li>
         <li>
-          <strong>Estatus de comerciante del DSA</strong> facilitado y verificado
-          si distribuyes en la UE.
+          <strong>Estatus de comerciante del DSA</strong> declarado y, si eres
+          comerciante y distribuyes en la UE, verificado.
         </li>
         <li>
           Cuenta de prueba funcionando y notas del revisor escritas para alguien
@@ -480,7 +480,8 @@ export default function Page(): JSX.Element {
         documentación de Apple en agosto de 2026. Los tamaños de captura,
         comprobados de nuevo el 22 de diciembre de 2026, son lo que Apple cambia
         con más frecuencia, así que confírmalos antes de generar un set completo
-        si lees esto bastante después.
+        si lees esto bastante después. El plazo de Google Play lo comprobamos el
+        22 de diciembre de 2026 en la ayuda de Google.
       </p>
     </ArticleLayout>
   );

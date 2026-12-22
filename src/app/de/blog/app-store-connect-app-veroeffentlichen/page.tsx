@@ -438,8 +438,10 @@ export default function Page(): JSX.Element {
         <Link href="/de/blog/aso-agentur-kosten">ASO-Kosten</Link>.
       </p>
       <p>
-        Alle Angaben wurden im August 2026 gegen die Dokumentation von Apple
-        geprüft, die Screenshot-Größen erneut am 22. Dezember 2026.
+        Alle Angaben zum App Store wurden im August 2026 gegen die Dokumentation
+        von Apple geprüft, die Screenshot-Größen erneut am 22. Dezember 2026. Die
+        Frist bei Google Play haben wir am selben Tag auf der Hilfeseite von
+        Google geprüft.
         Screenshot-Größen und Metadatenlimits ändern sich schneller als
         der Rest des Prozesses, deshalb vor jedem größeren Release kurz
         gegenprüfen.
