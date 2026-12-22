@@ -37,7 +37,7 @@ const EN: FaqPageContent = {
         },
         {
           answer:
-            "No. Paste a link to your app's store page and AppBoard imports the public listing, the screenshots, ratings and reviews on its own: from the App Store in every language, from Google Play in one language. Apple does not publish the subtitle and the keyword field, so they start empty. Connecting the store API is optional: it adds one-click publishing, screenshot upload and replying to reviews from the panel. Without it you copy the finished text into the console and mark it done in AppBoard.",
+            "No. Paste a link to your app's store page and AppBoard imports the public listing, the screenshots, ratings and reviews on its own: from the App Store in the languages its page has in the link's country, from Google Play in one language. The import does not bring the App Store subtitle, and Apple does not publish the keyword field, so both start empty. Connecting the store API is optional: it adds one-click publishing, screenshot upload and replying to reviews from the panel. Without it you copy the finished text into the console and mark it done in AppBoard.",
           question: "Do I need App Store Connect or Google Play API access?",
         },
         {
@@ -72,7 +72,7 @@ const EN: FaqPageContent = {
         },
         {
           answer:
-            "Yes. A full re-import per store pulls everything fresh from the store and replaces the local data for that store - useful if something drifted out of sync or you changed things directly in the store console.",
+            "Yes. A full re-import deletes the local data of that store and pulls your apps fresh from the connected account - useful after you switch to a different account. Unpublished drafts, the change history, tracked keywords with their positions and editor scenes go with it and cannot be restored. Apps added by link do not come back on their own, so you have to add them again. If you only changed something in the store console, press Sync All in the app instead.",
           question: "Can I re-sync everything from a store?",
         },
         {
@@ -127,7 +127,7 @@ const EN: FaqPageContent = {
         },
         {
           answer:
-            "Screenshots are managed per device and per language at exact store dimensions, and the built-in editor composes scenes - device frame, background, headline - and exports each image at the precise size the stores require, with language variants of the same scene.",
+            "Screenshots are managed per device and per language with the size shown in each slot, and the built-in editor composes scenes - device frame, background, headline - and exports each image at a fixed size for the device you pick, with language variants of the same scene.",
           question: "How does AppBoard handle screenshots?",
         },
         {
@@ -206,7 +206,7 @@ const PL: FaqPageContent = {
         },
         {
           answer:
-            "Nie. Wklej link do strony aplikacji w sklepie, a AppBoard sam zaimportuje publiczny listing, zrzuty ekranu, oceny i opinie: z App Store w każdym języku, z Google Play w jednym. Apple nie publikuje podtytułu ani pola słów kluczowych, więc na początku są puste. Podłączenie API sklepu jest opcjonalne: daje publikację jednym kliknięciem, wgrywanie zrzutów i odpowiadanie na opinie z panelu. Bez niego kopiujesz gotowy tekst do konsoli i oznaczasz w AppBoard jako wdrożony.",
+            "Nie. Wklej link do strony aplikacji w sklepie, a AppBoard sam zaimportuje publiczny listing, zrzuty ekranu, oceny i opinie: z App Store w językach, które strona aplikacji ma w kraju z linku, z Google Play w jednym. Import nie obejmuje podtytułu z App Store, a Apple nie publikuje pola słów kluczowych, więc na początku oba są puste. Podłączenie API sklepu jest opcjonalne: daje publikację jednym kliknięciem, wgrywanie zrzutów i odpowiadanie na opinie z panelu. Bez niego kopiujesz gotowy tekst do konsoli i oznaczasz w AppBoard jako wdrożony.",
           question: "Czy potrzebuję dostępu do API App Store Connect albo Google Play?",
         },
         {
@@ -241,7 +241,7 @@ const PL: FaqPageContent = {
         },
         {
           answer:
-            "Tak. Pełny re-import dla danego sklepu pobiera wszystko na nowo i zastępuje lokalne dane tego sklepu. Przydaje się, gdy coś się rozjechało albo zmieniałeś rzeczy bezpośrednio w konsoli sklepu.",
+            "Tak. Pełny re-import usuwa lokalne dane danego sklepu i pobiera aplikacje na nowo z podłączonego konta. Przydaje się po przejściu na inne konto. Nieopublikowane drafty, historia zmian, śledzone słowa kluczowe z pozycjami i sceny z edytora znikają przy tym bezpowrotnie. Aplikacje dodane przez link nie wrócą same, trzeba je dodać jeszcze raz. Jeśli zmieniło się tylko coś w konsoli sklepu, kliknij w aplikacji Sync All.",
           question: "Czy mogę zsynchronizować wszystko od nowa ze sklepu?",
         },
         {
@@ -296,7 +296,7 @@ const PL: FaqPageContent = {
         },
         {
           answer:
-            "Screenshotami zarządzasz per urządzenie i per język w dokładnych wymiarach wymaganych przez sklepy, a wbudowany edytor składa sceny z ramki urządzenia, tła i nagłówka, po czym eksportuje każdy obraz w precyzyjnym rozmiarze, z wariantami językowymi tej samej sceny.",
+            "Screenshotami zarządzasz per urządzenie i per język, z wymiarem pokazanym przy każdym slocie, a wbudowany edytor składa sceny z ramki urządzenia, tła i nagłówka, po czym eksportuje każdy obraz w stałym rozmiarze dla wybranego urządzenia, z wariantami językowymi tej samej sceny.",
           question: "Jak AppBoard obsługuje screenshoty?",
         },
         {
@@ -376,7 +376,7 @@ const DE: FaqPageContent = {
         },
         {
           answer:
-            "Nein. Fügen Sie einen Link zur Store-Seite Ihrer App ein, und AppBoard importiert den öffentlichen Eintrag, die Screenshots, Bewertungen und Rezensionen von selbst: aus dem App Store in jeder Sprache, aus Google Play in einer Sprache. Apple veröffentlicht Untertitel und Keyword-Feld nicht, daher sind sie zu Beginn leer. Die Store-API zu verbinden ist optional: Sie bringt Veröffentlichen mit einem Klick, Screenshot-Upload und Antworten auf Rezensionen aus dem Panel. Ohne sie kopieren Sie den fertigen Text in die Konsole und markieren ihn in AppBoard als erledigt.",
+            "Nein. Fügen Sie einen Link zur Store-Seite Ihrer App ein, und AppBoard importiert den öffentlichen Eintrag, die Screenshots, Bewertungen und Rezensionen von selbst: aus dem App Store in den Sprachen, die die App-Seite im Land des Links hat, aus Google Play in einer Sprache. Der Import bringt den Untertitel aus dem App Store nicht mit, und Apple veröffentlicht das Keyword-Feld nicht, daher sind beide zu Beginn leer. Die Store-API zu verbinden ist optional: Sie bringt Veröffentlichen mit einem Klick, Screenshot-Upload und Antworten auf Rezensionen aus dem Panel. Ohne sie kopieren Sie den fertigen Text in die Konsole und markieren ihn in AppBoard als erledigt.",
           question: "Brauche ich Zugang zur API von App Store Connect oder Google Play?",
         },
         {
@@ -411,7 +411,7 @@ const DE: FaqPageContent = {
         },
         {
           answer:
-            "Ja. Ein vollständiger Re-Import pro Store holt alles frisch aus dem Store und ersetzt die lokalen Daten dieses Stores. Praktisch, wenn etwas auseinandergelaufen ist oder Sie direkt in der Store-Konsole gearbeitet haben.",
+            "Ja. Ein vollständiger Re-Import löscht die lokalen Daten dieses Stores und holt Ihre Apps neu aus dem verbundenen Konto. Praktisch nach dem Wechsel zu einem anderen Konto. Unveröffentlichte Entwürfe, der Änderungsverlauf, beobachtete Keywords mit ihren Positionen und Editor-Szenen gehen dabei unwiderruflich verloren. Per Link hinzugefügte Apps kommen nicht von selbst zurück, Sie müssen sie neu hinzufügen. Haben Sie nur etwas in der Store-Konsole geändert, klicken Sie stattdessen in der App auf Sync All.",
           question: "Kann ich alles aus einem Store neu synchronisieren?",
         },
         {
@@ -466,7 +466,7 @@ const DE: FaqPageContent = {
         },
         {
           answer:
-            "Screenshots werden pro Gerät und pro Sprache in den exakten Store-Maßen verwaltet, und der eingebaute Editor baut ganze Szenen aus Geräterahmen, Hintergrund und Überschrift und exportiert jedes Bild in der genau geforderten Größe, inklusive Sprachvarianten derselben Szene.",
+            "Screenshots werden pro Gerät und pro Sprache verwaltet, mit der Größe an jedem Slot, und der eingebaute Editor baut ganze Szenen aus Geräterahmen, Hintergrund und Überschrift und exportiert jedes Bild in einer festen Größe für das gewählte Gerät, inklusive Sprachvarianten derselben Szene.",
           question: "Wie geht AppBoard mit Screenshots um?",
         },
         {
@@ -545,7 +545,7 @@ const ES: FaqPageContent = {
         },
         {
           answer:
-            "No. Pega un enlace a la página de tu app en la tienda y AppBoard importa por su cuenta la ficha pública, las capturas, las valoraciones y las reseñas: de App Store en cada idioma, de Google Play en un solo idioma. Apple no publica el subtítulo ni el campo de keywords, así que empiezan vacíos. Conectar la API de la tienda es opcional: añade la publicación con un clic, la subida de capturas y las respuestas a reseñas desde el panel. Sin ella copias el texto final a la consola y lo marcas como hecho en AppBoard.",
+            "No. Pega un enlace a la página de tu app en la tienda y AppBoard importa por su cuenta la ficha pública, las capturas, las valoraciones y las reseñas: de App Store en los idiomas que la página de la app tiene en el país del enlace, de Google Play en un solo idioma. La importación no trae el subtítulo de App Store y Apple no publica el campo de keywords, así que ambos empiezan vacíos. Conectar la API de la tienda es opcional: añade la publicación con un clic, la subida de capturas y las respuestas a reseñas desde el panel. Sin ella copias el texto final a la consola y lo marcas como hecho en AppBoard.",
           question: "¿Necesito acceso a la API de App Store Connect o Google Play?",
         },
         {
@@ -580,7 +580,7 @@ const ES: FaqPageContent = {
         },
         {
           answer:
-            "Sí. Una reimportación completa por tienda trae todo de nuevo desde la tienda y reemplaza los datos locales de esa tienda. Va bien si algo se desincronizó o si tocaste cosas directamente en la consola.",
+            "Sí. Una reimportación completa borra los datos locales de esa tienda y vuelve a traer tus apps desde la cuenta conectada. Va bien después de cambiar a otra cuenta. Los borradores sin publicar, el historial de cambios, las keywords seguidas con sus posiciones y las escenas del editor se pierden para siempre. Las apps añadidas por enlace no vuelven solas, tienes que añadirlas otra vez. Si solo cambiaste algo en la consola de la tienda, pulsa Sync All en la app.",
           question: "¿Puedo volver a sincronizar todo desde una tienda?",
         },
         {
@@ -635,7 +635,7 @@ const ES: FaqPageContent = {
         },
         {
           answer:
-            "Las capturas se gestionan por dispositivo y por idioma con las medidas exactas de cada tienda, y el editor integrado compone escenas con marco de dispositivo, fondo y titular, y exporta cada imagen al tamaño exacto que piden las tiendas, con variantes de idioma de la misma escena.",
+            "Las capturas se gestionan por dispositivo y por idioma, con la medida indicada en cada hueco, y el editor integrado compone escenas con marco de dispositivo, fondo y titular, y exporta cada imagen con un tamaño fijo para el dispositivo elegido, con variantes de idioma de la misma escena.",
           question: "¿Cómo trata AppBoard las capturas?",
         },
         {

@@ -333,7 +333,7 @@ const EN: HomeContent = {
       {
         ctaLabel: "Open the editor",
         description:
-          "Templates, real 3D devices, exact store sizes. Export and upload - or open your store screenshots straight from the panel.",
+          "Templates, real 3D devices, store sizes built in. Export and upload - or open your store screenshots straight from the panel.",
         href: `${APP_URL}/editor`,
         title: "Screenshot editor",
       },
@@ -416,7 +416,7 @@ const EN: HomeContent = {
     steps: [
       {
         description:
-          "Add an app from its App Store or Google Play page. The public listing (every language from the App Store, one from Google Play), screenshots, ratings and reviews come in on their own - no API credentials, no console.",
+          "Add an app from its App Store or Google Play page. The public listing, screenshots, ratings and reviews come in on their own - no API credentials, no console.",
         title: "Paste a store link",
       },
       {
@@ -431,7 +431,7 @@ const EN: HomeContent = {
       },
       {
         description:
-          "Keyword positions with every release and text change marked on the chart: App Store checked at 00:00 and 12:00, Google Play once a day. Plus reviews from every storefront in one inbox, and a nudge when a draft sits unpublished.",
+          "Keyword positions with every release and text change marked on the chart: App Store checked at 00:00 and 12:00, Google Play once a day. Plus reviews from both stores in one inbox, and a nudge when a draft sits unpublished.",
         title: "Track what moved",
       },
     ],
@@ -467,7 +467,7 @@ const EN: HomeContent = {
         eyebrow: "One editor",
         lead: "Connect App Store Connect and Google Play once and AppBoard pulls every localization from both stores. From then on the title, subtitle, description, keywords and what's new for every language live in a single editor, as drafts.",
         points: [
-          "Character counters tick against each store's real limits as you type",
+          "A character counter on every field as you type",
           "Languages you touched stay marked until you push them",
           "Drafts sit next to what is actually live in the store",
         ],
@@ -492,9 +492,9 @@ const EN: HomeContent = {
         docsHref: "/docs/ai-assistant",
         docsLabel: "AI assistant",
         eyebrow: "AI translation",
-        lead: "Translation that understands ASO instead of translating word for word. Titles, subtitles and keywords are localized with your store limits and keyword intent in mind, and brand terms you mark as do-not-translate stay untouched.",
+        lead: "Translation that understands ASO instead of translating word for word. Titles, subtitles and keywords are localized with your store limits and keyword intent in mind, the AI is told to keep your brand name, and fields you mark as do-not-translate are copied unchanged.",
         points: [
-          "Per-field do-not-translate terms for brand and product names",
+          "A do-not-translate switch for each field",
           "Free-text instructions to steer tone and glossary",
           "Runs on your own OpenRouter key, with any model you pick",
         ],
@@ -505,11 +505,11 @@ const EN: HomeContent = {
         docsHref: "/docs/history-and-rollback",
         docsLabel: "History and rollback",
         eyebrow: "History",
-        lead: "Every published change is recorded per field and per language with a timestamp, so you can answer what did we change in May without scrolling Slack. When an update turns out to be a mistake, one click puts the old value back in your draft.",
+        lead: "Every text you publish from the Text & keywords page is recorded per field and per language with a timestamp, so you can answer what did we change in May without scrolling Slack. When an update turns out to be a mistake, one click puts the old value back in your draft.",
         points: [
           "Filter the log by field and by language",
           "One-click rollback into your draft, never straight to the store",
-          "A full record of what changed, when and in which language",
+          "A record of which text changed, when and in which language",
         ],
         title: "An undo button for your store listing",
         visualAlt:
@@ -519,13 +519,13 @@ const EN: HomeContent = {
         docsHref: "/docs/screenshots",
         docsLabel: "Screenshots and graphics",
         eyebrow: "Screenshots",
-        lead: "Screenshots, icons and feature graphics live in one grid, per device and per language. Design them in the built-in editor, tilt a real 3D device, and export at the exact size each store demands. This is the actual editor, recorded in the browser.",
+        lead: "Screenshots, icons and feature graphics live in one grid, per device and per language. Design them in the built-in editor, tilt a real 3D device, and export at a size Apple accepts for iPhone, iPhone Duo and iPad, or at 1080 x 1920 for Android phones. This is the actual editor, recorded in the browser.",
         points: [
           "Per language and per device, from iPhone to 10 inch tablets",
           "Real WebGL device models you can rotate, plus 20 scene templates",
           "Free to use without an account, and nothing is uploaded to a server",
         ],
-        title: "A graphics editor that knows every store size",
+        title: "A graphics editor with store sizes built in",
         videoCaption:
           "Pick a template, tilt the 3D device, export at store size",
         visualAlt:
@@ -549,7 +549,7 @@ const EN: HomeContent = {
     title: "This is what you actually get",
   },
   translateDemo: {
-    badgeDoNotTranslate: "Do not translate: Lumina",
+    badgeDoNotTranslate: "Keeps the brand name: Lumina",
     badgeKeywords: "Keeps ASO keywords",
     badgeLimit: "Respects the 30 character title limit",
     footnote:
@@ -686,7 +686,7 @@ const PL: HomeContent = {
       },
       {
         description:
-          "Wysyłaj metadane do obu sklepów w paczkach, jako wersję roboczą albo od razu do recenzji, z raportem pozycja po pozycji.",
+          "Wysyłaj metadane do obu sklepów w paczkach, jako wersję roboczą albo od razu do weryfikacji, z raportem pozycja po pozycji.",
         href: "/pl/docs/publishing",
         linkLabel: "Dowiedz się więcej",
         title: "Publikuj z jednego panelu",
@@ -740,7 +740,7 @@ const PL: HomeContent = {
       {
         ctaLabel: "Otwórz edytor",
         description:
-          "Szablony, prawdziwe urządzenia 3D, dokładne wymiary sklepów. Wyeksportuj i wgraj albo otwórz zrzuty ze sklepu prosto z panelu.",
+          "Szablony, prawdziwe urządzenia 3D, gotowe wymiary do sklepów. Wyeksportuj i wgraj albo otwórz zrzuty ze sklepu prosto z panelu.",
         href: `${APP_URL}/editor`,
         title: "Edytor zrzutów ekranu",
       },
@@ -823,7 +823,7 @@ const PL: HomeContent = {
     steps: [
       {
         description:
-          "Dodaj aplikację z jej strony w App Store albo Google Play. Publiczny listing (z App Store w każdym języku, z Google Play w jednym), zrzuty ekranu, oceny i opinie wchodzą same - bez danych API, bez konsoli.",
+          "Dodaj aplikację z jej strony w App Store albo Google Play. Publiczny listing, zrzuty ekranu, oceny i opinie wchodzą same - bez danych API, bez konsoli.",
         title: "Wklej link ze sklepu",
       },
       {
@@ -874,7 +874,7 @@ const PL: HomeContent = {
         eyebrow: "Jeden edytor",
         lead: "Podłącz App Store Connect i Google Play raz, a AppBoard pobierze wszystkie lokalizacje z obu sklepów. Od tej pory tytuł, podtytuł, opis, słowa kluczowe i nowości dla każdego języka żyją w jednym edytorze, jako wersje robocze.",
         points: [
-          "Liczniki znaków odliczają do realnych limitów każdego sklepu, kiedy piszesz",
+          "Licznik znaków przy każdym polu, kiedy piszesz",
           "Języki, w których coś zmieniłeś, zostają oznaczone, dopóki ich nie wyślesz",
           "Wersje robocze stoją obok tego, co naprawdę jest teraz w sklepie",
         ],
@@ -889,7 +889,7 @@ const PL: HomeContent = {
         lead: "Zanim jakikolwiek tekst trafi do sklepu, widzisz diff w stylu GitHuba: dokładnie które pola się zmieniły, w którym języku, stara wartość obok tego, co jest w sklepie teraz. Potem wysyłasz zmiany do obu sklepów z jednego panelu i dostajesz raport pozycja po pozycji.",
         points: [
           "Czerwone i zielone, pole po polu, język po języku",
-          "Wyślij jako wersję roboczą albo od razu do recenzji",
+          "Wyślij jako wersję roboczą albo od razu do weryfikacji",
           "Żaden tekst nie opuszcza Twojego draftu, dopóki nie klikniesz publikuj",
         ],
         title: "Zobacz dokładnie, co się zmieni, zanim trafi do sklepu",
@@ -899,9 +899,9 @@ const PL: HomeContent = {
         docsHref: "/pl/docs/ai-assistant",
         docsLabel: "Asystent AI",
         eyebrow: "Tłumaczenie AI",
-        lead: "Tłumaczenie, które rozumie ASO, zamiast przekładać słowo po słowie. Tytuły, podtytuły i słowa kluczowe lokalizujemy z myślą o limitach sklepów i intencji wyszukiwania, a terminy marki oznaczone jako do-not-translate zostają nietknięte.",
+        lead: "Tłumaczenie, które rozumie ASO, zamiast przekładać słowo po słowie. Tytuły, podtytuły i słowa kluczowe lokalizujemy z myślą o limitach sklepów i intencji wyszukiwania, AI ma polecenie zachować nazwę marki, a pola oznaczone jako do-not-translate są kopiowane bez zmian.",
         points: [
-          "Terminy do-not-translate ustawiane per pole, dla nazw marki i produktu",
+          "Przełącznik do-not-translate dla każdego pola",
           "Instrukcje własnym tekstem, żeby ustawić ton i słownik",
           "Działa na Twoim własnym kluczu OpenRouter, z dowolnym modelem",
         ],
@@ -912,11 +912,11 @@ const PL: HomeContent = {
         docsHref: "/pl/docs/history-and-rollback",
         docsLabel: "Historia i rollback",
         eyebrow: "Historia",
-        lead: "Każda opublikowana zmiana jest zapisana per pole i per język, ze znacznikiem czasu, więc odpowiesz na pytanie co zmienialiśmy w maju bez przewijania Slacka. Kiedy aktualizacja okaże się pomyłką, jedno kliknięcie przywraca starą wartość do wersji roboczej.",
+        lead: "Każdy tekst opublikowany ze strony Text & keywords jest zapisany per pole i per język, ze znacznikiem czasu, więc odpowiesz na pytanie, co zmienialiśmy w maju, bez przewijania Slacka. Kiedy aktualizacja okaże się pomyłką, jedno kliknięcie przywraca starą wartość do wersji roboczej.",
         points: [
           "Filtruj log po polu i po języku",
           "Rollback jednym kliknięciem do wersji roboczej, nigdy prosto do sklepu",
-          "Pełny zapis tego, co się zmieniło, kiedy i w którym języku",
+          "Zapis tego, który tekst się zmienił, kiedy i w którym języku",
         ],
         title: "Cofnij zmiany w listingu jednym kliknięciem",
         visualAlt:
@@ -926,13 +926,13 @@ const PL: HomeContent = {
         docsHref: "/pl/docs/screenshots",
         docsLabel: "Zrzuty ekranu i grafiki",
         eyebrow: "Zrzuty ekranu",
-        lead: "Zrzuty ekranu, ikony i grafiki promocyjne leżą w jednej siatce, per urządzenie i per język. Zaprojektujesz je we wbudowanym edytorze, przechylisz prawdziwe urządzenie 3D i wyeksportujesz dokładnie w wymiarach, których wymaga każdy sklep. To nagranie prawdziwego edytora, prosto z przeglądarki.",
+        lead: "Zrzuty ekranu, ikony i grafiki promocyjne leżą w jednej siatce, per urządzenie i per język. Zaprojektujesz je we wbudowanym edytorze, przechylisz prawdziwe urządzenie 3D i wyeksportujesz w wymiarach, które Apple przyjmuje dla iPhone'a, iPhone Duo i iPada, albo w 1080 x 1920 dla telefonów z Androidem. To nagranie prawdziwego edytora, prosto z przeglądarki.",
         points: [
           "Per język i per urządzenie, od iPhone'a po tablety 10 cali",
           "Prawdziwe modele urządzeń WebGL, które obracasz, plus 20 szablonów scen",
           "Za darmo i bez konta, nic nie trafia na serwer",
         ],
-        title: "Edytor grafik, który zna wymiary każdego sklepu",
+        title: "Edytor grafik z gotowymi wymiarami do sklepów",
         videoCaption:
           "Wybierz szablon, przechyl urządzenie 3D, wyeksportuj w wymiarze sklepu",
         visualAlt:
@@ -956,7 +956,7 @@ const PL: HomeContent = {
     title: "Oto, co naprawdę dostajesz",
   },
   translateDemo: {
-    badgeDoNotTranslate: "Nie tłumacz: Lumina",
+    badgeDoNotTranslate: "Zachowuje nazwę marki: Lumina",
     badgeKeywords: "Zachowuje słowa kluczowe ASO",
     badgeLimit: "Trzyma limit 30 znaków w tytule",
     footnote:
@@ -1147,7 +1147,7 @@ const DE: HomeContent = {
       {
         ctaLabel: "Editor öffnen",
         description:
-          "Vorlagen, echte 3D-Geräte, exakte Store-Maße. Exportieren und hochladen - oder die Store-Screenshots direkt aus dem Panel öffnen.",
+          "Vorlagen, echte 3D-Geräte, eingebaute Store-Größen. Exportieren und hochladen - oder die Store-Screenshots direkt aus dem Panel öffnen.",
         href: `${APP_URL}/editor`,
         title: "Screenshot-Editor",
       },
@@ -1230,7 +1230,7 @@ const DE: HomeContent = {
     steps: [
       {
         description:
-          "App über ihre App-Store- oder Google-Play-Seite hinzufügen. Der öffentliche Eintrag (aus dem App Store in jeder Sprache, aus Google Play in einer), Screenshots, Bewertungen und Rezensionen kommen von selbst - ohne API-Zugangsdaten, ohne Konsole.",
+          "App über ihre App-Store- oder Google-Play-Seite hinzufügen. Der öffentliche Eintrag, Screenshots, Bewertungen und Rezensionen kommen von selbst - ohne API-Zugangsdaten, ohne Konsole.",
         title: "Store-Link einfügen",
       },
       {
@@ -1245,7 +1245,7 @@ const DE: HomeContent = {
       },
       {
         description:
-          "Keyword-Positionen mit jedem Release und jeder Textänderung im Diagramm markiert: App Store um 00:00 und 12:00 Uhr geprüft, Google Play einmal am Tag. Dazu Rezensionen aus jedem Storefront in einem Posteingang und ein Hinweis, wenn ein Entwurf unveröffentlicht liegen bleibt.",
+          "Keyword-Positionen mit jedem Release und jeder Textänderung im Diagramm markiert: App Store um 00:00 und 12:00 Uhr geprüft, Google Play einmal am Tag. Dazu Rezensionen aus beiden Stores in einem Posteingang und ein Hinweis, wenn ein Entwurf unveröffentlicht liegen bleibt.",
         title: "Sehen, was sich bewegt hat",
       },
     ],
@@ -1281,7 +1281,7 @@ const DE: HomeContent = {
         eyebrow: "Ein Editor",
         lead: "App Store Connect und Google Play einmal verbinden, und AppBoard holt jede Lokalisierung aus beiden Stores. Danach liegen Titel, Untertitel, Beschreibung, Keywords und Neuheiten für jede Sprache in einem einzigen Editor, als Entwürfe.",
         points: [
-          "Zeichenzähler laufen beim Tippen gegen die echten Limits jedes Stores",
+          "Ein Zeichenzähler an jedem Feld beim Tippen",
           "Bearbeitete Sprachen bleiben markiert, bis Sie sie hochschieben",
           "Entwürfe stehen neben dem, was im Store tatsächlich live ist",
         ],
@@ -1306,9 +1306,9 @@ const DE: HomeContent = {
         docsHref: "/docs/ai-assistant",
         docsLabel: "KI-Assistent",
         eyebrow: "KI-Übersetzung",
-        lead: "Übersetzung, die ASO versteht, statt Wort für Wort zu übertragen. Titel, Untertitel und Keywords werden mit Blick auf Ihre Store-Limits und die Suchabsicht lokalisiert, und Markenbegriffe, die Sie als nicht zu übersetzen markieren, bleiben unangetastet.",
+        lead: "Übersetzung, die ASO versteht, statt Wort für Wort zu übertragen. Titel, Untertitel und Keywords werden mit Blick auf Ihre Store-Limits und die Suchabsicht lokalisiert, die KI hat die Vorgabe, Ihren Markennamen beizubehalten, und Felder, die Sie als nicht zu übersetzen markieren, werden unverändert übernommen.",
         points: [
-          "Nicht zu übersetzende Begriffe pro Feld für Marken- und Produktnamen",
+          "Ein Schalter gegen das Übersetzen für jedes Feld",
           "Freitext-Anweisungen für Tonfall und Glossar",
           "Läuft über Ihren eigenen OpenRouter-Key, mit jedem Modell Ihrer Wahl",
         ],
@@ -1319,11 +1319,11 @@ const DE: HomeContent = {
         docsHref: "/docs/history-and-rollback",
         docsLabel: "Verlauf und Rollback",
         eyebrow: "Verlauf",
-        lead: "Jede veröffentlichte Änderung wird pro Feld und pro Sprache mit Zeitstempel festgehalten, damit Sie die Frage was haben wir im Mai geändert beantworten können, ohne durch Slack zu scrollen. Stellt sich ein Update als Fehler heraus, setzt ein Klick den alten Wert in Ihren Entwurf zurück.",
+        lead: "Jeder Text, den Sie auf der Seite Text & keywords veröffentlichen, wird pro Feld und pro Sprache mit Zeitstempel festgehalten, damit Sie die Frage was haben wir im Mai geändert beantworten können, ohne durch Slack zu scrollen. Stellt sich ein Update als Fehler heraus, setzt ein Klick den alten Wert in Ihren Entwurf zurück.",
         points: [
           "Das Protokoll nach Feld und nach Sprache filtern",
           "Rollback per Klick in Ihren Entwurf, nie direkt in den Store",
-          "Ein vollständiges Protokoll, was sich wann und in welcher Sprache geändert hat",
+          "Ein Protokoll, welcher Text sich wann und in welcher Sprache geändert hat",
         ],
         title: "Ein Rückgängig-Knopf für Ihren Store-Eintrag",
         visualAlt:
@@ -1333,13 +1333,13 @@ const DE: HomeContent = {
         docsHref: "/docs/screenshots",
         docsLabel: "Screenshots und Grafiken",
         eyebrow: "Screenshots",
-        lead: "Screenshots, Icons und Feature-Grafiken liegen in einem Raster, pro Gerät und pro Sprache. Gestalten Sie sie im eingebauten Editor, kippen Sie ein echtes 3D-Gerät und exportieren Sie in der Größe, die jeder Store verlangt. Das hier ist der echte Editor, im Browser aufgenommen.",
+        lead: "Screenshots, Icons und Feature-Grafiken liegen in einem Raster, pro Gerät und pro Sprache. Gestalten Sie sie im eingebauten Editor, kippen Sie ein echtes 3D-Gerät und exportieren Sie in Größen, die Apple für iPhone, iPhone Duo und iPad akzeptiert, oder in 1080 x 1920 für Android-Smartphones. Das hier ist der echte Editor, im Browser aufgenommen.",
         points: [
           "Pro Sprache und pro Gerät, vom iPhone bis zu 10-Zoll-Tablets",
           "Echte WebGL-Gerätemodelle zum Drehen, dazu 20 Szenenvorlagen",
           "Ohne Konto nutzbar, und nichts wird auf einen Server geladen",
         ],
-        title: "Ein Grafikeditor, der jede Store-Größe kennt",
+        title: "Ein Grafikeditor mit eingebauten Store-Größen",
         videoCaption:
           "Vorlage wählen, 3D-Gerät kippen, in Store-Größe exportieren",
         visualAlt:
@@ -1363,7 +1363,7 @@ const DE: HomeContent = {
     title: "Das bekommen Sie tatsächlich",
   },
   translateDemo: {
-    badgeDoNotTranslate: "Nicht übersetzen: Lumina",
+    badgeDoNotTranslate: "Behält den Markennamen: Lumina",
     badgeKeywords: "Behält ASO-Keywords",
     badgeLimit: "Hält das Titel-Limit von 30 Zeichen ein",
     footnote:
@@ -1554,7 +1554,7 @@ const ES: HomeContent = {
       {
         ctaLabel: "Abrir el editor",
         description:
-          "Plantillas, dispositivos 3D reales, medidas exactas de cada tienda. Exporta y sube - o abre las capturas de tu tienda directamente desde el panel.",
+          "Plantillas, dispositivos 3D reales, medidas de tienda integradas. Exporta y sube - o abre las capturas de tu tienda directamente desde el panel.",
         href: `${APP_URL}/editor`,
         title: "Editor de capturas",
       },
@@ -1637,7 +1637,7 @@ const ES: HomeContent = {
     steps: [
       {
         description:
-          "Añade una app desde su página de App Store o Google Play. La ficha pública (de App Store en cada idioma, de Google Play en uno), las capturas, las valoraciones y las reseñas entran solas - sin credenciales de API, sin consola.",
+          "Añade una app desde su página de App Store o Google Play. La ficha pública, las capturas, las valoraciones y las reseñas entran solas - sin credenciales de API, sin consola.",
         title: "Pega un enlace de la tienda",
       },
       {
@@ -1688,7 +1688,7 @@ const ES: HomeContent = {
         eyebrow: "Un editor",
         lead: "Conecta App Store Connect y Google Play una vez y AppBoard trae todas las localizaciones de ambas tiendas. A partir de ahí, título, subtítulo, descripción, keywords y novedades de cada idioma viven en un único editor, como borradores.",
         points: [
-          "Los contadores de caracteres corren contra los límites reales de cada tienda mientras escribes",
+          "Un contador de caracteres en cada campo mientras escribes",
           "Los idiomas que tocaste quedan marcados hasta que los subes",
           "Los borradores están junto a lo que hay publicado de verdad en la tienda",
         ],
@@ -1713,9 +1713,9 @@ const ES: HomeContent = {
         docsHref: "/docs/ai-assistant",
         docsLabel: "Asistente de IA",
         eyebrow: "Traducción con IA",
-        lead: "Traducción que entiende de ASO en lugar de traducir palabra por palabra. Títulos, subtítulos y keywords se localizan teniendo en cuenta los límites de la tienda y la intención de búsqueda, y los términos de marca que marcas como no traducibles se quedan intactos.",
+        lead: "Traducción que entiende de ASO en lugar de traducir palabra por palabra. Títulos, subtítulos y keywords se localizan teniendo en cuenta los límites de la tienda y la intención de búsqueda, la IA tiene la instrucción de conservar tu nombre de marca, y los campos que marcas como no traducibles se copian sin cambios.",
         points: [
-          "Términos que no se traducen, por campo, para nombres de marca y producto",
+          "Un interruptor para no traducir en cada campo",
           "Instrucciones en texto libre para dirigir el tono y el glosario",
           "Funciona con tu propia clave de OpenRouter y el modelo que elijas",
         ],
@@ -1726,11 +1726,11 @@ const ES: HomeContent = {
         docsHref: "/docs/history-and-rollback",
         docsLabel: "Historial y reversión",
         eyebrow: "Historial",
-        lead: "Cada cambio publicado queda registrado por campo y por idioma con su marca de tiempo, así que puedes responder a qué cambiamos en mayo sin rebuscar en Slack. Cuando una actualización resulta ser un error, un clic devuelve el valor antiguo a tu borrador.",
+        lead: "Cada texto que publicas desde la página Text & keywords queda registrado por campo y por idioma con su marca de tiempo, así que puedes responder a qué cambiamos en mayo sin rebuscar en Slack. Cuando una actualización resulta ser un error, un clic devuelve el valor antiguo a tu borrador.",
         points: [
           "Filtra el registro por campo y por idioma",
           "Reversión en un clic a tu borrador, nunca directa a la tienda",
-          "Un registro completo de qué cambió, cuándo y en qué idioma",
+          "Un registro de qué texto cambió, cuándo y en qué idioma",
         ],
         title: "Un botón de deshacer para tu ficha",
         visualAlt:
@@ -1740,13 +1740,13 @@ const ES: HomeContent = {
         docsHref: "/docs/screenshots",
         docsLabel: "Capturas y gráficos",
         eyebrow: "Capturas",
-        lead: "Capturas, iconos y gráficos destacados viven en una sola rejilla, por dispositivo y por idioma. Diséñalos en el editor integrado, inclina un dispositivo 3D real y exporta con el tamaño exacto que exige cada tienda. Esto es el editor de verdad, grabado en el navegador.",
+        lead: "Capturas, iconos y gráficos destacados viven en una sola rejilla, por dispositivo y por idioma. Diséñalos en el editor integrado, inclina un dispositivo 3D real y exporta en medidas que Apple acepta para iPhone, iPhone Duo y iPad, o en 1080 x 1920 para teléfonos Android. Esto es el editor de verdad, grabado en el navegador.",
         points: [
           "Por idioma y por dispositivo, del iPhone a las tabletas de 10 pulgadas",
           "Modelos WebGL reales que puedes girar, más 20 plantillas de escena",
           "Se usa gratis sin cuenta y no se sube nada a un servidor",
         ],
-        title: "Un editor de gráficos que conoce todas las medidas",
+        title: "Un editor de gráficos con medidas de tienda integradas",
         videoCaption:
           "Elige plantilla, inclina el dispositivo 3D, exporta al tamaño de la tienda",
         visualAlt:
@@ -1770,7 +1770,7 @@ const ES: HomeContent = {
     title: "Esto es lo que realmente obtienes",
   },
   translateDemo: {
-    badgeDoNotTranslate: "No traducir: Lumina",
+    badgeDoNotTranslate: "Conserva el nombre de marca: Lumina",
     badgeKeywords: "Conserva las keywords ASO",
     badgeLimit: "Respeta el límite de 30 caracteres del título",
     footnote:

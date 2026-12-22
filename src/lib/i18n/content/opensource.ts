@@ -822,7 +822,7 @@ const ES: OpenSourceContent = {
       },
       {
         task: "Preparar capturas para una versión",
-        withAppboard: "El editor integrado exporta las medidas exactas de cada tienda",
+        withAppboard: "El editor integrado exporta en medidas de tienda",
         withoutAppboard: "Exportar de Figma, tamaños equivocados, ruleta de resubidas",
       },
       {

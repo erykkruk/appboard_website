@@ -38,7 +38,7 @@ const FAQ_CATEGORIES: FaqCategory[] = [
       },
       {
         answer:
-          "No. Paste a link to your app's store page and AppBoard imports the public listing, the screenshots, ratings and reviews on its own: from the App Store in every language, from Google Play in one language. Apple does not publish the subtitle and the keyword field, so they start empty. Connecting the store API is optional: it adds one-click publishing, screenshot upload and replying to reviews from the panel. Without it you copy the finished text into the console and mark it done in AppBoard.",
+          "No. Paste a link to your app's store page and AppBoard imports the public listing, the screenshots, ratings and reviews on its own: from the App Store in the languages its page has in the link's country, from Google Play in one language. The import does not bring the App Store subtitle, and Apple does not publish the keyword field, so both start empty. Connecting the store API is optional: it adds one-click publishing, screenshot upload and replying to reviews from the panel. Without it you copy the finished text into the console and mark it done in AppBoard.",
         question: "Do I need App Store Connect or Google Play API access?",
       },
       {
@@ -73,7 +73,7 @@ const FAQ_CATEGORIES: FaqCategory[] = [
       },
       {
         answer:
-          "Yes. A full re-import per store pulls everything fresh from the store and replaces the local data for that store - useful if something drifted out of sync or you changed things directly in the store console.",
+          "Yes. A full re-import deletes the local data of that store and pulls your apps fresh from the connected account - useful after you switch to a different account. Unpublished drafts, the change history, tracked keywords with their positions and editor scenes go with it and cannot be restored. Apps added by link do not come back on their own, so you have to add them again. If you only changed something in the store console, press Sync All in the app instead.",
         question: "Can I re-sync everything from a store?",
       },
       {
@@ -128,7 +128,7 @@ const FAQ_CATEGORIES: FaqCategory[] = [
       },
       {
         answer:
-          "Screenshots are managed per device and per language at exact store dimensions, and the built-in editor composes scenes - device frame, background, headline - and exports each image at the precise size the stores require, with language variants of the same scene.",
+          "Screenshots are managed per device and per language with the size shown in each slot, and the built-in editor composes scenes - device frame, background, headline - and exports each image at a fixed size for the device you pick, with language variants of the same scene.",
         question: "How does AppBoard handle screenshots?",
       },
       {
