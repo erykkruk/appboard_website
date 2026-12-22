@@ -83,7 +83,8 @@ export default function GettingStartedPage(): JSX.Element {
       <p>
         Store credentials are encrypted at rest; you can additionally lock them
         behind a passphrase-protected{" "}
-        <a href="/docs/security">vault</a> that AppBoard&apos;s servers cannot
+        <a href="/docs/security">vault</a>{" "}
+        that AppBoard&apos;s servers cannot
         open.
       </p>
 

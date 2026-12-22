@@ -172,7 +172,8 @@ export default function Page(): JSX.Element {
         aggressively you should localize each.
       </p>
       <p>
-        <strong>Apple</strong> falls back in two steps. If a user&apos;s language
+        <strong>Apple</strong>{" "}
+        falls back in two steps. If a user&apos;s language
         does not match any of your localizations, Apple shows the next most
         relevant one, and failing that, your primary language. A French
         localization therefore serves users in every storefront where the App
@@ -274,7 +275,8 @@ export default function Page(): JSX.Element {
           above. Not eight.
         </li>
         <li>
-          <strong>Rebuild the keyword list locally.</strong> Read the top local
+          <strong>Rebuild the keyword list locally.</strong>{" "}
+          Read the top local
           competitors&apos; titles and subtitles, read local reviews for the
           words users actually use, and run a small Apple Ads campaign in that
           storefront to see which real search terms Apple matches you to. Our{" "}

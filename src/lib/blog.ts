@@ -154,7 +154,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
   {
     date: "2026-06-01",
     description:
-      "Replying to reviews measurably improves ratings and retention - but only if you do it consistently. A sustainable system for answering every review.",
+      "How replies work on the App Store and Google Play, what a good answer says, and a routine that lets you answer every review.",
     readingMinutes: 6,
     slug: "respond-to-app-reviews",
     tag: "Reviews",

@@ -71,7 +71,8 @@ export default function ConnectAppStorePage(): JSX.Element {
 
       <blockquote>
         <p>
-          <strong>Heads up:</strong> the .p8 file can&apos;t be re-downloaded. If
+          <strong>Heads up:</strong>{" "}
+          the .p8 file can&apos;t be re-downloaded. If
           you lose it, revoke the key in App Store Connect and generate a new
           one.
         </p>

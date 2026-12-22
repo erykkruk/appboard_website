@@ -31,7 +31,8 @@ export default function AiAssistantPlPage(): JSX.Element {
       <ol>
         <li>Załóż konto w OpenRouter i wygeneruj klucz API.</li>
         <li>
-          Dodaj go w <strong>Ustawieniach</strong> swojego workspace&apos;u. Klucz
+          Dodaj go w <strong>Ustawieniach</strong>{" "}
+          swojego workspace&apos;u. Klucz
           jest przechowywany per workspace i szyfrowany jak każde inne dane
           dostępowe.
         </li>

@@ -70,7 +70,8 @@ export default function PublishingPage(): JSX.Element {
       <h2>Batch publishing</h2>
       <p>
         When you push several items together, AppBoard runs them as a batch and
-        returns a <strong>per-item report</strong> - each field/language pair
+        returns a <strong>per-item report</strong>{" "}
+        - each field/language pair
         shows whether it succeeded or failed, so a single rejected item
         doesn&apos;t leave you guessing about the rest.
       </p>

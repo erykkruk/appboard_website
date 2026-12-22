@@ -178,7 +178,8 @@ export default function Page(): JSX.Element {
       <p>Praktyczne podejście, które ma sens przy tych ograniczeniach:</p>
       <ol>
         <li>
-          <strong>Wybierz formę podstawową</strong> i tę, którą użytkownicy
+          <strong>Wybierz formę podstawową</strong>{" "}
+          i tę, którą użytkownicy
           realnie wpisują. Często to nie to samo. Ludzie szukają
           &quot;treningi&quot;, nie &quot;trening&quot;.
         </li>

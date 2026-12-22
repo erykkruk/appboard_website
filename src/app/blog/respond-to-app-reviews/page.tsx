@@ -93,7 +93,8 @@ export default function Page(): JSX.Element {
       </p>
       <ul>
         <li>
-          <strong>Acknowledge the specific thing</strong> they mentioned, not a
+          <strong>Acknowledge the specific thing</strong>{" "}
+          they mentioned, not a
           generic &quot;thanks for your feedback&quot;.
         </li>
         <li>
@@ -167,7 +168,8 @@ export default function Page(): JSX.Element {
       </p>
       <ol>
         <li>
-          <strong>One inbox.</strong> Pull both stores&apos; reviews into a
+          <strong>One inbox.</strong>{" "}
+          Pull both stores&apos; reviews into a
           single list so you are not logging into two consoles. In AppBoard you
           group the iOS and the Android version of an app, and{" "}
           <Link href="/docs/reviews">their reviews share one inbox</Link>.

@@ -46,7 +46,8 @@ export default function Page(): JSX.Element {
         : the first sentence is what people read without tapping for more.
       </p>
       <p>
-        <strong>Weak:</strong> In today&apos;s fast-paced world, staying
+        <strong>Weak:</strong>{" "}
+        In today&apos;s fast-paced world, staying
         organized has never been more important.
       </p>
       <p>

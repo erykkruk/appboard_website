@@ -358,7 +358,8 @@ export default function Page(): JSX.Element {
       <h2>Preguntas que hacer antes de firmar</h2>
       <ol>
         <li>
-          <strong>¿Qué entregables concretos incluye cada mes?</strong> Si la
+          <strong>¿Qué entregables concretos incluye cada mes?</strong>{" "}
+          Si la
           respuesta es &laquo;optimización continua&raquo;, pide la lista. Un
           contrato serio se describe en entregables: número de idiomas, ciclos de
           keywords, tests lanzados, sets de capturas.

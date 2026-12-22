@@ -74,7 +74,8 @@ export default function Page(): JSX.Element {
         promocji, marketingu i reklamie aplikacji mobilnych. Dwie z nich mają w
         tytule słowo cennik albo pytanie ile kosztuje.{" "}
         <strong>Żadna z tych dwóch nie podaje ani jednej kwoty w
-        złotówkach.</strong> Trzy kolejne mają w sekcji pytań nagłówek
+        złotówkach.</strong>{" "}
+        Trzy kolejne mają w sekcji pytań nagłówek
         &quot;Ile kosztuje marketing aplikacji?&quot; i odpowiadają, że cena
         jest ustalana indywidualnie.
       </p>

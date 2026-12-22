@@ -184,14 +184,16 @@ export default function Page(): JSX.Element {
         Zwei Eigenheiten machen deutsche Keyword-Sätze schwieriger als englische.
       </p>
       <p>
-        <strong>Erstens die Bytes.</strong> Das Keyword-Feld misst 100 Bytes. Ein
+        <strong>Erstens die Bytes.</strong>{" "}
+        Das Keyword-Feld misst 100 Bytes. Ein
         normaler lateinischer Buchstabe belegt in UTF-8 ein Byte, ä, ö, ü und ß
         belegen jeweils zwei. &quot;Größe&quot; sind 5 Zeichen und 7 Bytes,
         &quot;Ernährungstagebuch&quot; sind 18 Zeichen und 19 Bytes. Ein
         Zeichenzähler im Editor führt hier systematisch in die Irre.
       </p>
       <p>
-        <strong>Zweitens die Komposita.</strong> Deutsche Nutzer suchen sowohl
+        <strong>Zweitens die Komposita.</strong>{" "}
+        Deutsche Nutzer suchen sowohl
         nach zusammengesetzten Wörtern als auch nach getrennten Varianten, etwa
         &quot;Haushaltsbuch&quot; gegenüber &quot;Haushalt Buch&quot;. Beide
         Formen in das Feld zu schreiben kostet Bytes, die an anderer Stelle

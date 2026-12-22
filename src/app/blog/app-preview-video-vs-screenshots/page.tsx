@@ -352,7 +352,8 @@ export default function Page(): JSX.Element {
           and subtitle carry it.
         </li>
         <li>
-          <strong>Never mix orientations</strong> in one device&apos;s set, or
+          <strong>Never mix orientations</strong>{" "}
+          in one device&apos;s set, or
           the preview leaves the gallery. The{" "}
           <Link href="/blog/app-store-screenshot-sizes">
             exact sizes each store expects

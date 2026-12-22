@@ -79,7 +79,8 @@ export default function SecurityPage(): JSX.Element {
 
       <blockquote>
         <p>
-          <strong>Heads up:</strong> resetting the vault permanently destroys all
+          <strong>Heads up:</strong>{" "}
+          resetting the vault permanently destroys all
           stored credentials with no recovery. Keep your passphrase in a password
           manager, and only reset if you&apos;re prepared to reconnect every
           store.

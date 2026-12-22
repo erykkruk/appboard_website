@@ -387,7 +387,8 @@ export default function Page(): JSX.Element {
       <p>
         AppBoard is our own product. It is one entry, and it comes last in the
         tables. We read every price and limit on the vendor&apos;s own pages on{" "}
-        {CHECKED_ON} and link them. We did not test how accurate
+        {CHECKED_ON}{" "}
+        and link them. We did not test how accurate
         anyone&apos;s keyword data is, so nothing here ranks the tools by data
         quality.
       </p>

@@ -20,7 +20,8 @@ export default function ResearchPage(): JSX.Element {
   return (
     <DocsLayout slug={SLUG}>
       <p>
-        Research works on <strong>any</strong> store app - not just the ones you
+        Research works on <strong>any</strong>{" "}
+        store app - not just the ones you
         have connected. Point it at a competitor, an app you&apos;re considering,
         or your own listing to pull rankings, reviews, and market data.
       </p>
@@ -110,7 +111,8 @@ export default function ResearchPage(): JSX.Element {
 
       <blockquote>
         <p>
-          <strong>Heads up:</strong> Apple&apos;s public review feed is limited,
+          <strong>Heads up:</strong>{" "}
+          Apple&apos;s public review feed is limited,
           so App Store review scraping returns a capped, recent sample rather than
           an app&apos;s full review history.
         </p>

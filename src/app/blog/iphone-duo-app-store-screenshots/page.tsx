@@ -214,7 +214,8 @@ export default function Page(): JSX.Element {
       </pre>
       <p>
         Display 1 gave us a file of 1398 x 2034 pixels, display 3 one of 2007 x
-        2853. Without <code>--display</code> the command stops with exit code 22
+        2853. Without <code>--display</code>{" "}
+        the command stops with exit code 22
         and the message &quot;Cannot choose between 2 displays. Specify one with
         --display&quot;. It also lists both displays with their numbers, so
         check there if yours differ.
@@ -234,7 +235,8 @@ export default function Page(): JSX.Element {
 
       <h3>Remove the alpha channel</h3>
       <p>
-        The PNG that <code>simctl</code> writes has an alpha channel, although
+        The PNG that <code>simctl</code>{" "}
+        writes has an alpha channel, although
         every pixel in it is opaque. Apple&apos;s page says images can&apos;t
         include one. Convert the files with <code>sips</code>, which is part of
         macOS, and let it print the result:
@@ -376,7 +378,9 @@ export default function Page(): JSX.Element {
         </li>
         <li>
           Set the order for both displays together:{" "}
-          <code>POST /v1/appAssetLibraryPlacementOrderingRequests</code>
+          <code className="wrap-anywhere">
+            POST /v1/appAssetLibraryPlacementOrderingRequests
+          </code>
         </li>
       </ol>
       <p>
@@ -470,7 +474,8 @@ export default function Page(): JSX.Element {
       </p>
       <p>
         By default, both tools use the older screenshot sets with a display type{" "}
-        <code>APP_IPHONE_DUO</code> that Apple&apos;s documentation does not
+        <code>APP_IPHONE_DUO</code>{" "}
+        that Apple&apos;s documentation does not
         list. Since version 6.3.0, asc can use the App Asset Library instead. It
         then needs the ID of the language version, adds to the screenshots
         already there and cannot replace them:

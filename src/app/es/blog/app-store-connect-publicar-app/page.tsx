@@ -304,7 +304,8 @@ export default function Page(): JSX.Element {
       <p>
         Si tienes que generar el set completo para iPhone e iPad, y además para
         Google Play, puedes hacerlo con nuestro{" "}
-        <a href={`${APP_URL}/editor`}>editor de capturas</a> gratuito. Exporta,
+        <a href={`${APP_URL}/editor`}>editor de capturas</a>{" "}
+        gratuito. Exporta,
         entre otras, 1290 &times; 2796 para el iPhone, 2048 &times; 2732 para el
         iPad y las dos medidas del iPhone Duo. El PNG descargado lleva canal
         alfa, así que quítalo antes de subir el archivo por tu cuenta.

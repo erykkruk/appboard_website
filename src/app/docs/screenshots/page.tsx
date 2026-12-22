@@ -129,7 +129,8 @@ export default function ScreenshotsPage(): JSX.Element {
 
       <blockquote>
         <p>
-          <strong>Heads up:</strong> the App Store rejects screenshots that
+          <strong>Heads up:</strong>{" "}
+          the App Store rejects screenshots that
           don&apos;t match one of its sizes exactly. Use a size shown for the
           slot, or export from the editor - it already targets the exact pixels.
           All accepted sizes are in our{" "}

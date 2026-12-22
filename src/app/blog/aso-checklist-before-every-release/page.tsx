@@ -57,7 +57,8 @@ export default function Page(): JSX.Element {
       </p>
       <ul>
         <li>
-          <strong>App Store title (30 chars):</strong> brand plus one or two
+          <strong>App Store title (30 chars):</strong>{" "}
+          brand plus one or two
           high-value keywords. No filler like &quot;- The best app&quot;.
         </li>
         <li>
@@ -150,7 +151,8 @@ export default function Page(): JSX.Element {
           1320&times;2868.
         </li>
         <li>
-          <strong>iPhone Duo:</strong> a set of its own, 1398&times;2034 for the
+          <strong>iPhone Duo:</strong>{" "}
+          a set of its own, 1398&times;2034 for the
           outer and 2007&times;2853 for the inner display. Apple requires it
           starting in April 2027.{" "}
           <Link href="/blog/iphone-duo-app-store-screenshots">
