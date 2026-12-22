@@ -40,7 +40,9 @@ const FASTLANE = `lane :duo_screenshots do
   upload_to_app_store(
     skip_binary_upload: true,
     skip_metadata: true,
-    run_precheck_before_submit: false
+    skip_app_version_update: true,
+    run_precheck_before_submit: false,
+    force: true
   )
 end`;
 
@@ -52,10 +54,13 @@ const ASC = `asc screenshots upload --app "APP_ID" --version "1.2.3" --locale "e
 const ASC_LIBRARY = `asc screenshots upload --version-localization "LOCALIZATION_ID" \\
   --path "./screenshots/duo" --device-type "IPHONE_DUO" --asset-library --dry-run`;
 
+const ASC_LOCALIZATION = `asc localizations list --app "APP_ID" --version "1.2.3" \\
+  --locale "en-US" --output table`;
+
 const FAQ: FaqEntry[] = [
   {
     answer:
-      "Not today. Apple says they will be required starting in April 2027, without naming a day. One Apple page says this for any app submitted, another only for apps that use the iOS 27.1 SDK or later. Plan as if every update needs them.",
+      "Not today. Apple says they will be required starting in April 2027, without naming a day. Its news post and release notes say this for any app submitted, its specification page only for apps that use the iOS 27.1 SDK or later. Plan as if every update needs them.",
     question: "Are iPhone Duo screenshots required?",
   },
   {
@@ -126,8 +131,7 @@ export default function Page(): JSX.Element {
 
       <h2>Are iPhone Duo screenshots required for my app?</h2>
       <p>
-        Not yet. Apple has announced the rule in two places, and the two
-        sentences differ:
+        Not yet. Apple words the rule in two ways:
       </p>
       <ul>
         <li>
@@ -135,7 +139,15 @@ export default function Page(): JSX.Element {
             Apple&apos;s news post of October 5, 2026
           </a>
           : &quot;Starting April 2027, any apps or games submitted will need to
-          include screenshots for iPhone Duo.&quot;
+          include screenshots for iPhone Duo.&quot; The{" "}
+          <a href="https://developer.apple.com/help/app-store-connect/release-notes/">
+            App Store Connect release notes
+          </a>{" "}
+          and Apple&apos;s{" "}
+          <a href="https://developer.apple.com/app-store/whats-new/">
+            What&apos;s New page for the App Store
+          </a>{" "}
+          use the same sentence.
         </li>
         <li>
           <a href="https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications">
@@ -325,10 +337,11 @@ export default function Page(): JSX.Element {
         <li>Put them in order, save and submit the version for review.</li>
       </ol>
       <p>
-        You can also upload first and place later: click Asset Library in the
-        sidebar, then the add button, then Previews and Screenshots. On the
-        version page the files are behind Browse Assets. Apple describes both
-        ways in{" "}
+        You can also upload to the Asset Library first: click Asset Library in
+        the sidebar, then the add button, then Previews and Screenshots.
+        According to Apple, Browse Assets on the version page offers approved,
+        compatible files. For screenshots that App Review has not approved yet,
+        use the steps above. Apple describes both ways in{" "}
         <a href="https://developer.apple.com/help/app-store-connect/manage-app-information/manage-your-app-store-assets">
           Manage your App Store assets
         </a>
@@ -357,9 +370,11 @@ export default function Page(): JSX.Element {
           <code>GET /v1/apps/&#123;id&#125;/assetLibrary</code>
         </li>
         <li>
-          Find the placement group with the display class{" "}
+          Find the placement group with the platform{" "}
+          <code>IPHONE_APP_STORE</code> and the display class{" "}
           <code>IPHONE_DUO</code>: <code>GET /v1/appAssetLibraryRefData</code>.
-          Apple asks you to look the group up and not to hard-code it.
+          The iMessage group has the same display class, so check both. Apple
+          asks you to look the group up and not to hard-code it.
         </li>
         <li>
           Reserve each file with the category{" "}
@@ -398,7 +413,7 @@ export default function Page(): JSX.Element {
         Connect account.
       </p>
       <p>
-        fastlane knows iPhone Duo since{" "}
+        fastlane has supported iPhone Duo since{" "}
         <a href="https://rubygems.org/gems/fastlane/versions/2.241.1">
           version 2.241.1 of October 15, 2026
         </a>{" "}
@@ -428,6 +443,24 @@ export default function Page(): JSX.Element {
           folder holds the screenshots of every device.
         </li>
         <li>
+          <strong>Other sets:</strong> after the upload, fastlane sorts every
+          screenshot set of this version by file name, in all languages and for
+          all devices. If you arranged other sets by hand, that order is lost
+          unless their file names are numbered too.
+        </li>
+        <li>
+          <strong>Preview:</strong> without <code>force: true</code>, fastlane
+          opens an HTML preview and waits for your OK. On a CI server it stops
+          there with an error and uploads nothing.
+        </li>
+        <li>
+          <strong>Version:</strong> without{" "}
+          <code>skip_app_version_update: true</code>, fastlane reads the version
+          number of the newest <code>.ipa</code> file in your project folder and
+          changes the version in App Store Connect to match. With it, an editable
+          version must already exist.
+        </li>
+        <li>
           <strong>Alpha channel:</strong> fastlane does not look for one, so check
           your files before.
         </li>
@@ -442,7 +475,7 @@ export default function Page(): JSX.Element {
       <p>
         <a href="https://github.com/rorkai/App-Store-Connect-CLI">asc</a> is a
         separate command line tool for App Store Connect, not made by Apple. It
-        accepts Duo screenshots since{" "}
+        has accepted Duo screenshots since{" "}
         <a href="https://asccli.sh/changelog">
           version 5.12.0 of October 6, 2026
         </a>{" "}
@@ -482,6 +515,15 @@ export default function Page(): JSX.Element {
       </p>
       <pre>
         <code>{ASC_LIBRARY}</code>
+      </pre>
+      <p>
+        To run this one for real, only remove <code>--dry-run</code>.{" "}
+        <code>--confirm</code> belongs to <code>--replace</code> and causes an
+        error here. <code>LOCALIZATION_ID</code> is not the language code. This
+        command prints it:
+      </p>
+      <pre>
+        <code>{ASC_LOCALIZATION}</code>
       </pre>
 
       <h3>With AppBoard</h3>
