@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 
 import { ArticleLayout } from "@/components/layout/article-layout";
 import { Callout, JsonLd } from "@/components/ui";
-import { buildBlogAlternates, getArticle, getPlSlugForEn } from "@/lib/blog";
+import { buildBlogAlternates, getArticle } from "@/lib/blog";
 import { buildFaqSchema } from "@/lib/schema";
 import { buildPageMetadata } from "@/lib/seo";
 
@@ -13,7 +13,6 @@ import type { Metadata } from "next";
 import type { JSX } from "react";
 
 const SLUG = "app-preview-video-vs-screenshots";
-const PL_SLUG = getPlSlugForEn(SLUG) ?? "wideo-promocyjne-aplikacji";
 const article = getArticle(SLUG);
 
 export const metadata: Metadata = buildPageMetadata({
@@ -71,7 +70,6 @@ export default function Page(): JSX.Element {
       article={article}
       bylined
       images={IMAGES}
-      translationHref={`/pl/blog/${PL_SLUG}`}
     >
       <JsonLd data={buildFaqSchema(`/blog/${SLUG}`, FAQ, "en-US")} />
       <p>

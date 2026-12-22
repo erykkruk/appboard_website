@@ -1,6 +1,19 @@
 import type { Locale } from "@/lib/i18n/locales";
 import { buildAlternates, findRoutePair } from "@/lib/i18n/routes";
 
+/**
+ * What an article is about, for picking related articles. The order matters: a
+ * topic with too few articles is grouped with the one after it.
+ */
+const ARTICLE_TOPICS = [
+  "creatives",
+  "metadata",
+  "publishing",
+  "strategy",
+] as const;
+
+export type ArticleTopic = (typeof ARTICLE_TOPICS)[number];
+
 export interface BlogArticle {
   date: string;
   description: string;
@@ -8,6 +21,13 @@ export interface BlogArticle {
   slug: string;
   tag: string;
   title: string;
+  topic: ArticleTopic;
+  /**
+   * Day of the last change a reader would notice (new facts, a rewritten
+   * section). Shown on the page and sent as dateModified and sitemap lastmod,
+   * so leave it out for typo fixes.
+   */
+  updated?: string;
 }
 
 export const BLOG_ARTICLES: BlogArticle[] = [
@@ -19,6 +39,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     slug: "app-preview-video-vs-screenshots",
     tag: "Creative",
     title: "App preview video vs screenshots: what actually converts",
+    topic: "creatives",
   },
   {
     date: "2026-08-07",
@@ -28,6 +49,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     slug: "app-store-optimization-services",
     tag: "Strategy",
     title: "App store optimization services vs doing it yourself",
+    topic: "strategy",
   },
   {
     date: "2026-08-05",
@@ -37,6 +59,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     slug: "app-store-localization",
     tag: "Localization",
     title: "App localization: which markets are actually worth it",
+    topic: "metadata",
   },
   {
     date: "2026-08-03",
@@ -46,15 +69,18 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     slug: "app-store-screenshot-sizes",
     tag: "Reference",
     title: "App Store screenshot sizes and dimensions (2026 guide)",
+    topic: "creatives",
   },
   {
     date: "2026-08-01",
     description:
-      "A comparison of the best ASO tools in 2026 with prices checked against vendor pages, what each one is genuinely best at, and the products still listed that no longer exist.",
-    readingMinutes: 11,
+      "ASO tools compared by price, keyword limit and MCP access, with every price read on the vendor's own page, what each tool is good at, and which one can write a weekly report.",
+    readingMinutes: 12,
     slug: "best-aso-tools",
     tag: "Tools",
-    title: "The best ASO tools in 2026: an honest comparison",
+    title: "Best ASO tools in 2026, compared by price, limits and MCP access",
+    topic: "strategy",
+    updated: "2026-12-22",
   },
   {
     date: "2026-07-06",
@@ -64,6 +90,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     slug: "aso-checklist-before-every-release",
     tag: "Workflow",
     title: "The ASO checklist to run before every release",
+    topic: "publishing",
   },
   {
     date: "2026-06-29",
@@ -73,6 +100,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     slug: "app-store-vs-google-play-metadata",
     tag: "Reference",
     title: "App Store vs Google Play metadata: every field compared",
+    topic: "metadata",
   },
   {
     date: "2026-06-22",
@@ -82,6 +110,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     slug: "how-to-write-app-store-descriptions",
     tag: "Copywriting",
     title: "How to write app store descriptions people actually read",
+    topic: "metadata",
   },
   {
     date: "2026-06-15",
@@ -91,6 +120,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     slug: "keyword-research-for-apps",
     tag: "Research",
     title: "Keyword research for apps: a practical workflow",
+    topic: "metadata",
   },
   {
     date: "2026-06-08",
@@ -100,6 +130,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     slug: "app-screenshots-that-convert",
     tag: "Design",
     title: "App screenshots that convert: sizes, order, and message",
+    topic: "creatives",
   },
   {
     date: "2026-06-01",
@@ -109,6 +140,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     slug: "respond-to-app-reviews",
     tag: "Reviews",
     title: "How (and why) to respond to every app review",
+    topic: "strategy",
   },
 ];
 
@@ -121,6 +153,7 @@ export const BLOG_ARTICLES_PL: BlogArticle[] = [
     slug: "wideo-promocyjne-aplikacji",
     tag: "Kreacje",
     title: "Wideo promocyjne aplikacji czy zrzuty ekranu: co konwertuje lepiej",
+    topic: "creatives",
   },
   {
     date: "2026-08-09",
@@ -130,6 +163,7 @@ export const BLOG_ARTICLES_PL: BlogArticle[] = [
     slug: "promocja-aplikacji-mobilnej",
     tag: "Marketing",
     title: "Promocja aplikacji mobilnej: ile to kosztuje i co naprawdę działa",
+    topic: "strategy",
   },
   {
     date: "2026-08-07",
@@ -139,6 +173,7 @@ export const BLOG_ARTICLES_PL: BlogArticle[] = [
     slug: "pozycjonowanie-aplikacji-mobilnych",
     tag: "ASO",
     title: "Pozycjonowanie aplikacji mobilnych (ASO): przewodnik na 2026",
+    topic: "metadata",
   },
   {
     date: "2026-08-05",
@@ -148,6 +183,7 @@ export const BLOG_ARTICLES_PL: BlogArticle[] = [
     slug: "app-store-connect-publikacja-aplikacji",
     tag: "App Store",
     title: "App Store Connect: publikacja aplikacji krok po kroku (2026)",
+    topic: "publishing",
   },
   {
     date: "2026-08-03",
@@ -157,6 +193,7 @@ export const BLOG_ARTICLES_PL: BlogArticle[] = [
     slug: "google-play-console-publikacja-aplikacji",
     tag: "Google Play",
     title: "Google Play Console: publikacja aplikacji krok po kroku (2026)",
+    topic: "publishing",
   },
 ];
 
@@ -169,6 +206,7 @@ export const BLOG_ARTICLES_DE: BlogArticle[] = [
     slug: "app-preview-video-oder-screenshots",
     tag: "Creatives",
     title: "App Preview Video oder Screenshots: was wirklich konvertiert",
+    topic: "creatives",
   },
   {
     date: "2026-08-11",
@@ -178,6 +216,7 @@ export const BLOG_ARTICLES_DE: BlogArticle[] = [
     slug: "google-play-console-app-veroeffentlichen",
     tag: "Google Play",
     title: "Google Play Console: App veröffentlichen (Leitfaden 2026)",
+    topic: "publishing",
   },
   {
     date: "2026-08-10",
@@ -187,6 +226,7 @@ export const BLOG_ARTICLES_DE: BlogArticle[] = [
     slug: "app-store-connect-app-veroeffentlichen",
     tag: "App Store",
     title: "App Store Connect: App veröffentlichen (Leitfaden 2026)",
+    topic: "publishing",
   },
   {
     date: "2026-08-09",
@@ -196,6 +236,7 @@ export const BLOG_ARTICLES_DE: BlogArticle[] = [
     slug: "app-store-optimierung",
     tag: "ASO",
     title: "App Store Optimierung (ASO): der Leitfaden für 2026",
+    topic: "metadata",
   },
   {
     date: "2026-08-08",
@@ -205,6 +246,7 @@ export const BLOG_ARTICLES_DE: BlogArticle[] = [
     slug: "aso-agentur-kosten",
     tag: "Marketing",
     title: "Was kostet ASO? Agentur, Tools oder selbst machen (2026)",
+    topic: "strategy",
   },
 ];
 
@@ -217,6 +259,7 @@ export const BLOG_ARTICLES_ES: BlogArticle[] = [
     slug: "video-promocional-o-capturas",
     tag: "Creatividades",
     title: "Vídeo promocional o capturas: qué convierte mejor en las tiendas",
+    topic: "creatives",
   },
   {
     date: "2026-08-11",
@@ -226,6 +269,7 @@ export const BLOG_ARTICLES_ES: BlogArticle[] = [
     slug: "google-play-console-publicar-app",
     tag: "Google Play",
     title: "Google Play Console: cómo publicar una app (guía 2026)",
+    topic: "publishing",
   },
   {
     date: "2026-08-10",
@@ -235,6 +279,7 @@ export const BLOG_ARTICLES_ES: BlogArticle[] = [
     slug: "app-store-connect-publicar-app",
     tag: "App Store",
     title: "App Store Connect: cómo publicar una app (guía 2026)",
+    topic: "publishing",
   },
   {
     date: "2026-08-09",
@@ -244,6 +289,7 @@ export const BLOG_ARTICLES_ES: BlogArticle[] = [
     slug: "posicionamiento-aso",
     tag: "ASO",
     title: "Posicionamiento ASO: la guía completa de 2026",
+    topic: "metadata",
   },
   {
     date: "2026-08-08",
@@ -253,6 +299,7 @@ export const BLOG_ARTICLES_ES: BlogArticle[] = [
     slug: "agencia-aso-precios",
     tag: "Marketing",
     title: "Agencia ASO: precios reales y cuándo merece la pena (2026)",
+    topic: "strategy",
   },
 ];
 
@@ -271,16 +318,63 @@ export function getArticlesFor(locale: Locale): BlogArticle[] {
   return BLOG_ARTICLES_BY_LOCALE[locale] ?? [];
 }
 
+const MIN_RELATED_GROUP = 3;
+
+function groupByTopic(articles: BlogArticle[]): BlogArticle[][] {
+  const groups: BlogArticle[][] = [];
+  let group: BlogArticle[] = [];
+
+  for (const topic of ARTICLE_TOPICS) {
+    group.push(...articles.filter((article) => article.topic === topic));
+
+    if (group.length >= MIN_RELATED_GROUP) {
+      groups.push(group);
+      group = [];
+    }
+  }
+
+  const lastGroup = groups.at(-1);
+
+  if (lastGroup) {
+    lastGroup.push(...group);
+    return groups;
+  }
+
+  return [group];
+}
+
+/**
+ * Two articles to read next. The articles of a group form a circle and each one
+ * points at both of its neighbours, so every article is also linked from two
+ * others, however old it is.
+ */
+export function getRelatedArticles(
+  locale: Locale,
+  slug: string,
+): BlogArticle[] {
+  for (const group of groupByTopic(getArticlesFor(locale))) {
+    const index = group.findIndex((article) => article.slug === slug);
+
+    if (index >= 0) {
+      const neighbours = new Set([
+        group[(index + 1) % group.length],
+        group[(index + group.length - 1) % group.length],
+      ]);
+      neighbours.delete(group[index]);
+
+      return [...neighbours];
+    }
+  }
+
+  return [];
+}
+
 export function getArticle(slug: string): BlogArticle | undefined {
   return BLOG_ARTICLES.find((article) => article.slug === slug);
 }
 
 export function getArticlePl(slug: string): BlogArticle | undefined {
   return BLOG_ARTICLES_PL.find((article) => article.slug === slug);
-}
-
-export function getPlSlugForEn(slug: string): string | undefined {
-  return findRoutePair(`/blog/${slug}`)?.pl?.replace("/pl/blog/", "");
 }
 
 export function getEnSlugForPl(slug: string): string | undefined {

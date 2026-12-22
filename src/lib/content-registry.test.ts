@@ -6,8 +6,6 @@ import {
   BLOG_ARTICLES,
   BLOG_ARTICLES_BY_LOCALE,
   BLOG_ARTICLES_PL,
-  getEnSlugForPl,
-  getPlSlugForEn,
 } from "./blog";
 import { ALL_DOC_PAGES, DOCS_SECTIONS } from "./docs";
 import { ALL_DOC_PAGES_PL } from "./i18n/content/docs";
@@ -16,10 +14,12 @@ import {
   DEFAULT_LOCALE,
   isPendingPath,
   LOCALE_CONFIG,
+  localeFromPath,
   localeHome,
   LOCALES,
   scopeCoversPath,
   SITE_LOCALES,
+  type Locale,
 } from "./i18n/locales";
 import {
   buildAlternates,
@@ -30,6 +30,12 @@ import {
 } from "./i18n/routes";
 
 const APP_DIR = join(import.meta.dir, "..", "app");
+
+function blogPath(locale: Locale, slug?: string): string {
+  const index = `${LOCALE_CONFIG[locale].pathPrefix}/blog`;
+
+  return slug ? `${index}/${slug}` : index;
+}
 
 describe("blog registry", () => {
   it("has a page for every registered article", () => {
@@ -65,18 +71,67 @@ describe("polish blog registry", () => {
     }
   });
 
-  it("pairs every translated article in both directions", () => {
-    for (const article of BLOG_ARTICLES) {
-      const plSlug = getPlSlugForEn(article.slug);
-      if (!plSlug) continue;
-      expect(BLOG_ARTICLES_PL.some((pl) => pl.slug === plSlug)).toBe(true);
-      expect(getEnSlugForPl(plSlug)).toBe(article.slug);
+});
+
+describe("article translations", () => {
+  const groups = ROUTE_PAIRS.filter((pair) =>
+    Object.values(pair).some((path) => path.includes("/blog/")),
+  );
+
+  it("joins only registered articles, each in one group", () => {
+    const seen = new Set<string>();
+    expect(groups.length).toBeGreaterThan(0);
+
+    for (const group of groups) {
+      const entries = Object.entries(group) as [Locale, string][];
+      expect(entries.length, JSON.stringify(group)).toBeGreaterThan(1);
+
+      for (const [locale, path] of entries) {
+        const slugs = (BLOG_ARTICLES_BY_LOCALE[locale] ?? []).map((article) =>
+          blogPath(locale, article.slug),
+        );
+        expect(slugs).toContain(path);
+        expect(seen.has(path), `${path} is in two groups`).toBe(false);
+        seen.add(path);
+      }
+    }
+  });
+
+  it("keeps articles about different topics apart", () => {
+    for (const slug of [
+      "app-store-screenshot-sizes",
+      "app-store-localization",
+      "best-aso-tools",
+    ]) {
+      expect(findRoutePair(blogPath("en", slug)), slug).toBeNull();
+      expect(buildAlternates(blogPath("en", slug)), slug).toEqual({});
     }
 
-    for (const article of BLOG_ARTICLES_PL) {
-      const enSlug = getEnSlugForPl(article.slug);
-      expect(enSlug).toBeDefined();
-      expect(BLOG_ARTICLES.some((en) => en.slug === enSlug)).toBe(true);
+    expect(
+      findRoutePair(blogPath("pl", "promocja-aplikacji-mobilnej")),
+    ).toBeNull();
+    expect(
+      findRoutePair(blogPath("en", "app-store-optimization-services")),
+    ).toEqual({
+      de: "/de/blog/aso-agentur-kosten",
+      en: "/blog/app-store-optimization-services",
+      es: "/es/blog/agencia-aso-precios",
+    });
+  });
+
+  it("keeps the Polish, German and Spanish guides together without x-default", () => {
+    const paths = [
+      "/pl/blog/app-store-connect-publikacja-aplikacji",
+      "/de/blog/app-store-connect-app-veroeffentlichen",
+      "/es/blog/app-store-connect-publicar-app",
+    ];
+
+    for (const path of paths) {
+      expect(buildAlternates(path), path).toEqual({
+        "de-DE": "/de/blog/app-store-connect-app-veroeffentlichen",
+        "es-ES": "/es/blog/app-store-connect-publicar-app",
+        "pl-PL": "/pl/blog/app-store-connect-publikacja-aplikacji",
+      });
     }
   });
 });
@@ -118,12 +173,8 @@ describe("locale routing", () => {
 
   it("keeps the default locale unprefixed and other locales prefixed", () => {
     for (const pair of ROUTE_PAIRS) {
-      expect(pair[DEFAULT_LOCALE]?.startsWith("/pl")).toBe(false);
-      for (const locale of LOCALES) {
-        if (locale === DEFAULT_LOCALE) continue;
-        const path = pair[locale];
-        if (!path) continue;
-        expect(path.startsWith(`/${locale}`), path).toBe(true);
+      for (const [locale, path] of Object.entries(pair)) {
+        expect(localeFromPath(path), path).toBe(locale as Locale);
       }
     }
   });
@@ -167,31 +218,55 @@ describe("locale scope", () => {
 
   it("only advertises locales that actually serve the path", () => {
     for (const pair of ROUTE_PAIRS) {
-      const englishPath = pair[DEFAULT_LOCALE];
-      if (!englishPath) continue;
+      for (const path of Object.values(pair)) {
+        for (const locale of localesForPath(path)) {
+          expect(LOCALE_CONFIG[locale].scope === "site" || path.includes("/blog")).toBe(true);
+        }
 
-      for (const locale of localesForPath(englishPath)) {
-        expect(LOCALE_CONFIG[locale].scope === "site" || englishPath.startsWith("/blog")).toBe(true);
-      }
-
-      const alternates = buildAlternates(englishPath);
-      const advertised = Object.entries(alternates).filter(
-        ([key]) => key !== "x-default",
-      );
-      expect(advertised.length).toBe(localesForPath(englishPath).length);
-      for (const [, href] of advertised) {
-        expect(Object.values(pair), `${englishPath} -> ${href}`).toContain(href);
+        const { "x-default": fallback, ...advertised } = buildAlternates(path);
+        expect(Object.values(advertised).sort(), path).toEqual(
+          Object.values(pair).sort(),
+        );
+        expect(fallback, path).toBe(pair[DEFAULT_LOCALE] as string);
       }
     }
+  });
+
+  it("invents no alternate for a path outside the registry", () => {
+    expect(localesForPath("/blog/keyword-research-for-apps")).toEqual([]);
+    expect(buildAlternates("/blog/keyword-research-for-apps")).toEqual({});
+    expect(buildAlternates("/not-a-real-page")).toEqual({});
   });
 
   it("offers exactly the paired locales in the switcher", () => {
     for (const pair of ROUTE_PAIRS) {
       for (const path of Object.values(pair)) {
+        if (path.includes("/blog/")) continue;
         const options = switcherOptions(path);
         expect(options.map((option) => option.href).sort()).toEqual(
           Object.values(pair).sort(),
         );
+      }
+    }
+  });
+
+  it("switches an article to its translation, or to the blog of that language", () => {
+    for (const locale of LOCALES) {
+      for (const article of BLOG_ARTICLES_BY_LOCALE[locale] ?? []) {
+        const path = blogPath(locale, article.slug);
+        const pair = findRoutePair(path) ?? {};
+        const hrefs = Object.fromEntries(
+          switcherOptions(path).map((option) => [option.config.code, option.href]),
+        );
+
+        expect(hrefs[locale], path).toBe(path);
+
+        for (const target of LOCALES) {
+          if (target === locale) continue;
+          expect(hrefs[target], `${path} -> ${target}`).toBe(
+            pair[target] ?? blogPath(target),
+          );
+        }
       }
     }
   });

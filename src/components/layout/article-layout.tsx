@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Footer } from "@/components/layout/footer";
 import { Header } from "@/components/layout/header";
 import { ArrowRightIcon, ButtonLink, Eyebrow, JsonLd } from "@/components/ui";
-import { getArticlesFor, type BlogArticle } from "@/lib/blog";
+import { getRelatedArticles, type BlogArticle } from "@/lib/blog";
 import { getChrome } from "@/lib/i18n/dictionaries";
 import {
   DEFAULT_LOCALE,
@@ -11,6 +11,7 @@ import {
   localeHome,
   type Locale,
 } from "@/lib/i18n/locales";
+import { findRoutePair } from "@/lib/i18n/routes";
 import { buildBreadcrumbSchema, buildPersonSchema } from "@/lib/schema";
 import { absoluteUrl, APP_URL, SITE_NAME } from "@/lib/seo";
 
@@ -27,11 +28,14 @@ interface ArticleLayoutProps {
   /** Article images, in order, for the BlogPosting `image` property. */
   images?: string[];
   locale?: Locale;
+  /**
+   * @deprecated Ignored. The link comes from the route registry, so it cannot
+   * lead to an article about something else.
+   */
   translationHref?: string;
 }
 
 interface ArticleChrome {
-  articles: BlogArticle[];
   backToBlog: string;
   blogHref: string;
   byline: string;
@@ -46,6 +50,7 @@ interface ArticleChrome {
   moreArticles: string;
   readingSuffix: string;
   translationLabel: string;
+  updatedLabel: string;
 }
 
 const BLOG_HREF: Record<Locale, string> = {
@@ -61,6 +66,14 @@ const TRANSLATION_LABEL: Record<Locale, string> = {
   en: "Przeczytaj po polsku",
   es: "Read in English",
   pl: "Read in English",
+};
+
+/** Goes in front of the date of the last update. */
+const UPDATED_LABEL: Record<Locale, string> = {
+  de: "Aktualisiert am",
+  en: "Updated",
+  es: "Actualizado el",
+  pl: "Zaktualizowano",
 };
 
 /** Sign-off shown at the end of a bylined article. */
@@ -84,7 +97,6 @@ function articleChrome(locale: Locale): ArticleChrome {
   const config = LOCALE_CONFIG[locale];
 
   return {
-    articles: getArticlesFor(locale),
     backToBlog: chrome.articleBackToBlog,
     blogHref: BLOG_HREF[locale],
     byline: BYLINE[locale],
@@ -99,6 +111,7 @@ function articleChrome(locale: Locale): ArticleChrome {
     moreArticles: chrome.articleMore,
     readingSuffix: chrome.articleReadingSuffix,
     translationLabel: TRANSLATION_LABEL[locale],
+    updatedLabel: UPDATED_LABEL[locale],
   };
 }
 
@@ -129,7 +142,7 @@ function buildArticleSchema(
           name: SITE_NAME,
           url: absoluteUrl("/"),
         },
-    dateModified: article.date,
+    dateModified: article.updated ?? article.date,
     datePublished: article.date,
     description: article.description,
     headline: article.title,
@@ -155,12 +168,13 @@ export function ArticleLayout({
   children,
   images = [],
   locale = DEFAULT_LOCALE,
-  translationHref,
 }: ArticleLayoutProps): JSX.Element {
   const config = articleChrome(locale);
-  const moreArticles = config.articles
-    .filter((candidate) => candidate.slug !== article.slug)
-    .slice(0, 2);
+  const moreArticles = getRelatedArticles(locale, article.slug);
+  const translationLocale: Locale = locale === "en" ? "pl" : "en";
+  const translationHref = findRoutePair(`${config.blogHref}/${article.slug}`)?.[
+    translationLocale
+  ];
 
   return (
     <>
@@ -188,7 +202,7 @@ export function ArticleLayout({
                 <Link
                   className="text-sm font-medium text-muted underline decoration-line underline-offset-4 transition-colors hover:text-foreground"
                   href={translationHref}
-                  hrefLang={locale === "en" ? "pl" : "en"}
+                  hrefLang={translationLocale}
                 >
                   {config.translationLabel}
                 </Link>
@@ -207,6 +221,20 @@ export function ArticleLayout({
               <time dateTime={article.date}>
                 {formatDate(article.date, config.dateLocale)}
               </time>
+              {article.updated ? (
+                <>
+                  <span
+                    aria-hidden="true"
+                    className="h-1 w-1 rounded-full bg-line"
+                  />
+                  <span>
+                    {config.updatedLabel}{" "}
+                    <time dateTime={article.updated}>
+                      {formatDate(article.updated, config.dateLocale)}
+                    </time>
+                  </span>
+                </>
+              ) : null}
               <span aria-hidden="true" className="h-1 w-1 rounded-full bg-line" />
               <span>
                 {article.readingMinutes} {config.readingSuffix}

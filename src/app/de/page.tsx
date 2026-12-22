@@ -27,7 +27,7 @@ export const metadata: Metadata = buildPageMetadata({
   description: DE_DESCRIPTION,
   languages: buildAlternates("/"),
   locale: "de_DE",
-  path: "/pl",
+  path: "/de",
   title: DE_TITLE,
 });
 

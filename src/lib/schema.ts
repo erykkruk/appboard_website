@@ -1,4 +1,13 @@
-import { absoluteUrl, APP_URL, SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/seo";
+import {
+  absoluteUrl,
+  APP_URL,
+  DISCORD_URL,
+  GITHUB_URL,
+  REDDIT_URL,
+  SITE_DESCRIPTION,
+  SITE_NAME,
+  SITE_URL,
+} from "@/lib/seo";
 
 type JsonLdObject = Record<string, unknown>;
 
@@ -10,6 +19,7 @@ export function buildOrganizationSchema(): JsonLdObject {
     description: SITE_DESCRIPTION,
     logo: `${SITE_URL}/icon.svg`,
     name: SITE_NAME,
+    sameAs: [GITHUB_URL, DISCORD_URL, REDDIT_URL],
     url: SITE_URL,
   };
 }
@@ -35,15 +45,21 @@ export function buildSoftwareApplicationSchema(): JsonLdObject {
     description: SITE_DESCRIPTION,
     featureList: [
       "App Store Connect and Google Play Console connections",
+      "Adding an app from its public store link, without store credentials",
       "Listing metadata editing per language with draft and publish flows",
+      "Publishing all pending changes of an app in one run, with a result per item",
       "GitHub-style change history with diffs and rollback",
       "AI assistant for descriptions, translations, and ASO keyword suggestions",
-      "Screenshot studio with CLI and CI uploads",
-      "Keyword rank tracking, market comparison, and competitor research",
+      "Screenshot editor with device mockups, including iPhone Duo",
+      "Screenshot upload to App Store Connect, including iPhone Duo sets",
+      "Keyword rank tracking, up to 80 keywords per market and app",
+      "Market comparison and competitor research",
+      "Listing audit with a score and a list of what to fix",
+      "Free ASO check-up for App Store and Google Play in 30 storefronts",
       "Review management with AI-drafted replies",
-      "Batch publishing to both stores with per-item reports",
       "Privacy declarations, age ratings, and in-app purchase management",
-      "Multi-workspace teams with roles and an end-to-end encrypted credentials vault",
+      "Store credentials encrypted at rest, with an optional end-to-end encrypted vault",
+      "MCP server that runs locally and a CLI, both in the backend repository",
     ],
     name: SITE_NAME,
     offers: {
@@ -108,6 +124,36 @@ export function buildPersonSchema(): JsonLdObject {
     jobTitle: SITE_AUTHOR.jobTitle,
     name: SITE_AUTHOR.name,
     worksFor: { "@id": `${SITE_URL}/#organization` },
+  };
+}
+
+export interface TechArticleInput {
+  description: string;
+  inLanguage: string;
+  path: string;
+  title: string;
+}
+
+/** A docs guide. There is no date in it: the guides do not record one. */
+export function buildTechArticleSchema({
+  description,
+  inLanguage,
+  path,
+  title,
+}: TechArticleInput): JsonLdObject {
+  const url = absoluteUrl(path);
+
+  return {
+    "@context": "https://schema.org",
+    "@id": `${url}#guide`,
+    "@type": "TechArticle",
+    author: { "@id": `${SITE_URL}/#organization` },
+    description,
+    headline: title,
+    inLanguage,
+    mainEntityOfPage: { "@id": url, "@type": "WebPage" },
+    publisher: { "@id": `${SITE_URL}/#organization` },
+    url,
   };
 }
 

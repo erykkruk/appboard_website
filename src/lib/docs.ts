@@ -20,7 +20,7 @@ export const DOCS_SECTIONS: DocSection[] = [
       },
       {
         description:
-          "Connect App Store Connect with an API key: issuer ID, key ID, and the .p8 private key - plus how the encrypted vault protects them.",
+          "Connect App Store Connect with an API key: issuer ID, key ID, and the .p8 private key - plus how AppBoard encrypts them.",
         slug: "connect-app-store",
         title: "Connect App Store Connect",
       },
@@ -89,13 +89,13 @@ export const DOCS_SECTIONS: DocSection[] = [
     pages: [
       {
         description:
-          "How the end-to-end encrypted credentials vault works: passphrase, unlocking, and what happens on reset.",
+          "How AppBoard encrypts store credentials: the default server key, the optional vault with a passphrase, and what happens on reset.",
         slug: "security",
         title: "Security & the vault",
       },
       {
         description:
-          "Workspaces, feature flags, app groups for Android + iOS pairs, and managing in-app purchases and compliance data.",
+          "Your workspace, feature flags, app groups for Android + iOS pairs, and managing in-app purchases and compliance data.",
         slug: "workspace",
         title: "Workspace & settings",
       },

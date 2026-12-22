@@ -5,6 +5,7 @@ import {
   LOCALE_LIST,
   LOCALES,
   localeCoversPath,
+  localeFromPath,
   localeHome,
   withLocalePrefix,
   type Locale,
@@ -12,9 +13,10 @@ import {
 } from "@/lib/i18n/locales";
 
 /**
- * A path in every locale that serves it. Locales scoped to the blog are absent
- * from marketing pairs, so nothing downstream can emit a link, an alternate or
- * a sitemap entry for a page that does not exist.
+ * A path in every locale that serves it. A locale without the page is absent,
+ * so nothing downstream can emit a link, an alternate or a sitemap entry for a
+ * page that does not exist. That includes English: some guides were written for
+ * the Polish, German and Spanish market only.
  */
 export type RoutePair = Partial<Record<Locale, string>>;
 
@@ -38,72 +40,57 @@ const MIRRORED_PATHS: string[] = [
 ];
 
 /**
- * Paths whose slug is itself translated, keyed by the English path. Blog
- * articles are the only such routes: their slugs are SEO targets per market.
- * A locale missing from an entry simply has no version of that article yet.
+ * Pages whose slug is itself translated, one entry per group of translations.
+ * Blog articles are the only such routes: their slugs are SEO targets per
+ * market. An entry becomes hreflang, the language switcher and the "read in"
+ * link, so it may only join articles about the same topic. An article without a
+ * translation is not listed.
  */
-const TRANSLATED_PATHS: Record<string, Partial<Record<Locale, string>>> = {
-  "/blog/app-preview-video-vs-screenshots": {
+const TRANSLATED_PATHS: RoutePair[] = [
+  {
     de: "/de/blog/app-preview-video-oder-screenshots",
+    en: "/blog/app-preview-video-vs-screenshots",
     es: "/es/blog/video-promocional-o-capturas",
     pl: "/pl/blog/wideo-promocyjne-aplikacji",
   },
-  "/blog/app-store-localization": {
-    de: "/de/blog/google-play-console-app-veroeffentlichen",
-    es: "/es/blog/google-play-console-publicar-app",
-    pl: "/pl/blog/google-play-console-publikacja-aplikacji",
-  },
-  "/blog/app-store-optimization-services": {
+  {
     de: "/de/blog/aso-agentur-kosten",
+    en: "/blog/app-store-optimization-services",
     es: "/es/blog/agencia-aso-precios",
-    pl: "/pl/blog/promocja-aplikacji-mobilnej",
   },
-  "/blog/app-store-screenshot-sizes": {
+  {
     de: "/de/blog/app-store-connect-app-veroeffentlichen",
     es: "/es/blog/app-store-connect-publicar-app",
     pl: "/pl/blog/app-store-connect-publikacja-aplikacji",
   },
-  "/blog/best-aso-tools": {
+  {
     de: "/de/blog/app-store-optimierung",
     es: "/es/blog/posicionamiento-aso",
     pl: "/pl/blog/pozycjonowanie-aplikacji-mobilnych",
   },
-};
+  {
+    de: "/de/blog/google-play-console-app-veroeffentlichen",
+    es: "/es/blog/google-play-console-publicar-app",
+    pl: "/pl/blog/google-play-console-publikacja-aplikacji",
+  },
+];
 
-/** The locales that serve a given English path, in registry order. */
-export function localesForPath(englishPath: string): Locale[] {
-  const overrides = TRANSLATED_PATHS[englishPath];
-
-  return LOCALES.filter((locale) => {
-    if (!localeCoversPath(locale, englishPath)) {
-      return false;
-    }
-
-    // A translated path exists in a non-default locale only once its slug is
-    // registered, so a locale can be added before its articles are written.
-    if (overrides && locale !== DEFAULT_LOCALE) {
-      return Boolean(overrides[locale]);
-    }
-
-    return true;
-  });
-}
-
-function buildRoutePair(englishPath: string): RoutePair {
-  const overrides = TRANSLATED_PATHS[englishPath] ?? {};
+function buildMirroredPair(englishPath: string): RoutePair {
   const pair: RoutePair = {};
 
-  for (const locale of localesForPath(englishPath)) {
-    pair[locale] = overrides[locale] ?? withLocalePrefix(englishPath, locale);
+  for (const locale of LOCALES) {
+    if (localeCoversPath(locale, englishPath)) {
+      pair[locale] = withLocalePrefix(englishPath, locale);
+    }
   }
 
   return pair;
 }
 
 export const ROUTE_PAIRS: RoutePair[] = [
-  ...MIRRORED_PATHS,
-  ...Object.keys(TRANSLATED_PATHS),
-].map(buildRoutePair);
+  ...MIRRORED_PATHS.map(buildMirroredPair),
+  ...TRANSLATED_PATHS,
+];
 
 const PAIR_BY_PATH = new Map<string, RoutePair>();
 
@@ -126,6 +113,27 @@ export function findRoutePair(path: string): RoutePair | null {
   return PAIR_BY_PATH.get(normalizePath(path)) ?? null;
 }
 
+/** The locales that serve a page, in registry order. Empty if unpaired. */
+export function localesForPath(path: string): Locale[] {
+  const pair = findRoutePair(path);
+
+  return LOCALES.filter((locale) => pair?.[locale]);
+}
+
+/** The localized path for an English path, falling back to the prefix rule. */
+export function getLocalizedPath(englishPath: string, locale: Locale): string {
+  return (
+    findRoutePair(englishPath)?.[locale] ??
+    withLocalePrefix(englishPath, locale)
+  );
+}
+
+function isArticlePath(path: string): boolean {
+  const { pathPrefix } = LOCALE_CONFIG[localeFromPath(path)];
+
+  return path.startsWith(`${pathPrefix}/blog/`);
+}
+
 export interface SwitcherOption {
   config: LocaleConfig;
   href: string;
@@ -133,11 +141,23 @@ export interface SwitcherOption {
 
 /**
  * The locales the switcher should offer on a given page. A blog-only locale is
- * offered on blog pages and nowhere else; on an unknown page only locales that
+ * offered on blog pages and nowhere else. An article always offers every
+ * locale: its translation if there is one, otherwise the blog in that language,
+ * never an article about something else. On an unknown page only locales that
  * serve the whole site are offered, each pointing at its landing page.
  */
 export function switcherOptions(path: string): SwitcherOption[] {
   const pair = findRoutePair(path);
+
+  if (isArticlePath(path)) {
+    const translations: RoutePair = pair ?? { [localeFromPath(path)]: path };
+
+    return LOCALE_LIST.map((config) => ({
+      config,
+      href:
+        translations[config.code] ?? getLocalizedPath("/blog", config.code),
+    }));
+  }
 
   if (pair) {
     return LOCALE_LIST.filter((config) => pair[config.code]).map((config) => ({
@@ -151,30 +171,31 @@ export function switcherOptions(path: string): SwitcherOption[] {
   );
 }
 
-/** The localized path for an English path, falling back to the prefix rule. */
-export function getLocalizedPath(englishPath: string, locale: Locale): string {
-  return (
-    TRANSLATED_PATHS[englishPath]?.[locale] ??
-    withLocalePrefix(englishPath, locale)
-  );
-}
-
 /**
- * hreflang alternates for a page, keyed the way Next.js expects. Only locales
- * that actually serve the path are listed. x-default always points at the
- * default locale so unmatched visitors land on English.
+ * hreflang alternates for any page of a pair, keyed the way Next.js expects.
+ * x-default points at English and is left out when there is no English page:
+ * naming one of the translations as the default would be a guess. A page
+ * without a translation has no alternates.
  */
-export function buildAlternates(englishPath: string): Record<string, string> {
-  const alternates: Record<string, string> = {};
+export function buildAlternates(path: string): Record<string, string> {
+  const pair = findRoutePair(path) ?? {};
+  const locales = localesForPath(path);
 
-  for (const locale of localesForPath(englishPath)) {
-    alternates[LOCALE_CONFIG[locale].hreflang] = getLocalizedPath(
-      englishPath,
-      locale,
-    );
+  if (locales.length < 2) {
+    return {};
   }
 
-  alternates["x-default"] = getLocalizedPath(englishPath, DEFAULT_LOCALE);
+  const alternates: Record<string, string> = {};
+
+  for (const locale of locales) {
+    alternates[LOCALE_CONFIG[locale].hreflang] = pair[locale] as string;
+  }
+
+  const defaultPath = pair[DEFAULT_LOCALE];
+
+  if (defaultPath) {
+    alternates["x-default"] = defaultPath;
+  }
 
   return alternates;
 }

@@ -2,7 +2,7 @@ import Link from "next/link";
 
 import { Footer } from "@/components/layout/footer";
 import { Header } from "@/components/layout/header";
-import { ArrowRightIcon } from "@/components/ui";
+import { ArrowRightIcon, JsonLd } from "@/components/ui";
 import {
   getAllDocPagesFor,
   getDocPageFor,
@@ -11,9 +11,11 @@ import {
 import {
   DEFAULT_LOCALE,
   LOCALE_CONFIG,
+  localeHome,
   SITE_LOCALES,
   type SiteLocale,
 } from "@/lib/i18n/locales";
+import { buildBreadcrumbSchema, buildTechArticleSchema } from "@/lib/schema";
 import { cn } from "@/lib/utils";
 
 import type { DocPage, DocSection } from "@/lib/docs";
@@ -28,6 +30,7 @@ interface DocsLayoutProps {
 interface DocsCopy {
   eyebrow: string;
   fallbackTitle: string;
+  homeLabel: string;
   menuLabel: string;
   navLabel: string;
   next: string;
@@ -39,6 +42,7 @@ const DOCS_COPY: Record<SiteLocale, DocsCopy> = {
   de: {
     eyebrow: "Doku",
     fallbackTitle: "Dokumentation",
+    homeLabel: "Startseite",
     menuLabel: "Dokumentationsmenü",
     navLabel: "Dokumentation",
     next: "Weiter",
@@ -48,6 +52,7 @@ const DOCS_COPY: Record<SiteLocale, DocsCopy> = {
   es: {
     eyebrow: "Docs",
     fallbackTitle: "Documentación",
+    homeLabel: "Inicio",
     menuLabel: "Menú de documentación",
     navLabel: "Documentación",
     next: "Siguiente",
@@ -57,6 +62,7 @@ const DOCS_COPY: Record<SiteLocale, DocsCopy> = {
   en: {
     eyebrow: "Docs",
     fallbackTitle: "Documentation",
+    homeLabel: "Home",
     menuLabel: "Documentation menu",
     navLabel: "Documentation",
     next: "Next",
@@ -66,6 +72,7 @@ const DOCS_COPY: Record<SiteLocale, DocsCopy> = {
   pl: {
     eyebrow: "Dokumentacja",
     fallbackTitle: "Dokumentacja",
+    homeLabel: "Strona główna",
     menuLabel: "Menu dokumentacji",
     navLabel: "Dokumentacja",
     next: "Dalej",
@@ -179,7 +186,7 @@ export function DocsLayout({
   slug,
 }: DocsLayoutProps): JSX.Element {
   const copy = DOCS_COPY[locale];
-  const { allPages, getPage } = DOCS_REGISTRY[locale];
+  const { allPages, basePath, getPage } = DOCS_REGISTRY[locale];
   const page = getPage(slug);
   const currentIndex = allPages.findIndex((item) => item.slug === slug);
   const prev = currentIndex > 0 ? allPages[currentIndex - 1] : undefined;
@@ -190,6 +197,25 @@ export function DocsLayout({
 
   return (
     <>
+      {page ? (
+        <>
+          <JsonLd
+            data={buildTechArticleSchema({
+              description: page.description,
+              inLanguage: LOCALE_CONFIG[locale].hreflang,
+              path: `${basePath}/${slug}`,
+              title: page.title,
+            })}
+          />
+          <JsonLd
+            data={buildBreadcrumbSchema([
+              { name: copy.homeLabel, path: localeHome(locale) },
+              { name: copy.fallbackTitle, path: basePath },
+              { name: page.title, path: `${basePath}/${slug}` },
+            ])}
+          />
+        </>
+      ) : null}
       <Header locale={locale} />
       <main
         className="relative mx-auto w-full max-w-6xl flex-1 px-4 pb-20 pt-10 sm:px-6 sm:pt-14"
