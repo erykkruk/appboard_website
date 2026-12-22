@@ -43,7 +43,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Für das 6,9-Zoll-iPhone akzeptiert Apple im Hochformat drei Größen: 1260 x 2736, 1290 x 2796 und 1320 x 2868 Pixel. Für das 13-Zoll-iPad sind es 2064 x 2752 und 2048 x 2732 Pixel. Das iPhone Duo hat eigene Größen: 1398 x 2034 Pixel für das äußere und 2007 x 2853 Pixel für das innere Display. Sie werden ab April 2027 Pflicht. Screenshots dürfen keinen Alphakanal enthalten, und pro Lokalisierung sind ein bis zehn Screenshots möglich.",
+      "Für das 6,9-Zoll-iPhone akzeptiert Apple im Hochformat drei Größen: 1260 x 2736, 1290 x 2796 und 1320 x 2868 Pixel. Für das 13-Zoll-iPad sind es 2064 x 2752 und 2048 x 2732 Pixel. Das iPhone Duo hat eigene Größen: 1398 x 2034 Pixel für das äußere und 2007 x 2853 Pixel für das innere Display. Sie werden ab April 2027 Pflicht. Screenshots dürfen keinen Alphakanal enthalten, und pro Gerätegröße und Sprache sind ein bis zehn Screenshots möglich.",
     question: "Welche Screenshot-Größen verlangt der App Store 2026?",
   },
   {
@@ -278,7 +278,7 @@ export default function Page(): JSX.Element {
       <p>
         Dazu zwei harte Vorgaben:{" "}
         <strong>kein Alphakanal</strong> in den Bilddateien und{" "}
-        <strong>ein bis zehn Screenshots pro Lokalisierung</strong>. Der
+        <strong>ein bis zehn Screenshots pro Gerätegröße und Sprache</strong>. Der
         Alphakanal ist der häufigste stille Ablehnungsgrund, weil viele
         Design-Tools PNG standardmäßig mit Transparenz exportieren, auch wenn
         keine Fläche transparent ist.
@@ -385,7 +385,8 @@ export default function Page(): JSX.Element {
         </li>
         <li>
           <strong>Bundle-ID und App-Eintrag anlegen.</strong> Die Bundle-ID ist
-          nach der Erstellung nicht mehr änderbar.
+          nach dem Upload des ersten Builds nicht mehr änderbar, die SKU schon
+          nach dem Anlegen der App.
         </li>
         <li>
           <strong>API-Key erzeugen.</strong> Issuer ID und Key ID notieren, die
@@ -406,7 +407,7 @@ export default function Page(): JSX.Element {
         </li>
         <li>
           <strong>Screenshots hochladen.</strong> Geprüfte Größen, kein
-          Alphakanal, ein bis zehn Stück pro Lokalisierung.
+          Alphakanal, ein bis zehn Stück pro Gerätegröße und Sprache.
         </li>
         <li>
           <strong>Build hochladen und einreichen.</strong> Mit Demokonto und

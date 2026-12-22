@@ -48,7 +48,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "El iPhone de 6,9 pulgadas acepta tres tamaños en vertical: 1260 por 2736, 1290 por 2796 y 1320 por 2868 píxeles. El iPad de 13 pulgadas acepta 2064 por 2752 y 2048 por 2732. El iPhone Duo tiene tamaños propios: 1398 por 2034 para la pantalla exterior y 2007 por 2853 para la interior, obligatorios a partir de abril de 2027. Las capturas no pueden llevar canal alfa y se admiten entre 1 y 10 por localización.",
+      "El iPhone de 6,9 pulgadas acepta tres tamaños en vertical: 1260 por 2736, 1290 por 2796 y 1320 por 2868 píxeles. El iPad de 13 pulgadas acepta 2064 por 2752 y 2048 por 2732. El iPhone Duo tiene tamaños propios: 1398 por 2034 para la pantalla exterior y 2007 por 2853 para la interior, obligatorios a partir de abril de 2027. Las capturas no pueden llevar canal alfa y se admiten entre 1 y 10 por tamaño de dispositivo e idioma.",
     question: "¿Qué tamaños de captura acepta App Store Connect en 2026?",
   },
   {
@@ -282,7 +282,10 @@ export default function Page(): JSX.Element {
           rechaza aunque se vea idéntico.
         </li>
         <li>
-          <strong>Entre 1 y 10 capturas por localización.</strong> Cada idioma
+          <strong>
+            Entre 1 y 10 capturas por tamaño de dispositivo e idioma.
+          </strong>{" "}
+          Cada idioma
           puede tener su propio set.
         </li>
         <li>
@@ -463,7 +466,8 @@ export default function Page(): JSX.Element {
         <Link href="/es/pricing">AppBoard, gratis en beta</Link>: App Store y Google
         Play en un panel, metadatos por idioma con contador de caracteres (no
         de bytes) en cada campo, historial de cambios con diferencias y
-        reversión, y exportación de capturas en las medidas exactas.
+        reversión, y exportación de capturas en medidas que Apple acepta para
+        iPhone, iPhone Duo y iPad.
       </p>
 
       <h2>Preguntas frecuentes</h2>

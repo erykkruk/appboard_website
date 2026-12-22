@@ -47,12 +47,12 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Ikona 512 na 512 pikseli, 32-bitowy PNG z kanałem alfa, maksymalnie 1024 KB. Grafika promocyjna 1024 na 500 pikseli, JPEG albo 24-bitowy PNG bez kanału alfa. Zrzuty ekranu: minimum 2 z różnych typów urządzeń, maksymalnie 8 na typ urządzenia, każdy bok od 320 do 3840 pikseli, przy czym dłuższy bok może mieć najwyżej 2,3 długości krótszego. Tak podaje angielska strona Google, polska wciąż mówi o dwukrotności, więc proporcje do 2:1 są bezpieczne w obu wersjach.",
+      "Ikona 512 na 512 pikseli, 32-bitowy PNG z kanałem alfa, maksymalnie 1024 KB. Grafika promocyjna 1024 na 500 pikseli, JPEG albo 24-bitowy PNG bez kanału alfa. Zrzuty ekranu: minimum 2 z różnych typów urządzeń, maksymalnie 8 na typ urządzenia. Na telefonie każdy bok ma od 320 do 3840 pikseli, a dłuższy bok może mieć najwyżej 2,3 długości krótszego. Tak podaje angielska strona Google, polska wciąż mówi o dwukrotności, więc proporcje do 2:1 są bezpieczne w obu wersjach. Dla tabletów i Chromebooków Google podaje od 1080 do 7680 pikseli oraz proporcje 16:9 lub 9:16.",
     question: "Jakie grafiki są wymagane w Google Play?",
   },
   {
     answer:
-      "Google Play ma cztery ścieżki: test wewnętrzny do 100 testerów, test zamknięty z listami do 200 list po 2000 osób, test otwarty dostępny publicznie w sklepie oraz produkcja. Dla nowych kont osobistych to test zamknięty odblokowuje dostęp do produkcji.",
+      "Google Play ma cztery ścieżki: test wewnętrzny do 100 testerów, test zamknięty do 50 list na ścieżkę (200 na konto), po maksymalnie 2000 osób na liście, test otwarty dostępny publicznie w sklepie oraz produkcja. Dla nowych kont osobistych to test zamknięty odblokowuje dostęp do produkcji.",
     question: "Czym różnią się ścieżki testowe w Google Play Console?",
   },
   {
@@ -207,7 +207,7 @@ export default function Page(): JSX.Element {
           </tr>
           <tr>
             <td>Test zamknięty</td>
-            <td>Do 200 list po 2000 osób każda</td>
+            <td>Do 50 list na ścieżkę (200 na konto), do 2000 osób na liście</td>
             <td>Wymóg 12 testerów, testy z beta grupą</td>
           </tr>
           <tr>
@@ -304,7 +304,7 @@ export default function Page(): JSX.Element {
           </tr>
           <tr>
             <td>Duże ekrany, tablety i Chromebooki</td>
-            <td>Rozdzielczość 1080 do 7680 px</td>
+            <td>1080 do 7680 px, proporcje 16:9 w poziomie lub 9:16 w pionie</td>
             <td>Minimum 4</td>
           </tr>
           <tr>
@@ -327,8 +327,9 @@ export default function Page(): JSX.Element {
         <strong>nie publikuje osobnych rozmiarów pikselowych dla tabletów 7 i 10
         cali</strong>. Jedna specyfikacja dużych ekranów obejmuje oba, a
         konkretne liczby typu 1200 na 1920, które krążą po polskich poradnikach,
-        są zmyślone. Proporcje 16:9 i 9:16 to rekomendacja dla lepszej
-        widoczności, a nie twardy wymóg.
+        są zmyślone. Dla tabletów i Chromebooków Google podaje też proporcje: 16:9
+        w poziomie i 9:16 w pionie. Na telefonie te proporcje to rekomendacja dla
+        lepszej widoczności, a nie twardy wymóg.
       </p>
 
       <h2>Tłumaczenia karty produktu</h2>

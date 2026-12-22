@@ -48,12 +48,12 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "El icono es un PNG de 32 bits con canal alfa de 512 por 512 píxeles y un máximo de 1024 KB. El gráfico de funciones es de 1024 por 500 píxeles, en JPEG o PNG de 24 bits, sin canal alfa. Las capturas van de 320 a 3840 píxeles y el lado largo puede medir como máximo 2,3 veces el lado corto. Así lo indica la página de Google en inglés; la versión en español todavía habla del doble, así que con 2:1 o menos cumples las dos.",
+      "El icono es un PNG de 32 bits con canal alfa de 512 por 512 píxeles y un máximo de 1024 KB. El gráfico de funciones es de 1024 por 500 píxeles, en JPEG o PNG de 24 bits, sin canal alfa. Las capturas de teléfono van de 320 a 3840 píxeles y el lado largo puede medir como máximo 2,3 veces el lado corto. Así lo indica la página de Google en inglés; la versión en español todavía habla del doble, así que con 2:1 o menos cumples las dos. Para tablets y Chromebooks, Google pide de 1080 a 7680 píxeles, en 16:9 o 9:16.",
     question: "¿Qué medidas tienen el icono y el gráfico de funciones?",
   },
   {
     answer:
-      "El canal interno admite hasta 100 testers. La prueba cerrada permite hasta 200 listas de correo con un máximo de 2000 usuarios por lista. La prueba abierta puede ser ilimitada o fijar un mínimo de 1000 participantes. Producción es la publicación pública.",
+      "El canal interno admite hasta 100 testers. La prueba cerrada permite hasta 50 listas de correo por canal (200 por cuenta) con un máximo de 2000 usuarios por lista. La prueba abierta puede ser ilimitada o fijar un mínimo de 1000 participantes. Producción es la publicación pública.",
     question: "¿Cuántos testers admite cada canal de prueba?",
   },
   {
@@ -218,7 +218,10 @@ export default function Page(): JSX.Element {
           </tr>
           <tr>
             <td>Cerrado</td>
-            <td>Hasta 200 listas de 2000 usuarios cada una</td>
+            <td>
+              Hasta 50 listas por canal (200 por cuenta), de hasta 2000 usuarios
+              cada una
+            </td>
             <td>La prueba que exige la regla de los 12 testers</td>
           </tr>
           <tr>
@@ -302,8 +305,8 @@ export default function Page(): JSX.Element {
           <tr>
             <td>Capturas de pantalla</td>
             <td>
-              JPEG o PNG de 24 bits <strong>sin</strong> canal alfa, entre 320 y
-              3840 px, con el lado largo de 2,3 veces el lado corto como máximo
+              JPEG o PNG de 24 bits <strong>sin</strong> canal alfa; en teléfonos,
+              entre 320 y 3840 px, con el lado largo de 2,3 veces el lado corto como máximo
               (el doble, según la página de Google en español)
             </td>
           </tr>
@@ -316,7 +319,10 @@ export default function Page(): JSX.Element {
           </tr>
           <tr>
             <td>Pantallas grandes</td>
-            <td>Mínimo 4 capturas</td>
+            <td>
+              Tablets y Chromebooks: mínimo 4 capturas, de 1080 a 7680 px, en 16:9
+              horizontal o 9:16 vertical
+            </td>
           </tr>
         </tbody>
       </table>
@@ -337,15 +343,16 @@ export default function Page(): JSX.Element {
           Google no publica medidas en píxeles distintas para tablets de 7 y de
           10 pulgadas
         </strong>
-        . Lo que publica es el rango de tamaño y la proporción máxima. Si una
-        guía te da una cifra exacta para tablet de 7 pulgadas, está rellenando
+        . Lo que publica para tablets y Chromebooks es un rango común: de 1080 a
+        7680 px, en 16:9 horizontal o 9:16 vertical. Si una guía te da una cifra exacta para tablet de 7 pulgadas, está rellenando
         huecos.
       </p>
       <p>
-        Si vas a preparar el set completo para los dos sistemas, puedes exportar
-        las medidas exactas con nuestro{" "}
-        <a href={`${APP_URL}/editor`}>editor de capturas</a>, que es gratuito. El
-        PNG descargado lleva canal alfa: quítalo antes de subir el archivo por tu
+        Para preparar las capturas de los dos sistemas tienes nuestro{" "}
+        <a href={`${APP_URL}/editor`}>editor de capturas</a>, que es gratuito:
+        exporta medidas que Apple acepta para iPhone, iPhone Duo y iPad, y 1080 x
+        1920 para teléfonos Android. El lienzo de tablet Android mide 2048 x 2732,
+        es decir 3:4, no el 9:16 que Google pide para pantallas grandes. El PNG descargado lleva canal alfa: quítalo antes de subir el archivo por tu
         cuenta.
       </p>
 
@@ -472,8 +479,9 @@ export default function Page(): JSX.Element {
         Nosotros construimos{" "}
         <Link href="/es/pricing">AppBoard, gratis en beta</Link>: las dos tiendas en
         un solo panel, metadatos por idioma, historial de cambios con diferencias
-        y opción de revertir, y exportación de capturas en las medidas exactas de
-        cada tienda.
+        y opción de revertir, y exportación de capturas en medidas que Apple
+        acepta para iPhone, iPhone Duo y iPad, y en 1080 x 1920 para teléfonos
+        Android.
       </p>
 
       <h2>Preguntas frecuentes</h2>
@@ -486,8 +494,8 @@ export default function Page(): JSX.Element {
 
       <p>
         Cifras, límites y requisitos verificados en la documentación de Google y
-        de Apple en agosto de 2026, y la proporción de las capturas de nuevo el
-        22 de diciembre de 2026. Si lees esto mucho después, comprueba el
+        de Apple en agosto de 2026. El tamaño y la proporción de las capturas y
+        las listas de testers, de nuevo el 22 de diciembre de 2026. Si lees esto mucho después, comprueba el
         límite de caracteres del título y los requisitos de la prueba cerrada
         antes de fijar una fecha de lanzamiento: son las dos cosas que Google
         cambia con más frecuencia.

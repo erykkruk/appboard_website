@@ -328,8 +328,8 @@ export default function Page(): JSX.Element {
         </tbody>
       </table>
       <p>
-        Zasady wspólne: od 1 do 10 zrzutów na każdą lokalizację, formaty PNG albo
-        JPEG,{" "}
+        Zasady wspólne: od 1 do 10 zrzutów na każdy rozmiar urządzenia w każdym
+        języku, formaty PNG albo JPEG,{" "}
         <strong>bez kanału alfa i bez przezroczystości</strong>. Mniejsze modele
         iPhone
         dostają przeskalowany zestaw 6,9 cala, a mniejsze iPady przeskalowany
@@ -394,7 +394,7 @@ export default function Page(): JSX.Element {
       <h2>Kolejność pracy w App Store Connect</h2>
       <ol>
         <li>Dołącz do Apple Developer Program i zaakceptuj umowy. Bez podpisanych umów nic nie opublikujesz.</li>
-        <li>Utwórz aplikację: nazwa, język podstawowy, Bundle ID, SKU. Dwa ostatnie są nieodwracalne.</li>
+        <li>Utwórz aplikację: nazwa, język podstawowy, Bundle ID, SKU. SKU nie zmienisz już po utworzeniu aplikacji, a Bundle ID po wgraniu pierwszego builda.</li>
         <li>Wygeneruj klucz API, jeśli cokolwiek automatyzujesz. Zapisz plik .p8 od razu w bezpiecznym miejscu.</li>
         <li>Uzupełnij informacje o aplikacji: kategorie, klasyfikacja wiekowa, prawa autorskie.</li>
         <li>Wypełnij ankietę prywatności. Musi zgadzać się z tym, co realnie zbiera kod.</li>

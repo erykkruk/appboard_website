@@ -48,7 +48,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Pro Gerätetyp sind mindestens zwei und höchstens acht Screenshots möglich, für große Bildschirme verlangt Google mindestens vier. Jede Kantenlänge liegt zwischen 320 und 3840 Pixeln, und die lange Seite darf höchstens 2,3-mal so lang sein wie die kurze. So steht es auf der englischen Seite von Google, die deutsche nennt noch das Doppelte. Mit höchstens 2:1 erfüllen Sie beide Angaben. Feste Pixelziele für 7-Zoll- und 10-Zoll-Tablets veröffentlicht Google nicht, anders als es viele Vorlagen im Netz suggerieren.",
+      "Zum Veröffentlichen verlangt Google insgesamt mindestens zwei Screenshots, pro Gerätetyp sind höchstens acht möglich. Für Tablets und Chromebooks sind es mindestens vier, wenn Sie welche hochladen. Bei Smartphones liegt jede Kante zwischen 320 und 3840 Pixeln, und die lange Seite darf höchstens 2,3-mal so lang sein wie die kurze. So steht es auf der englischen Seite von Google, die deutsche nennt noch das Doppelte. Mit höchstens 2:1 erfüllen Sie beide Angaben. Für Tablets und Chromebooks nennt Google 1080 bis 7680 Pixel und die Seitenverhältnisse 16:9 oder 9:16. Getrennte Pixelziele für 7-Zoll- und 10-Zoll-Tablets veröffentlicht Google nicht, anders als es viele Vorlagen im Netz suggerieren.",
     question: "Wie viele Screenshots verlangt Google Play?",
   },
   {
@@ -195,7 +195,7 @@ export default function Page(): JSX.Element {
           </tr>
           <tr>
             <td>Geschlossener Test</td>
-            <td>Bis zu 200 Listen mit je 2000 Nutzern</td>
+            <td>Bis zu 50 Listen mit je 2000 Nutzern (200 Listen pro Konto)</td>
             <td>Beta mit Einladung, Pflichtschritt für private Konten</td>
           </tr>
           <tr>
@@ -290,13 +290,17 @@ export default function Page(): JSX.Element {
           </tr>
           <tr>
             <td>Screenshots, Kantenlänge</td>
-            <td>320 bis 3840 Pixel je Seite</td>
+            <td>
+              Smartphones 320 bis 3840 Pixel je Seite, Tablets und Chromebooks
+              1080 bis 7680 Pixel
+            </td>
           </tr>
           <tr>
             <td>Screenshots, Seitenverhältnis</td>
             <td>
-              Die lange Seite höchstens 2,3-mal so lang wie die kurze Seite (auf
-              der deutschen Google-Seite noch das Doppelte)
+              Smartphones: die lange Seite höchstens 2,3-mal so lang wie die kurze
+              (auf der deutschen Google-Seite noch das Doppelte), Tablets und
+              Chromebooks: 16:9 oder 9:16
             </td>
           </tr>
           <tr>
@@ -317,15 +321,17 @@ export default function Page(): JSX.Element {
           Google veröffentlicht keine separaten Pixelziele für 7-Zoll- und
           10-Zoll-Tablets.
         </strong>{" "}
-        Es gilt allein der Rahmen aus Kantenlänge und Seitenverhältnis. Vorlagen,
-        die exakte Tabletmaße als verbindlich ausgeben, erfinden eine Vorgabe,
+        Für Tablets und Chromebooks nennt Google einen gemeinsamen Rahmen: 1080
+        bis 7680 Pixel, im Querformat 16:9, im Hochformat 9:16. Vorlagen, die exakte Tabletmaße als verbindlich ausgeben, erfinden eine Vorgabe,
         die es so nicht gibt.
       </p>
       <p>
-        Wer die Assets für beide Stores in den korrekten Maßen exportieren will,
-        ohne pro Gerät eine eigene Datei zu pflegen: Der{" "}
+        Wer die Screenshots für beide Stores an einer Stelle gestalten will: Der{" "}
         <a href={`${APP_URL}/editor`}>Screenshot-Editor von AppBoard</a> ist
-        kostenlos und exportiert in Größen, die der jeweilige Store akzeptiert.
+        kostenlos und exportiert für iPhone, iPhone Duo und iPad in Größen, die
+        Apple akzeptiert, und für Android-Smartphones in 1080 x 1920 Pixel. Das
+        Format für Android-Tablets hat 2048 x 2732 Pixel, also 3:4 und nicht die
+        9:16, die Google für große Bildschirme nennt.
         Die heruntergeladene PNG-Datei hat einen Alphakanal. Entfernen Sie ihn,
         bevor Sie die Datei selbst hochladen.
       </p>
@@ -460,8 +466,10 @@ export default function Page(): JSX.Element {
       </p>
       <p>
         Alle Vorgaben wurden im August 2026 gegen die Dokumentation von Google
-        geprüft, das Seitenverhältnis erneut am 22. Dezember 2026. Grafikmaße, Limits und Kontoregeln ändern sich häufiger als der
-        Rest, deshalb vor jedem größeren Release kurz gegenprüfen.
+        geprüft, Größen und Seitenverhältnis der Screenshots sowie die Testlisten
+        erneut am 22. Dezember 2026. Grafikmaße, Limits und Kontoregeln ändern
+        sich häufiger als der Rest, deshalb vor jedem größeren Release kurz
+        gegenprüfen.
       </p>
     </ArticleLayout>
   );
