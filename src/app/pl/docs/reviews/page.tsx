@@ -15,7 +15,7 @@ export const metadata: Metadata = buildPageMetadata({
   languages: buildAlternates(`/docs/${SLUG}`),
   locale: "pl_PL",
   path: `/pl/docs/${SLUG}`,
-  title: page?.title,
+  title: "Czytanie opinii i odpowiadanie na nie",
 });
 
 export default function ReviewsPlPage(): JSX.Element {

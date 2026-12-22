@@ -19,7 +19,7 @@ const article = BLOG_ARTICLES_ES.find((entry) => entry.slug === SLUG);
 
 export const metadata: Metadata = buildPageMetadata({
   description:
-    "Cuánto suma de verdad un vídeo de presentación, en qué se diferencian App Store y Google Play al mostrarlo, los canales de YouTube por idioma y la trampa del formato horizontal que deja tu resultado de búsqueda sin capturas.",
+    "Cuánto aporta un vídeo de presentación, cómo lo muestran App Store y Google Play, y la trampa del formato horizontal que deja tu resultado sin capturas.",
   languages: buildAlternates(`/blog/${EN_SLUG}`),
   locale: "es_ES",
   ogType: "article",

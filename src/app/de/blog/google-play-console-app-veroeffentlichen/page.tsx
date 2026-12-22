@@ -18,7 +18,7 @@ const article = BLOG_ARTICLES_DE.find((entry) => entry.slug === SLUG);
 
 export const metadata: Metadata = buildPageMetadata({
   description:
-    "Google Play Console 2026: privates Konto oder Organisation, D-U-N-S-Nummer, die 12-Tester-Regel über 14 Tage, Zeichenlimits, Grafikvorgaben und der DSA-Händlerstatus.",
+    "Google Play Console 2026: privates Konto oder Organisation, D-U-N-S-Nummer, 12 Tester über 14 Tage, Zeichenlimits, Grafikvorgaben und DSA-Status.",
   languages: buildAlternates(`/blog/${EN_SLUG}`),
   locale: "de_DE",
   path: `/de/blog/${SLUG}`,

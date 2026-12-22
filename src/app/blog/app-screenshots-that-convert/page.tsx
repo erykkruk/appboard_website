@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 
 import { ArticleLayout } from "@/components/layout/article-layout";
 import { getArticle } from "@/lib/blog";
-import { buildPageMetadata } from "@/lib/seo";
+import { APP_URL, buildPageMetadata } from "@/lib/seo";
 
 import type { Metadata } from "next";
 import type { JSX } from "react";
@@ -205,7 +205,7 @@ export default function Page(): JSX.Element {
           shows them per language and device
         </Link>{" "}
         next to the sizes the store expects, and the free{" "}
-        <Link href="/screenshot-editor">screenshot editor</Link> exports the
+        <a href={`${APP_URL}/editor`}>screenshot editor</a> exports the
         exact sizes.
       </p>
 

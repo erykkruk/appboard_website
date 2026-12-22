@@ -15,7 +15,7 @@ export const metadata: Metadata = buildPageMetadata({
   languages: buildAlternates(`/docs/${SLUG}`),
   locale: "pl_PL",
   path: `/pl/docs/${SLUG}`,
-  title: page?.title,
+  title: "Publikowanie w App Store i Google Play",
 });
 
 export default function PublishingPlPage(): JSX.Element {

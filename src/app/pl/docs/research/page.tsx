@@ -14,7 +14,7 @@ export const metadata: Metadata = buildPageMetadata({
   languages: buildAlternates(`/docs/${SLUG}`),
   locale: "pl_PL",
   path: `/pl/docs/${SLUG}`,
-  title: page?.title,
+  title: "Research słów kluczowych i rynków",
 });
 
 export default function ResearchPlPage(): JSX.Element {

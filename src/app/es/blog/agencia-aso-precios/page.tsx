@@ -18,7 +18,7 @@ const article = BLOG_ARTICLES_ES.find((entry) => entry.slug === SLUG);
 
 export const metadata: Metadata = buildPageMetadata({
   description:
-    "Cuánto cuesta una agencia ASO en España: las pocas tarifas publicadas en euros, el coste real de hacerlo tú, cuándo compensa contratar y las señales de alarma al elegir.",
+    "Cuánto cuesta una agencia ASO en España: las pocas tarifas publicadas en euros, el coste de hacerlo tú, cuándo compensa contratar y señales de alarma.",
   languages: buildAlternates(`/blog/${EN_SLUG}`),
   locale: "es_ES",
   path: `/es/blog/${SLUG}`,

@@ -18,7 +18,7 @@ const article = BLOG_ARTICLES_DE.find((entry) => entry.slug === SLUG);
 
 export const metadata: Metadata = buildPageMetadata({
   description:
-    "App Store Optimierung 2026: die tatsächlich geltenden Zeichenlimits, deutsche Keywords und Umlaute in Bytes, kostenlose A/B-Tests in beiden Stores und ASO Tools mit Preisen.",
+    "App Store Optimierung 2026: geltende Zeichenlimits, deutsche Keywords und Umlaute in Bytes, kostenlose A/B-Tests in beiden Stores und ASO Tools mit Preisen.",
   languages: buildAlternates(`/blog/${EN_SLUG}`),
   locale: "de_DE",
   path: `/de/blog/${SLUG}`,

@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 
 import { ArticleLayout } from "@/components/layout/article-layout";
 import { getArticle } from "@/lib/blog";
-import { buildPageMetadata } from "@/lib/seo";
+import { APP_URL, buildPageMetadata } from "@/lib/seo";
 
 import type { Metadata } from "next";
 import type { JSX } from "react";
@@ -13,7 +13,7 @@ const article = getArticle(SLUG);
 
 export const metadata: Metadata = buildPageMetadata({
   description:
-    "A practical app keyword research workflow that does not need a $300/month tool: mine reviews and autocomplete, judge relevance and difficulty, and track real rankings.",
+    "An app keyword research workflow without a $300 tool: mine reviews and autocomplete, judge relevance and difficulty, then track real rankings.",
   path: `/blog/${SLUG}`,
   title: "Keyword research for apps",
 });
@@ -120,7 +120,7 @@ export default function Page(): JSX.Element {
         the exact phrase in their titles, or are they ranking loosely? A term
         where the top apps do not even target it directly is a term you can take.
         For a second opinion, our free{" "}
-        <Link href="/keyword-check">keyword check</Link> estimates popularity and
+        <a href={`${APP_URL}/keyword-check`}>keyword check</a> estimates popularity and
         difficulty for up to five keywords a day.
       </p>
 

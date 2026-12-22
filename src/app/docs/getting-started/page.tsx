@@ -14,7 +14,7 @@ export const metadata: Metadata = buildPageMetadata({
   description: page?.description ?? "",
   languages: buildAlternates(`/docs/${SLUG}`),
   path: `/docs/${SLUG}`,
-  title: page?.title,
+  title: "Getting started: your first app in AppBoard",
 });
 
 export default function GettingStartedPage(): JSX.Element {

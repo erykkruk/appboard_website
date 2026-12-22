@@ -18,7 +18,7 @@ const article = BLOG_ARTICLES_ES.find((entry) => entry.slug === SLUG);
 
 export const metadata: Metadata = buildPageMetadata({
   description:
-    "Posicionamiento ASO en 2026: límites de caracteres reales, tildes que gastan el doble en el campo de keywords, tests A/B gratuitos de las tiendas y herramientas que siguen existiendo.",
+    "Posicionamiento ASO en 2026: límites de caracteres reales, tildes que gastan el doble en el campo de keywords, tests A/B gratuitos y herramientas.",
   languages: buildAlternates(`/blog/${EN_SLUG}`),
   locale: "es_ES",
   path: `/es/blog/${SLUG}`,

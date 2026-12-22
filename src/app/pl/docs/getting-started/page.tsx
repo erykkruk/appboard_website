@@ -15,7 +15,7 @@ export const metadata: Metadata = buildPageMetadata({
   languages: buildAlternates(`/docs/${SLUG}`),
   locale: "pl_PL",
   path: `/pl/docs/${SLUG}`,
-  title: page?.title,
+  title: "Pierwsze kroki: pierwsza aplikacja w panelu",
 });
 
 export default function GettingStartedPlPage(): JSX.Element {

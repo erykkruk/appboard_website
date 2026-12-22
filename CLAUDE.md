@@ -37,7 +37,7 @@ src/
 │   ├── blog/                     # Blog section
 │   ├── docs/                     # Documentation section
 │   ├── aso-check/                # Free ASO check-up (also keyword-check/, screenshot-editor/)
-│   ├── de/, es/, pl/             # The same pages in German, Spanish and Polish
+│   ├── de/, es/, pl/             # German, Spanish and Polish pages
 │   ├── llms.txt/                 # Page list for AI crawlers
 │   ├── sitemap.ts                # Dynamic sitemap
 │   └── robots.ts                 # Robots configuration
@@ -67,9 +67,9 @@ public/
 
 ## Internationalization
 
-The site ships English, Polish, German and Spanish, every page in all four
-languages. Only the blog differs: each language has its own articles. English
-stays at the root (`/pricing`) and is indexed — never move or redirect an English URL.
+The site ships English, Polish, German and Spanish. All four have the marketing
+pages, the docs index and a blog with articles of their own. The docs guides, the
+policy and the terms exist in English and Polish only. English stays at the root (`/pricing`) and is indexed — never move or redirect an English URL.
 Other locales live under a prefix (`/pl/pricing`).
 
 Everything derives from `src/lib/i18n/`: `locales.ts` (registry), `routes.ts`

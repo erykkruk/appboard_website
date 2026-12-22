@@ -19,7 +19,7 @@ const article = BLOG_ARTICLES_DE.find((entry) => entry.slug === SLUG);
 
 export const metadata: Metadata = buildPageMetadata({
   description:
-    "Was ein App Preview Video wirklich bringt, wie unterschiedlich App Store und Google Play Video ausspielen, YouTube-Kanäle pro Sprache und die Querformat-Falle, die Ihr Suchergebnis ohne Screenshots zurücklässt.",
+    "Was ein App Preview Video bringt, wie App Store und Google Play es zeigen, und die Querformat-Falle, die Ihr Suchergebnis ohne Screenshots zurücklässt.",
   languages: buildAlternates(`/blog/${EN_SLUG}`),
   locale: "de_DE",
   ogType: "article",

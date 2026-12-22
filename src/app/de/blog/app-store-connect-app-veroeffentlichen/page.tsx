@@ -18,7 +18,7 @@ const article = BLOG_ARTICLES_DE.find((entry) => entry.slug === SLUG);
 
 export const metadata: Metadata = buildPageMetadata({
   description:
-    "App Store Connect 2026: API-Key mit Issuer ID und .p8-Datei, Metadatenlimits in Bytes statt Zeichen, aktuelle Screenshot-Größen, Review-Dauer und der DSA-Händlerstatus.",
+    "App Store Connect 2026: API-Key und .p8-Datei, Metadatenlimits, Keywords in Bytes, aktuelle Screenshot-Größen, Review-Dauer und DSA-Händlerstatus.",
   languages: buildAlternates(`/blog/${EN_SLUG}`),
   locale: "de_DE",
   path: `/de/blog/${SLUG}`,

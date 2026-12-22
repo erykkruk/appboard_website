@@ -18,7 +18,7 @@ const article = BLOG_ARTICLES_DE.find((entry) => entry.slug === SLUG);
 
 export const metadata: Metadata = buildPageMetadata({
   description:
-    "Was kostet ASO 2026: veröffentlichte Agenturpreise in Euro von BlueBranch, App Marketing Hub und Die App Agentur, der Aufwand in Eigenregie und die Warnsignale beim Einkauf.",
+    "Was kostet ASO 2026: veröffentlichte Agenturpreise in Euro, der Aufwand in Eigenregie, ab wann sich eine Agentur lohnt und die Warnsignale beim Einkauf.",
   languages: buildAlternates(`/blog/${EN_SLUG}`),
   locale: "de_DE",
   path: `/de/blog/${SLUG}`,

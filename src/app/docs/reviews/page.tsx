@@ -14,7 +14,7 @@ export const metadata: Metadata = buildPageMetadata({
   description: page?.description ?? "",
   languages: buildAlternates(`/docs/${SLUG}`),
   path: `/docs/${SLUG}`,
-  title: page?.title,
+  title: "Reading and answering store reviews",
 });
 
 export default function ReviewsPage(): JSX.Element {

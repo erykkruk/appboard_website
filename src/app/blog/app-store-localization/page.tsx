@@ -16,7 +16,7 @@ const article = getArticle(SLUG);
 
 export const metadata: Metadata = buildPageMetadata({
   description:
-    "How to localize your app store listing: how many languages each store supports, which markets pay back first, per-locale keyword rules, and the mistakes that waste budget.",
+    "How to localize an app store listing: language counts of both stores, which markets pay back first, keyword rules per locale, and the costly mistakes.",
   languages: buildBlogAlternates(SLUG),
   locale: "en_US",
   path: `/blog/${SLUG}`,

@@ -13,7 +13,7 @@ const article = getArticle(SLUG);
 
 export const metadata: Metadata = buildPageMetadata({
   description:
-    "Why replying to app reviews improves ratings and retention, how replies work on each store, and a sustainable system for answering every review without burning out.",
+    "How replies to app reviews work on the App Store and Google Play, what a good answer says, and a routine that lets you answer every review.",
   path: `/blog/${SLUG}`,
   title: "How to respond to app reviews",
 });

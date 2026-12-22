@@ -13,7 +13,7 @@ export const metadata: Metadata = buildPageMetadata({
   description: page?.description ?? "",
   languages: buildAlternates(`/docs/${SLUG}`),
   path: `/docs/${SLUG}`,
-  title: page?.title,
+  title: "AI assistant with your own API key",
 });
 
 export default function AiAssistantPage(): JSX.Element {

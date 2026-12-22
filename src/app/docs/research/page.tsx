@@ -13,7 +13,7 @@ export const metadata: Metadata = buildPageMetadata({
   description: page?.description ?? "",
   languages: buildAlternates(`/docs/${SLUG}`),
   path: `/docs/${SLUG}`,
-  title: page?.title,
+  title: "Keyword and market research",
 });
 
 export default function ResearchPage(): JSX.Element {

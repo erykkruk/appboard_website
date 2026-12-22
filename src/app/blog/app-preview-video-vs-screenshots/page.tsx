@@ -17,7 +17,7 @@ const article = getArticle(SLUG);
 
 export const metadata: Metadata = buildPageMetadata({
   description:
-    "What an app preview video is actually worth, how differently the App Store and Google Play ship video, YouTube channels per language, and the landscape trap that can leave your search result with no screenshots.",
+    "What an app preview video is worth, how the App Store and Google Play show it, and the landscape trap that can leave your search result without screenshots.",
   languages: buildBlogAlternates(SLUG),
   locale: "en_US",
   ogType: "article",

@@ -18,7 +18,7 @@ const article = BLOG_ARTICLES_ES.find((entry) => entry.slug === SLUG);
 
 export const metadata: Metadata = buildPageMetadata({
   description:
-    "Cómo publicar una app con App Store Connect en 2026: clave de API y archivo .p8, límites de metadatos, keywords medidas en bytes, capturas vigentes y estatus de comerciante.",
+    "Publicar una app con App Store Connect en 2026: clave de API y archivo .p8, límites de metadatos, keywords en bytes, capturas y estatus de comerciante.",
   languages: buildAlternates(`/blog/${EN_SLUG}`),
   locale: "es_ES",
   path: `/es/blog/${SLUG}`,

@@ -18,7 +18,7 @@ const article = getArticlePl(SLUG);
 
 export const metadata: Metadata = buildPageMetadata({
   description:
-    "Ile realnie daje wideo promocyjne w App Store i Google Play, czym App Preview różni się od filmu na Play, kanały YouTube per język i pułapka poziomego wideo, która zabiera zrzuty z wyników wyszukiwania.",
+    "Ile daje wideo promocyjne, jak pokazują je App Store i Google Play oraz pułapka poziomego wideo, która zabiera zrzuty z wyników wyszukiwania.",
   languages: buildBlogAlternates(EN_SLUG),
   locale: "pl_PL",
   ogType: "article",
