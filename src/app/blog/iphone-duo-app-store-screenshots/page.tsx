@@ -36,7 +36,15 @@ const CONVERT = `sips -s format jpeg -s formatOptions best outer.png --out outer
 sips -s format jpeg -s formatOptions best inner.png --out inner.jpg
 sips -g pixelWidth -g pixelHeight -g hasAlpha outer.jpg inner.jpg`;
 
-const FASTLANE = `fastlane deliver --skip_binary_upload true --skip_metadata true`;
+const FASTLANE = `lane :duo_screenshots do
+  upload_to_app_store(
+    skip_binary_upload: true,
+    skip_metadata: true,
+    run_precheck_before_submit: false
+  )
+end`;
+
+const ASC_CHECK = `asc screenshots validate --path "./screenshots/duo" --device-type "IPHONE_DUO"`;
 
 const ASC = `asc screenshots upload --app "APP_ID" --version "1.2.3" --locale "en-US" \\
   --path "./screenshots/duo" --device-type "IPHONE_DUO" --replace --dry-run`;
@@ -215,6 +223,14 @@ export default function Page(): JSX.Element {
         We measured portrait only. If you turn the phone, look at the picture
         and at its size before you upload it.
       </p>
+      <p>
+        If you take screenshots in UI tests: Xcode 27.3 adds{" "}
+        <a href="https://developer.apple.com/documentation/xcuiautomation/xcuihinge">
+          XCUIHinge
+        </a>
+        , which lets a test set the angle of the hinge. Apple says this can
+        switch the display. We have not tried it.
+      </p>
 
       <h3>Remove the alpha channel</h3>
       <p>
@@ -373,9 +389,9 @@ export default function Page(): JSX.Element {
 
       <h3>With fastlane</h3>
       <p>
-        We read the source code of fastlane and of the next tool, but we have
-        not run either against a real App Store Connect account. Use a version
-        you can afford to break for the first try.
+        We read the source code of fastlane and of the next tool and tried their
+        local checks, but we have not uploaded with either to a real App Store
+        Connect account.
       </p>
       <p>
         fastlane knows iPhone Duo since{" "}
@@ -388,23 +404,33 @@ export default function Page(): JSX.Element {
         </a>
         ). It recognizes the device by the pixel size of the file, so you name no
         device. Put the files of both displays into the folder of the language,
-        for example <code>fastlane/screenshots/en-US</code>, and run:
+        for example <code>fastlane/screenshots/en-US</code>, and add a lane to
+        your Fastfile:
       </p>
       <pre>
         <code>{FASTLANE}</code>
       </pre>
       <ul>
         <li>
-          The order comes from the file names, so start them with{" "}
-          <code>01</code>, <code>02</code> and so on across both displays.
-          fastlane sorts every screenshot set of the version this way, also the
-          ones you did not touch.
+          <strong>Order:</strong> it comes from the file names. Start them with{" "}
+          <code>01_</code>, <code>02_</code> and so on, counting through both
+          displays.
         </li>
         <li>
-          Without more options, new files are added to those already there.{" "}
-          <code>--overwrite_screenshots true</code> first deletes the sets of all
-          devices in that language, not only the Duo set. Use it only when the
-          folder holds everything.
+          <strong>Existing screenshots:</strong> by default, fastlane adds your
+          files to those already there. With{" "}
+          <code>overwrite_screenshots: true</code> it first deletes the sets of
+          all devices in that language, not only the Duo set. Use it only if the
+          folder holds the screenshots of every device.
+        </li>
+        <li>
+          <strong>Alpha channel:</strong> fastlane does not look for one, so check
+          your files before.
+        </li>
+        <li>
+          <strong>Precheck:</strong> it runs after the upload and ends with an
+          error when you sign in with an API key, because it cannot check in-app
+          purchases that way. That is why the lane turns it off.
         </li>
       </ul>
 
@@ -412,26 +438,42 @@ export default function Page(): JSX.Element {
       <p>
         <a href="https://github.com/rorkai/App-Store-Connect-CLI">asc</a> is a
         separate command line tool for App Store Connect, not made by Apple. It
-        accepts Duo screenshots since version 5.12.0 of October 6, 2026 (
+        accepts Duo screenshots since{" "}
+        <a href="https://asccli.sh/changelog">
+          version 5.12.0 of October 6, 2026
+        </a>{" "}
+        (
         <a href="https://github.com/rorkai/App-Store-Connect-CLI/pull/2926">
           pull request 2926
         </a>
-        ). Here you do name the device:
+        ). One of its commands is useful even if you upload another way. It
+        checks a folder on your computer, without an account:
+      </p>
+      <pre>
+        <code>{ASC_CHECK}</code>
+      </pre>
+      <p>
+        We ran it with version 7.21.5. It reports a wrong pixel size, an alpha
+        channel and more than 10 files. For the upload you name the app, the
+        version, the language and the device:
       </p>
       <pre>
         <code>{ASC}</code>
       </pre>
       <p>
-        <code>--replace</code> makes the Duo set match your folder, sorted by
-        file name, and leaves the sets of other devices alone.{" "}
-        <code>--dry-run</code> prints the plan and changes nothing. To run it for
-        real, put <code>--confirm</code> in its place.
+        <code>APP_ID</code> is the numeric ID of your app.{" "}
+        <code>--replace</code> makes the Duo set match your folder and leaves the
+        sets of other devices alone. <code>--dry-run</code> prints the plan and
+        changes nothing. To run it for real, put <code>--confirm</code> in its
+        place. asc sorts file names as plain text, so <code>10_</code> comes
+        before <code>2_</code>. Names like <code>02_</code> avoid that.
       </p>
       <p>
         By default, both tools use the older screenshot sets with a display type{" "}
         <code>APP_IPHONE_DUO</code> that Apple&apos;s documentation does not
         list. Since version 6.3.0, asc can use the App Asset Library instead. It
-        then needs the ID of the language version and cannot replace a set:
+        then needs the ID of the language version, adds to the screenshots
+        already there and cannot replace them:
       </p>
       <pre>
         <code>{ASC_LIBRARY}</code>
@@ -498,8 +540,9 @@ export default function Page(): JSX.Element {
       ))}
 
       <p>
-        Checked on {CHECKED_ON} at the Apple pages linked above and in the source
-        code of fastlane 2.243.0 and asc 7.21.5. For every other device, see our{" "}
+        Checked on {CHECKED_ON} against the Apple pages linked above and the
+        source code of fastlane 2.243.0 and asc 7.21.5. For every other device,
+        see our{" "}
         <Link href="/blog/app-store-screenshot-sizes">
           list of App Store and Google Play screenshot sizes
         </Link>
