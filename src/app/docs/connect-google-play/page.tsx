@@ -47,15 +47,15 @@ export default function ConnectGooglePlayPage(): JSX.Element {
 
       <h2>Register draft apps manually</h2>
       <p>
-        Google&apos;s Play Developer API only returns apps that have at least one
-        published or in-review release. Apps that are still in draft are
-        invisible to the API, so they won&apos;t import automatically.
+        AppBoard finds your apps through the Google Play Developer Reporting API.
+        That API does not list draft apps that have had no release yet, so they
+        won&apos;t import automatically.
       </p>
       <p>
         For those, AppBoard supports <strong>manual package registration</strong>
-        : add the app&apos;s package name yourself and AppBoard tracks it
-        alongside the discovered apps. Once the app has a release Google exposes,
-        it behaves like any other connected app.
+        : add the app&apos;s package name yourself. The apps already imported
+        stay. From then on AppBoard no longer looks for new apps on this
+        connection, so add every later app by package name too.
       </p>
 
       <h2>Full re-import</h2>
@@ -63,8 +63,17 @@ export default function ConnectGooglePlayPage(): JSX.Element {
         If your local apps have drifted from what&apos;s on the account - stale
         entries, a reorganized console, or a fresh start - run a{" "}
         <strong>full re-import</strong>. AppBoard wipes the locally stored apps
-        for that store and fetches everything fresh from the account. If you only
-        changed something in the Play Console, press Sync All in the app instead.
+        for that store and fetches the list of apps again. Then open each app and
+        press Sync All to load its texts. When it finishes, press it once more to
+        load the screenshots of every language. Do this before you open Text &amp;
+        keywords.
+      </p>
+      <p>
+        If you only changed something in the Play Console, press Sync All in the
+        app instead. In a language you have already edited in AppBoard, the editor
+        keeps your text, so press &quot;store version&quot; next to the field on
+        Text &amp; keywords to take the new one. For which screenshots are live and
+        in what order, go by the Play Console.
       </p>
 
       <blockquote>

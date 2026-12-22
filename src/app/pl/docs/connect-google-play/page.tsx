@@ -50,17 +50,16 @@ export default function ConnectGooglePlayPlPage(): JSX.Element {
 
       <h2>Ręczna rejestracja aplikacji w wersji draft</h2>
       <p>
-        Play Developer API od Google zwraca tylko aplikacje, które mają co
-        najmniej jedno wydanie opublikowane albo w trakcie weryfikacji. Aplikacje,
-        które są dalej w wersji draft, są dla API niewidoczne, więc nie
-        zaimportują się automatycznie.
+        AppBoard znajduje Twoje aplikacje przez Google Play Developer Reporting
+        API. To API nie pokazuje aplikacji w wersji draft, które nie miały jeszcze
+        żadnego wydania, więc nie zaimportują się automatycznie.
       </p>
       <p>
         Dla nich AppBoard wspiera{" "}
         <strong>ręczną rejestrację pakietu</strong>: sam podajesz package name
-        aplikacji, a AppBoard śledzi ją obok aplikacji wykrytych automatycznie.
-        Gdy aplikacja dostanie wydanie widoczne dla Google, zachowuje się jak
-        każda inna podłączona aplikacja.
+        aplikacji. Aplikacje już zaimportowane zostają. Od tej chwili AppBoard nie
+        szuka już sam nowych aplikacji w tym połączeniu, więc każdą kolejną też
+        dodaj po package name.
       </p>
 
       <h2>Pełny re-import</h2>
@@ -69,8 +68,17 @@ export default function ConnectGooglePlayPlPage(): JSX.Element {
         przykład zostały nieaktualne wpisy, konsola została przeorganizowana albo
         po prostu chcesz zacząć od zera, uruchom{" "}
         <strong>pełny re-import</strong>. AppBoard czyści lokalnie zapisane
-        aplikacje dla tego sklepu i pobiera wszystko na nowo z konta. Jeśli
-        zmieniło się tylko coś w Play Console, kliknij w aplikacji Sync All.
+        aplikacje dla tego sklepu i pobiera na nowo listę aplikacji. Potem otwórz
+        każdą aplikację i kliknij Sync All, żeby wczytać jej teksty. Gdy skończy,
+        kliknij jeszcze raz, żeby wczytać screenshoty we wszystkich językach. Zrób
+        to, zanim otworzysz Text &amp; keywords.
+      </p>
+      <p>
+        Jeśli zmieniło się tylko coś w Play Console, kliknij w aplikacji Sync All.
+        W języku, który był już edytowany w AppBoard, edytor zachowuje Twój tekst,
+        więc kliknij &quot;store version&quot; przy polu na stronie Text &amp;
+        keywords, żeby wziąć nowy. To, które screenshoty są w sklepie i w jakiej
+        kolejności, sprawdzaj w Play Console.
       </p>
 
       <blockquote>

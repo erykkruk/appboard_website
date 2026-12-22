@@ -73,7 +73,7 @@ const FAQ_CATEGORIES: FaqCategory[] = [
       },
       {
         answer:
-          "Yes. A full re-import deletes the local data of that store and pulls your apps fresh from the connected account - useful after you switch to a different account. Unpublished drafts, the change history, tracked keywords with their positions and editor scenes go with it and cannot be restored. Apps added by link do not come back on their own, so you have to add them again. If you only changed something in the store console, press Sync All in the app instead.",
+          "Yes. A full re-import deletes the local data of that store and pulls your apps fresh from the connected account - useful after you switch to a different account. Unpublished drafts, the change history, tracked keywords with their positions and editor scenes go with it and cannot be restored. Apps added by link do not come back on their own, so you have to add them again. If you only changed something in the store console, press Sync All in the app instead. In a language you have already edited in AppBoard, the editor keeps your text, so press \"store version\" next to the field on Text & keywords to take the new one. For which screenshots are live and in what order, go by the store console.",
         question: "Can I re-sync everything from a store?",
       },
       {

@@ -72,7 +72,7 @@ const EN: FaqPageContent = {
         },
         {
           answer:
-            "Yes. A full re-import deletes the local data of that store and pulls your apps fresh from the connected account - useful after you switch to a different account. Unpublished drafts, the change history, tracked keywords with their positions and editor scenes go with it and cannot be restored. Apps added by link do not come back on their own, so you have to add them again. If you only changed something in the store console, press Sync All in the app instead.",
+            "Yes. A full re-import deletes the local data of that store and pulls your apps fresh from the connected account - useful after you switch to a different account. Unpublished drafts, the change history, tracked keywords with their positions and editor scenes go with it and cannot be restored. Apps added by link do not come back on their own, so you have to add them again. If you only changed something in the store console, press Sync All in the app instead. In a language you have already edited in AppBoard, the editor keeps your text, so press \"store version\" next to the field on Text & keywords to take the new one. For which screenshots are live and in what order, go by the store console.",
           question: "Can I re-sync everything from a store?",
         },
         {
@@ -241,7 +241,7 @@ const PL: FaqPageContent = {
         },
         {
           answer:
-            "Tak. Pełny re-import usuwa lokalne dane danego sklepu i pobiera aplikacje na nowo z podłączonego konta. Przydaje się po przejściu na inne konto. Nieopublikowane drafty, historia zmian, śledzone słowa kluczowe z pozycjami i sceny z edytora znikają przy tym bezpowrotnie. Aplikacje dodane przez link nie wrócą same, trzeba je dodać jeszcze raz. Jeśli zmieniło się tylko coś w konsoli sklepu, kliknij w aplikacji Sync All.",
+            "Tak. Pełny re-import usuwa lokalne dane danego sklepu i pobiera aplikacje na nowo z podłączonego konta. Przydaje się po przejściu na inne konto. Nieopublikowane drafty, historia zmian, śledzone słowa kluczowe z pozycjami i sceny z edytora znikają przy tym bezpowrotnie. Aplikacje dodane przez link nie wrócą same, trzeba je dodać jeszcze raz. Jeśli zmieniło się tylko coś w konsoli sklepu, kliknij w aplikacji Sync All. W języku, który był już edytowany w AppBoard, edytor zachowuje Twój tekst, więc kliknij \"store version\" przy polu na stronie Text & keywords, żeby wziąć nowy. To, które screenshoty są w sklepie i w jakiej kolejności, sprawdzaj w konsoli sklepu.",
           question: "Czy mogę zsynchronizować wszystko od nowa ze sklepu?",
         },
         {
@@ -411,7 +411,7 @@ const DE: FaqPageContent = {
         },
         {
           answer:
-            "Ja. Ein vollständiger Re-Import löscht die lokalen Daten dieses Stores und holt Ihre Apps neu aus dem verbundenen Konto. Praktisch nach dem Wechsel zu einem anderen Konto. Unveröffentlichte Entwürfe, der Änderungsverlauf, beobachtete Keywords mit ihren Positionen und Editor-Szenen gehen dabei unwiderruflich verloren. Per Link hinzugefügte Apps kommen nicht von selbst zurück, Sie müssen sie neu hinzufügen. Haben Sie nur etwas in der Store-Konsole geändert, klicken Sie stattdessen in der App auf Sync All.",
+            "Ja. Ein vollständiger Re-Import löscht die lokalen Daten dieses Stores und holt Ihre Apps neu aus dem verbundenen Konto. Praktisch nach dem Wechsel zu einem anderen Konto. Unveröffentlichte Entwürfe, der Änderungsverlauf, beobachtete Keywords mit ihren Positionen und Editor-Szenen gehen dabei unwiderruflich verloren. Per Link hinzugefügte Apps kommen nicht von selbst zurück, Sie müssen sie neu hinzufügen. Haben Sie nur etwas in der Store-Konsole geändert, klicken Sie stattdessen in der App auf Sync All. In einer Sprache, die Sie schon in AppBoard bearbeitet haben, behält der Editor Ihren Text. Klicken Sie dann auf der Seite Text & keywords neben dem Feld auf \"store version\", um den neuen zu übernehmen. Welche Screenshots live sind und in welcher Reihenfolge, prüfen Sie in der Store-Konsole.",
           question: "Kann ich alles aus einem Store neu synchronisieren?",
         },
         {
@@ -580,7 +580,7 @@ const ES: FaqPageContent = {
         },
         {
           answer:
-            "Sí. Una reimportación completa borra los datos locales de esa tienda y vuelve a traer tus apps desde la cuenta conectada. Va bien después de cambiar a otra cuenta. Los borradores sin publicar, el historial de cambios, las keywords seguidas con sus posiciones y las escenas del editor se pierden para siempre. Las apps añadidas por enlace no vuelven solas, tienes que añadirlas otra vez. Si solo cambiaste algo en la consola de la tienda, pulsa Sync All en la app.",
+            "Sí. Una reimportación completa borra los datos locales de esa tienda y vuelve a traer tus apps desde la cuenta conectada. Va bien después de cambiar a otra cuenta. Los borradores sin publicar, el historial de cambios, las keywords seguidas con sus posiciones y las escenas del editor se pierden para siempre. Las apps añadidas por enlace no vuelven solas, tienes que añadirlas otra vez. Si solo cambiaste algo en la consola de la tienda, pulsa Sync All en la app. En un idioma que ya editaste en AppBoard, el editor conserva tu texto, así que pulsa \"store version\" junto al campo en la página Text & keywords para tomar el nuevo. Qué capturas están publicadas y en qué orden, compruébalo en la consola de la tienda.",
           question: "¿Puedo volver a sincronizar todo desde una tienda?",
         },
         {
