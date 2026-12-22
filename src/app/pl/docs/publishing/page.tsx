@@ -56,8 +56,8 @@ export default function PublishingPlPage(): JSX.Element {
       </ul>
       <p>
         To, czy zatwierdzona zmiana pójdzie od razu na żywo, czy poczeka, zależy od
-        trybu managed publishing w Twoim Play Console (ręczny, automatyczny albo
-        zaplanowany), a nie od AppBoard.
+        managed publishing w Twoim Play Console (wyłączone: trafia do sklepu
+        automatycznie, włączone: czeka, aż ją tam opublikujesz), a nie od AppBoard.
       </p>
 
       <h2>App Store</h2>

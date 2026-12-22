@@ -56,8 +56,8 @@ export default function PublishingPage(): JSX.Element {
       </ul>
       <p>
         Whether an approved change goes live immediately or waits is governed by
-        your Play Console&apos;s managed publishing mode (manual, automatic, or
-        scheduled), not by AppBoard.
+        managed publishing in your Play Console (off: it goes live automatically,
+        on: it waits until you publish it there), not by AppBoard.
       </p>
 
       <h2>App Store</h2>

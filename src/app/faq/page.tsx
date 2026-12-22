@@ -68,12 +68,12 @@ const FAQ_CATEGORIES: FaqCategory[] = [
       },
       {
         answer:
-          "Google's Reporting API doesn't expose apps that are still in draft, so a brand-new app won't show up on its own. You can register its package manually and AppBoard will track it from then on.",
+          "Google's Reporting API doesn't expose apps that are still in draft, so a brand-new app won't show up on its own. Upload an app bundle for it in the Play Console first, then register its package manually and AppBoard will track it from then on.",
         question: "Why doesn't my Google Play draft app appear?",
       },
       {
         answer:
-          "Yes. A full re-import deletes the local data of that store and pulls your apps fresh from the connected account - useful after you switch to a different account. Unpublished drafts, the change history, tracked keywords with their positions and editor scenes go with it and cannot be restored. Apps added by link do not come back on their own, so you have to add them again. If you only changed something in the store console, press Sync All in the app instead. In a language you have already edited in AppBoard, the editor keeps your text, so press \"store version\" next to the field on Text & keywords to take the new one. For which screenshots are live and in what order, go by the store console.",
+          "Yes. Press Sync All in the app to load what changed in the store console. In a language you have already edited in AppBoard, the editor keeps your text, so press \"store version\" next to the field on Text & keywords to take the new one. The page of an App Store version has no such button, so correct the text there by hand. For which screenshots are live and in what order, go by the store console. A full re-import is for the switch to a different account. It deletes the local data of that store: unpublished drafts, the change history, tracked keywords with their positions and editor scenes cannot be restored, and apps added by link do not come back. It brings back only the list of apps. Then open each app and press Sync All for its texts, and once more for the screenshots of every language, before you open Text & keywords.",
         question: "Can I re-sync everything from a store?",
       },
       {
@@ -123,7 +123,7 @@ const FAQ_CATEGORIES: FaqCategory[] = [
       },
       {
         answer:
-          "You can push a version as a draft or send it for review. AppBoard doesn't override the managed-publishing timing you've set - that stays in the Play Console.",
+          "You can push a version as a draft or send it for review. AppBoard doesn't override your managed publishing setting - that stays in the Play Console.",
         question: "What publishing options exist on Google Play?",
       },
       {

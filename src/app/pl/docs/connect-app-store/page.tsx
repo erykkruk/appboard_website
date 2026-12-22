@@ -100,7 +100,12 @@ export default function ConnectAppStorePlPage(): JSX.Element {
       <h2>Po podłączeniu</h2>
       <p>
         Twoje aplikacje pojawiają się na dashboardzie razem z aktualną wersją.
-        Stamtąd możesz <a href="/pl/docs/listings">edytować listingi</a> w
+        Otwórz każdą aplikację i kliknij Sync All, żeby wczytać jej teksty. Gdy
+        skończy, kliknij jeszcze raz, żeby wczytać screenshoty we wszystkich
+        językach. Zrób to, zanim otworzysz Text &amp; keywords.
+      </p>
+      <p>
+        Potem możesz <a href="/pl/docs/listings">edytować listingi</a> w
         poszczególnych językach, zarządzać{" "}
         <a href="/pl/docs/screenshots">screenshotami</a> i{" "}
         <a href="/pl/docs/publishing">wysyłać lokalizacje wersji</a> z powrotem do

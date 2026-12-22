@@ -44,6 +44,11 @@ export default function ConnectGooglePlayPage(): JSX.Element {
           It is <a href="/docs/security">encrypted</a> before it is stored.
         </li>
       </ol>
+      <p>
+        When the connection is ready, open each app and press Sync All to load its
+        texts. When it finishes, press it once more to load the screenshots of
+        every language. Do this before you open Text &amp; keywords.
+      </p>
 
       <h2>Register draft apps manually</h2>
       <p>
@@ -52,9 +57,11 @@ export default function ConnectGooglePlayPage(): JSX.Element {
         won&apos;t import automatically.
       </p>
       <p>
-        For those, AppBoard supports <strong>manual package registration</strong>
-        : add the app&apos;s package name yourself. The apps already imported
-        stay. From then on AppBoard no longer looks for new apps on this
+        For those, AppBoard supports <strong>manual package registration</strong>.
+        First upload an app bundle for the app in the Play Console, because
+        Google&apos;s API works only with apps that already have an uploaded
+        build. Then add the app&apos;s package name yourself and check that the app
+        appears on the dashboard. The apps already imported stay. From then on AppBoard no longer looks for new apps on this
         connection, so add every later app by package name too.
       </p>
 
@@ -94,9 +101,9 @@ export default function ConnectGooglePlayPage(): JSX.Element {
       <h2>Publishing to Play</h2>
       <p>
         When you <a href="/docs/publishing">publish</a>, AppBoard can push your
-        changes as a draft or send them for review. Managed publishing modes -
-        manual, automatic, or scheduled - are controlled in the Play Console
-        itself, so AppBoard respects whatever you have configured there.
+        changes as a draft or send them for review. What happens after Google
+        approves them is set in the Play Console: with managed publishing off they
+        go live automatically, with it on they wait until you publish them there.
       </p>
     </DocsLayout>
   );

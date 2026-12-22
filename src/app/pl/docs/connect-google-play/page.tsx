@@ -47,6 +47,12 @@ export default function ConnectGooglePlayPlPage(): JSX.Element {
           bazy.
         </li>
       </ol>
+      <p>
+        Gdy połączenie jest gotowe, otwórz każdą aplikację i kliknij Sync All,
+        żeby wczytać jej teksty. Gdy skończy, kliknij jeszcze raz, żeby wczytać
+        screenshoty we wszystkich językach. Zrób to, zanim otworzysz Text &amp;
+        keywords.
+      </p>
 
       <h2>Ręczna rejestracja aplikacji w wersji draft</h2>
       <p>
@@ -56,8 +62,10 @@ export default function ConnectGooglePlayPlPage(): JSX.Element {
       </p>
       <p>
         Dla nich AppBoard wspiera{" "}
-        <strong>ręczną rejestrację pakietu</strong>: sam podajesz package name
-        aplikacji. Aplikacje już zaimportowane zostają. Od tej chwili AppBoard nie
+        <strong>ręczną rejestrację pakietu</strong>. Najpierw wgraj app bundle tej
+        aplikacji w Play Console, bo API Google działa tylko z aplikacjami, które
+        mają już wgrany build. Potem podaj package name aplikacji i sprawdź, czy
+        pojawiła się na dashboardzie. Aplikacje już zaimportowane zostają. Od tej chwili AppBoard nie
         szuka już sam nowych aplikacji w tym połączeniu, więc każdą kolejną też
         dodaj po package name.
       </p>
@@ -99,9 +107,10 @@ export default function ConnectGooglePlayPlPage(): JSX.Element {
       <h2>Publikowanie do Play</h2>
       <p>
         Gdy <a href="/pl/docs/publishing">publikujesz</a>, AppBoard może wysłać
-        Twoje zmiany jako draft albo zgłosić je do weryfikacji. Tryby managed
-        publishing, czyli ręczny, automatyczny i zaplanowany, ustawia się w samym
-        Play Console, więc AppBoard respektuje to, co masz tam skonfigurowane.
+        Twoje zmiany jako draft albo zgłosić je do weryfikacji. To, co
+        dzieje się z nimi po zatwierdzeniu przez Google, ustawiasz w Play Console:
+        gdy managed publishing jest wyłączone, trafiają do sklepu automatycznie, a
+        gdy jest włączone, czekają, aż je tam opublikujesz.
       </p>
     </DocsLayout>
   );

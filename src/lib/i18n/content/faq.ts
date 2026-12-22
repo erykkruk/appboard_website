@@ -67,12 +67,12 @@ const EN: FaqPageContent = {
         },
         {
           answer:
-            "Google's Reporting API doesn't expose apps that are still in draft, so a brand-new app won't show up on its own. You can register its package manually and AppBoard will track it from then on.",
+            "Google's Reporting API doesn't expose apps that are still in draft, so a brand-new app won't show up on its own. Upload an app bundle for it in the Play Console first, then register its package manually and AppBoard will track it from then on.",
           question: "Why doesn't my Google Play draft app appear?",
         },
         {
           answer:
-            "Yes. A full re-import deletes the local data of that store and pulls your apps fresh from the connected account - useful after you switch to a different account. Unpublished drafts, the change history, tracked keywords with their positions and editor scenes go with it and cannot be restored. Apps added by link do not come back on their own, so you have to add them again. If you only changed something in the store console, press Sync All in the app instead. In a language you have already edited in AppBoard, the editor keeps your text, so press \"store version\" next to the field on Text & keywords to take the new one. For which screenshots are live and in what order, go by the store console.",
+            "Yes. Press Sync All in the app to load what changed in the store console. In a language you have already edited in AppBoard, the editor keeps your text, so press \"store version\" next to the field on Text & keywords to take the new one. The page of an App Store version has no such button, so correct the text there by hand. For which screenshots are live and in what order, go by the store console. A full re-import is for the switch to a different account. It deletes the local data of that store: unpublished drafts, the change history, tracked keywords with their positions and editor scenes cannot be restored, and apps added by link do not come back. It brings back only the list of apps. Then open each app and press Sync All for its texts, and once more for the screenshots of every language, before you open Text & keywords.",
           question: "Can I re-sync everything from a store?",
         },
         {
@@ -122,7 +122,7 @@ const EN: FaqPageContent = {
         },
         {
           answer:
-            "You can push a version as a draft or send it for review. AppBoard doesn't override the managed-publishing timing you've set - that stays in the Play Console.",
+            "You can push a version as a draft or send it for review. AppBoard doesn't override your managed publishing setting - that stays in the Play Console.",
           question: "What publishing options exist on Google Play?",
         },
         {
@@ -236,12 +236,12 @@ const PL: FaqPageContent = {
         },
         {
           answer:
-            "Reporting API Google nie pokazuje aplikacji, które są nadal w wersji draft, więc zupełnie nowa aplikacja sama się nie pojawi. Możesz zarejestrować jej pakiet ręcznie, a AppBoard będzie ją od tego momentu śledzić.",
+            "Reporting API Google nie pokazuje aplikacji, które są nadal w wersji draft, więc zupełnie nowa aplikacja sama się nie pojawi. Najpierw wgraj jej app bundle w Play Console, potem zarejestruj jej pakiet ręcznie, a AppBoard będzie ją od tego momentu śledzić.",
           question: "Dlaczego nie widzę mojej aplikacji w wersji draft z Google Play?",
         },
         {
           answer:
-            "Tak. Pełny re-import usuwa lokalne dane danego sklepu i pobiera aplikacje na nowo z podłączonego konta. Przydaje się po przejściu na inne konto. Nieopublikowane drafty, historia zmian, śledzone słowa kluczowe z pozycjami i sceny z edytora znikają przy tym bezpowrotnie. Aplikacje dodane przez link nie wrócą same, trzeba je dodać jeszcze raz. Jeśli zmieniło się tylko coś w konsoli sklepu, kliknij w aplikacji Sync All. W języku, który był już edytowany w AppBoard, edytor zachowuje Twój tekst, więc kliknij \"store version\" przy polu na stronie Text & keywords, żeby wziąć nowy. To, które screenshoty są w sklepie i w jakiej kolejności, sprawdzaj w konsoli sklepu.",
+            "Tak. Kliknij w aplikacji Sync All, żeby wczytać zmiany z konsoli sklepu. W języku, który był już edytowany w AppBoard, edytor zachowuje Twój tekst, więc kliknij \"store version\" przy polu na stronie Text & keywords, żeby wziąć nowy. Strona wersji App Store nie ma takiego przycisku, więc tam popraw tekst ręcznie. To, które screenshoty są w sklepie i w jakiej kolejności, sprawdzaj w konsoli sklepu. Pełny re-import służy do przejścia na inne konto. Usuwa lokalne dane danego sklepu: nieopublikowanych draftów, historii zmian, śledzonych słów kluczowych z pozycjami i scen z edytora nie da się przywrócić, a aplikacje dodane przez link nie wracają. Przywraca tylko listę aplikacji. Potem otwórz każdą aplikację i kliknij Sync All, żeby wczytać teksty, i jeszcze raz, żeby wczytać screenshoty we wszystkich językach, zanim otworzysz Text & keywords.",
           question: "Czy mogę zsynchronizować wszystko od nowa ze sklepu?",
         },
         {
@@ -291,7 +291,7 @@ const PL: FaqPageContent = {
         },
         {
           answer:
-            "Możesz wysłać wersję jako draft albo zgłosić ją do weryfikacji. AppBoard nie nadpisuje ustawionego przez Ciebie harmonogramu managed publishing, to zostaje w Play Console.",
+            "Możesz wysłać wersję jako draft albo zgłosić ją do weryfikacji. AppBoard nie nadpisuje Twojego ustawienia managed publishing, ono zostaje w Play Console.",
           question: "Jakie opcje publikacji są w Google Play?",
         },
         {
@@ -406,12 +406,12 @@ const DE: FaqPageContent = {
         },
         {
           answer:
-            "Googles Reporting-API gibt Apps im Entwurfsstatus nicht heraus, eine brandneue App taucht also nicht von allein auf. Sie können ihr Package manuell erfassen, danach verfolgt AppBoard sie normal weiter.",
+            "Googles Reporting-API gibt Apps im Entwurfsstatus nicht heraus, eine brandneue App taucht also nicht von allein auf. Laden Sie zuerst in der Play Console ein App Bundle für die App hoch und erfassen Sie dann ihr Package manuell. Danach verfolgt AppBoard sie normal weiter.",
           question: "Warum erscheint meine Google-Play-App im Entwurf nicht?",
         },
         {
           answer:
-            "Ja. Ein vollständiger Re-Import löscht die lokalen Daten dieses Stores und holt Ihre Apps neu aus dem verbundenen Konto. Praktisch nach dem Wechsel zu einem anderen Konto. Unveröffentlichte Entwürfe, der Änderungsverlauf, beobachtete Keywords mit ihren Positionen und Editor-Szenen gehen dabei unwiderruflich verloren. Per Link hinzugefügte Apps kommen nicht von selbst zurück, Sie müssen sie neu hinzufügen. Haben Sie nur etwas in der Store-Konsole geändert, klicken Sie stattdessen in der App auf Sync All. In einer Sprache, die Sie schon in AppBoard bearbeitet haben, behält der Editor Ihren Text. Klicken Sie dann auf der Seite Text & keywords neben dem Feld auf \"store version\", um den neuen zu übernehmen. Welche Screenshots live sind und in welcher Reihenfolge, prüfen Sie in der Store-Konsole.",
+            "Ja. Klicken Sie in der App auf Sync All, um Änderungen aus der Store-Konsole zu laden. In einer Sprache, die Sie schon in AppBoard bearbeitet haben, behält der Editor Ihren Text. Klicken Sie dann auf der Seite Text & keywords neben dem Feld auf \"store version\", um den neuen zu übernehmen. Die Seite einer App-Store-Version hat diesen Button nicht, korrigieren Sie den Text dort von Hand. Welche Screenshots live sind und in welcher Reihenfolge, prüfen Sie in der Store-Konsole. Ein vollständiger Re-Import ist für den Wechsel zu einem anderen Konto gedacht. Er löscht die lokalen Daten dieses Stores: Unveröffentlichte Entwürfe, der Änderungsverlauf, beobachtete Keywords mit ihren Positionen und Editor-Szenen lassen sich nicht wiederherstellen, und per Link hinzugefügte Apps kommen nicht zurück. Er holt nur die Liste der Apps. Öffnen Sie danach jede App und klicken Sie auf Sync All für die Texte und noch einmal für die Screenshots aller Sprachen, bevor Sie Text & keywords öffnen.",
           question: "Kann ich alles aus einem Store neu synchronisieren?",
         },
         {
@@ -575,12 +575,12 @@ const ES: FaqPageContent = {
         },
         {
           answer:
-            "La API de informes de Google no expone las apps que siguen en borrador, así que una app recién creada no aparece sola. Puedes registrar su paquete a mano y AppBoard la seguirá con normalidad a partir de ahí.",
+            "La API de informes de Google no expone las apps que siguen en borrador, así que una app recién creada no aparece sola. Sube primero un app bundle de la app en Play Console y después registra su paquete a mano. A partir de ahí, AppBoard la seguirá con normalidad.",
           question: "¿Por qué no aparece mi app en borrador de Google Play?",
         },
         {
           answer:
-            "Sí. Una reimportación completa borra los datos locales de esa tienda y vuelve a traer tus apps desde la cuenta conectada. Va bien después de cambiar a otra cuenta. Los borradores sin publicar, el historial de cambios, las keywords seguidas con sus posiciones y las escenas del editor se pierden para siempre. Las apps añadidas por enlace no vuelven solas, tienes que añadirlas otra vez. Si solo cambiaste algo en la consola de la tienda, pulsa Sync All en la app. En un idioma que ya editaste en AppBoard, el editor conserva tu texto, así que pulsa \"store version\" junto al campo en la página Text & keywords para tomar el nuevo. Qué capturas están publicadas y en qué orden, compruébalo en la consola de la tienda.",
+            "Sí. Pulsa Sync All en la app para cargar lo que cambió en la consola de la tienda. En un idioma que ya editaste en AppBoard, el editor conserva tu texto, así que pulsa \"store version\" junto al campo en la página Text & keywords para tomar el nuevo. La página de una versión de App Store no tiene ese botón, así que corrige allí el texto a mano. Qué capturas están publicadas y en qué orden, compruébalo en la consola de la tienda. Una reimportación completa sirve para cambiar a otra cuenta. Borra los datos locales de esa tienda: los borradores sin publicar, el historial de cambios, las keywords seguidas con sus posiciones y las escenas del editor no se pueden recuperar, y las apps añadidas por enlace no vuelven. Solo recupera la lista de apps. Después abre cada app y pulsa Sync All para cargar los textos, y otra vez para las capturas de todos los idiomas, antes de abrir Text & keywords.",
           question: "¿Puedo volver a sincronizar todo desde una tienda?",
         },
         {

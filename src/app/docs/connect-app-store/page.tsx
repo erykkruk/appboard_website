@@ -100,8 +100,13 @@ export default function ConnectAppStorePage(): JSX.Element {
 
       <h2>After it connects</h2>
       <p>
-        Your apps land on the dashboard with their current version. From there
-        you can <a href="/docs/listings">edit listings</a> per language, manage{" "}
+        Your apps land on the dashboard with their current version. Open each app
+        and press Sync All to load its texts. When it finishes, press it once more
+        to load the screenshots of every language. Do this before you open Text
+        &amp; keywords.
+      </p>
+      <p>
+        Then you can <a href="/docs/listings">edit listings</a> per language, manage{" "}
         <a href="/docs/screenshots">screenshots</a>, and{" "}
         <a href="/docs/publishing">push version localizations</a> back to Apple.
         Text is sent to the App Store only when you publish it. Screenshots go
