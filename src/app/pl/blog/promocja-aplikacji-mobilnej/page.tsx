@@ -27,7 +27,7 @@ export const metadata: Metadata = buildPageMetadata({
 const FAQ: FaqEntry[] = [
   {
     answer:
-      "Polskie agencje praktycznie nie publikują cen za ASO ani marketing aplikacji. Przejrzeliśmy dziesięć stron ofertowych z pierwszej strony wyników i tylko jedna cena była jawna: 3000 zł za optymalizację ASO w ogłoszeniu na agregatorze usług. Reszta to zapytaj o wycenę albo model success fee. Dla porównania ogólne stawki agencji marketingowych w Polsce to 100 do 500 zł za godzinę, a kampanie reklamowe dla małych firm 2000 do 5000 zł miesięcznie.",
+      "Polskie agencje rzadko publikują ceny za ASO i marketing aplikacji. Jawne kwoty za ASO, które znaleźliśmy, to 890 zł za jedną aplikację w dwóch sklepach (synapsite), 9900 zł netto za audyt jednego sklepu (Fox Strategy) i szacunek 3000 zł na portalu CenaUslug.pl. Reszta to zapytaj o wycenę albo model success fee. Dla porównania ogólne stawki agencji marketingowych w Polsce to 100 do 500 zł za godzinę, a kampanie reklamowe dla małych firm 2000 do 5000 zł miesięcznie.",
     question: "Ile kosztuje promocja aplikacji mobilnej w Polsce?",
   },
   {
@@ -42,7 +42,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Tak. Apple wymienia Polskę wśród 35 europejskich krajów, w których dostępne są Apple Ads. Kampanie promujące aplikacje w Google Ads również działają w Polsce i mają polską dokumentację. Oba kanały możesz uruchomić samodzielnie bez pośrednika.",
+      "Tak. Apple wymienia Polskę wśród krajów, w których dostępne są Apple Ads. Kampanie promujące aplikacje w Google Ads również działają w Polsce i mają polską dokumentację. Oba kanały możesz uruchomić samodzielnie bez pośrednika.",
     question: "Czy Apple Ads i Google App Campaigns działają w Polsce?",
   },
   {
@@ -80,8 +80,8 @@ export default function Page(): JSX.Element {
         jest ustalana indywidualnie.
       </p>
       <p>
-        W całym polskim internecie znaleźliśmy dokładnie{" "}
-        <strong>jedną jawną cenę za usługę ASO</strong>. Ten tekst zbiera
+        W całym polskim internecie znaleźliśmy{" "}
+        <strong>tylko kilka jawnych cen za usługę ASO</strong>. Ten tekst zbiera
         wszystko, co da się o kosztach powiedzieć uczciwie, z podaniem, skąd
         pochodzi każda liczba i jak bardzo jest pewna. Zastrzeżenie na wstępie:
         robimy narzędzie do zarządzania listingami, więc mamy interes w tym,
@@ -89,7 +89,7 @@ export default function Page(): JSX.Element {
         podejrzliwością, z jaką warto traktować agencyjne.
       </p>
 
-      <h2>Dlaczego nikt nie podaje cen</h2>
+      <h2>Dlaczego mało kto podaje ceny</h2>
       <p>
         To nie jest zmowa, tylko struktura rynku. Zakres pracy przy aplikacji
         rozjeżdża się dramatycznie w zależności od tego, ile masz rynków, ilu
@@ -99,7 +99,7 @@ export default function Page(): JSX.Element {
       <p>
         Warto jednak zauważyć asymetrię: <strong>polskie agencje SEO publikują
         widełki cenowe rutynowo</strong>, od 490 zł netto miesięcznie w górę,
-        podczas gdy przy ASO panuje cisza. To sugeruje raczej młodość tej
+        podczas gdy przy ASO robi to tylko kilka firm. To sugeruje raczej młodość tej
         kategorii usług w Polsce niż jej wyjątkową złożoność.
       </p>
 
@@ -116,12 +116,33 @@ export default function Page(): JSX.Element {
           <tr>
             <td>Optymalizacja ASO, pakiet</td>
             <td>3000 zł</td>
-            <td>Jedna oferta na agregatorze usług. Pojedynczy punkt, nie stawka rynkowa</td>
+            <td>
+              Szacunek portalu{" "}
+              <a href="https://cenauslug.pl/firma-i-biuro/optymalizacja-aso-dla-aplikacji-mobilnej">
+                CenaUslug.pl
+              </a>
+              , nie oferta wykonawcy
+            </td>
+          </tr>
+          <tr>
+            <td>ASO jednej aplikacji w dwóch sklepach</td>
+            <td>890 zł</td>
+            <td>
+              Cena na stronie jednego wykonawcy (
+              <a href="https://synapsite.pl/uslugi/aso-aplikacji">synapsite</a>)
+            </td>
           </tr>
           <tr>
             <td>Audyt ASO</td>
-            <td>Od 0 zł do wyceny</td>
-            <td>Jedna agencja prowadzi akcję z darmowym audytem, reszta wycenia indywidualnie</td>
+            <td>Od 0 zł do 9900 zł netto za sklep</td>
+            <td>
+              Jedna agencja prowadzi akcję z darmowym audytem,{" "}
+              <a href="https://foxstrategy.pl/app-store-optimization/">
+                Fox Strategy
+              </a>{" "}
+              podaje 9900 zł netto za jeden sklep i 18 000 zł netto za oba, reszta
+              wycenia indywidualnie
+            </td>
           </tr>
           <tr>
             <td>ASO w modelu success fee</td>
@@ -446,7 +467,7 @@ export default function Page(): JSX.Element {
 
       <p>
         Ceny zebrane z publicznie dostępnych stron polskich agencji i zestawień
-        branżowych w sierpniu 2026 roku. Tam, gdzie kwota pochodzi od jednego
+        branżowych w sierpniu i grudniu 2026 roku. Tam, gdzie kwota pochodzi od jednego
         dostawcy albo z zestawienia spoza kategorii ASO, jest to zaznaczone przy
         liczbie. Nie podajemy stawek, których nie dało się nigdzie znaleźć.
       </p>

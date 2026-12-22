@@ -89,7 +89,7 @@ export default function Page(): JSX.Element {
         Anbieterangaben gekennzeichnet.
       </p>
 
-      <h2>Veröffentlichte Preise deutscher Anbieter</h2>
+      <h2>Veröffentlichte Preise im Überblick</h2>
       <table>
         <thead>
           <tr>
@@ -148,7 +148,7 @@ export default function Page(): JSX.Element {
             <td>Keine Preisangabe, auf Anfrage</td>
           </tr>
           <tr>
-            <td>AvantGrade</td>
+            <td>AvantGrade (Schweiz)</td>
             <td>ASO</td>
             <td>Keine Preisangabe, auf Anfrage</td>
           </tr>

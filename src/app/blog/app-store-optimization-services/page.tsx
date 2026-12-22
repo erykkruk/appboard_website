@@ -46,7 +46,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Roughly when a sustained retainer would exceed what an in-house hire costs fully loaded, which lands around $10,000 per month in most markets. Below that, an agency buys you senior judgement without a headcount. Above it, you are paying agency margin for work a dedicated person could own with better product context.",
+      "Roughly when a sustained retainer would exceed what an in-house hire costs fully loaded, which is around $14,000 to $19,000 per month for a $120,000 base salary. Below that, an agency buys you senior judgement without a headcount. Above it, you are paying agency margin for work a dedicated person could own with better product context.",
     question: "When should I hire in-house instead of an agency?",
   },
   {
@@ -122,13 +122,15 @@ export default function Page(): JSX.Element {
 
       <h2>What it costs</h2>
       <p>
-        Here is the awkward truth about this section. Of the agencies that rank
-        for this keyword, the credible ones publish no pricing at all. Phiture,
-        Moburst, Yodel Mobile and Gummicube all say contact us. The only vendors
-        publishing detailed per-unit prices are the ones selling installs and
-        reviews. Everything below therefore comes from third-party estimates, and
-        every one of those sources sells either a competing agency service or a
-        tool.
+        Here is the awkward truth about this section. Most of the agencies that
+        rank for this keyword publish no pricing. Phiture, Moburst, Yodel Mobile
+        and Gummicube all say contact us. A few agencies do publish monthly plans,{" "}
+        <a href="https://asoagency.io/pricing">ASO Agency</a> and{" "}
+        <a href="https://appmasters.com/pricing">App Masters</a> among them, and
+        the vendors selling installs and reviews publish detailed per-unit prices.
+        Apart from the AppFollow audit price, everything below comes from
+        third-party estimates, and every one of those sources sells either a
+        competing agency service or a tool.
       </p>
       <table>
         <thead>
@@ -161,7 +163,7 @@ export default function Page(): JSX.Element {
           </tr>
           <tr>
             <td>Audit, published price</td>
-            <td>500 EUR (AppFollow)</td>
+            <td>From 500 EUR per app (AppFollow)</td>
             <td>Vendor published</td>
           </tr>
           <tr>
@@ -233,7 +235,7 @@ export default function Page(): JSX.Element {
         </tbody>
       </table>
       <p>
-        Call it fifteen to thirty hours to get set up and three to six hours a
+        Call it thirty to eighty hours to get set up and three to six hours a
         month to keep it moving. If a founder or a product marketer has that,
         tools plus discipline beats a low-end retainer, because nobody
         understands your positioning better than you do. If nobody has that, the
@@ -267,7 +269,7 @@ export default function Page(): JSX.Element {
             <td>Freelancer or boutique retainer</td>
           </tr>
           <tr>
-            <td>Retainer would exceed roughly $10,000 per month</td>
+            <td>Retainer would exceed roughly $14,000 to $19,000 per month</td>
             <td>Hire in-house; a fully loaded ASO manager costs less</td>
           </tr>
         </tbody>
@@ -400,7 +402,7 @@ export default function Page(): JSX.Element {
           <Link href="/blog/respond-to-app-reviews">
             review reply system
           </Link>{" "}
-          takes about an hour a week.
+          takes about twenty minutes a week.
         </li>
       </ol>
       <p>

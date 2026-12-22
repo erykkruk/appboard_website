@@ -38,7 +38,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "El directorio Sortlist publica para España rangos de 2.000 a 5.000 EUR para startups y empresas pequeñas, de 5.000 a 20.000 EUR para empresas medianas y desde 20.000 EUR para grandes. Los presupuestos mínimos por proyecto declarados por cada agencia van de 150 a 3.000 EUR. Son mínimos autodeclarados que cubren todos los servicios, no cuotas específicas de ASO.",
+      "El directorio Sortlist publica para España rangos de 2.000 a 5.000 EUR para startups y empresas pequeñas, de 5.000 a 20.000 EUR para empresas medianas y desde 20.000 EUR para grandes. Los presupuestos mínimos por proyecto declarados por cada agencia van de 150 a 3.000 EUR. Son precios de partida que declara cada agencia para su servicio de ASO, no el coste de un proyecto completo.",
     question: "¿Qué rangos publica el directorio Sortlist para España?",
   },
   {
@@ -58,7 +58,7 @@ const FAQ: FaqEntry[] = [
   },
   {
     answer:
-      "Como referencia internacional, claramente no española, AppAgent publica entre 5.000 y 25.000 USD al mes. Sirve para situar el orden de magnitud del trabajo sénior en mercados grandes, pero no es un precio comparable con el mercado español ni debe usarse como referencia de negociación en España.",
+      "Como referencia internacional, claramente no española, la guía de precios de AppAgent habla de 2.500 a 7.000 USD al mes para agencias de ASO pequeñas y medianas y de 7.000 a más de 15.000 USD para las especializadas de servicio completo. Sirve para situar el orden de magnitud del trabajo sénior en mercados grandes, pero no es un precio comparable con el mercado español ni debe usarse como referencia de negociación en España.",
     question: "¿Cuánto cobran las agencias ASO internacionales?",
   },
 ];
@@ -208,8 +208,8 @@ export default function Page(): JSX.Element {
       <p>
         Con una advertencia importante:{" "}
         <strong>
-          son mínimos autodeclarados que cubren todos los servicios de la
-          agencia, no cuotas específicas de ASO
+          son precios de partida que declara cada agencia para su servicio de
+          ASO, no el coste de un proyecto completo
         </strong>
         . Sirven para calibrar el orden de magnitud de lo que te van a pedir,
         no para presupuestar un contrato de optimización de fichas.
@@ -217,8 +217,13 @@ export default function Page(): JSX.Element {
 
       <h3>Referencia internacional, para contraste</h3>
       <p>
-        Fuera de España,{" "}
-        <strong>AppAgent publica entre 5.000 y 25.000 USD al mes</strong>. Lo
+        Fuera de España, la{" "}
+        <a href="https://appagent.com/blog/app-store-optimization-pricing/">
+          guía de precios de AppAgent
+        </a>{" "}
+        sitúa a las agencias de ASO pequeñas y medianas{" "}
+        <strong>entre 2.500 y 7.000 USD al mes</strong>, y a las especializadas de
+        servicio completo entre 7.000 y más de 15.000 USD al mes. Lo
         incluimos solo como contraste, claramente etiquetado como no español:
         indica lo que cuesta un equipo sénior dedicado en mercados grandes. No es
         un precio comparable con el mercado español ni una referencia útil para
@@ -465,7 +470,8 @@ export default function Page(): JSX.Element {
       ))}
 
       <p>
-        Precios y páginas de agencias consultados en agosto de 2026. Las tarifas
+        Precios y páginas de agencias consultados en agosto de 2026, los de Sortlist y
+        AppAgent de nuevo el 22 de diciembre de 2026. Las tarifas
         que no están publicadas por la propia agencia no aparecen en este
         artículo: si necesitas una cifra para presupuestar, pide dos o tres
         propuestas y compáralas con el coste interno de la tabla de horas.
